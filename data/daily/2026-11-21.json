@@ -1,0 +1,168 @@
+{
+  "date": "2026-11-21",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-11-22T15:54:23+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-11-21-01",
+      "headline": "美联储官员称高通胀可能需要加息",
+      "summary": "路透社报道称，美联储理事库克表示，为压低高通胀，可能需要提高利率。摩根大通此前预计，在通胀持续的情况下，美联储将在接下来三次会议中加息。",
+      "concepts": [
+        {
+          "term": "加息与通胀",
+          "explanation": "央行提高政策利率通常会抬高融资成本和持有现金的收益，从而抑制信贷、消费与投资需求，并可能缓解需求过热对物价上涨的推动。"
+        },
+        {
+          "term": "政策利率路径",
+          "explanation": "市场关注连续会议的利率决定，以判断货币紧缩的持续时间及其对融资成本、资产估值和汇率的影响。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "美联储政策立场可能通过美元流动性、全球资本流向及出口融资环境对中国等新兴经济体产生影响。",
+        "globalEconomy": "若加息预期升温，全球融资成本和通胀抑制压力可能上升，汇率与跨境资本流动面临更大波动。",
+        "markets": "市场可能重新定价降息预期，并关注美元、美债收益率及全球权益资产估值的变化。"
+      },
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "title": "Fed's Cook says rate hikes needed to lower high inflation",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV0pwMURCc1diYXRGTmtCaC0tNnZac3RIMEtTT1BCMGxpZ093OTRFdVJpRGx4TW5YRENNTWxpN0dYLTZpQ0ZXOC1sby1jNUtYbVNseHFWN2J3MGFuQjNwa3lOR2F4S1JicENRMzQ1ZWlDMkRyRzk5eG5IcVFpQXkyS0kzYU15a1RCWXNwWERBVFRmbUFZbE80WHhKUmVoejA?oc=5",
+          "publishedAt": "Fri, 20 Nov 2026 17:19:43 GMT"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "J.P. Morgan sees Fed rate hikes at next three meetings as inflation persists",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWkZwc3MzeGxPMldOWGxwZnk4UFBSWGtfVC1pTnBnQXVRZzBrNTBzdGxCc05WSU5KNjVoTk1XSm82Q2UxSms1WnhkT05tTG5xU3JULWRtUTVOSlpmeXgyNTFWRVVOX1BTS3ZNaDZEendqbkJJNXlMSndLb0JiQjJ0dEhnMWs3bm5RX0hDNTZ4SVlaamJTU2ZDZVJ1VG8ycVpNdXR3NFdKMHhDVjdlUWMyWmhwVQ?oc=5",
+          "publishedAt": "Thu, 19 Nov 2026 18:53:15 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-21-02",
+      "headline": "欧洲股市创2025年以来最大周跌幅，科技股承压",
+      "summary": "新浪财经报道称，欧洲股市录得2025年以来最大周跌幅，科技股重挫。路透社此前报道，欧洲股票市场因人工智能相关担忧加深而出现避险情绪。",
+      "concepts": [
+        {
+          "term": "科技股估值",
+          "explanation": "科技企业价值通常对远期增长预期、利率和风险偏好较敏感，因此预期变化可能通过估值倍数放大至股价波动。"
+        },
+        {
+          "term": "避险情绪",
+          "explanation": "当投资者担忧增长前景或不确定性上升时，资金可能减少高波动资产配置，转向现金或相对防御性资产。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "欧洲市场波动可能影响全球科技供应链、跨境投资情绪及中国相关出口企业的外部需求预期。",
+        "globalEconomy": "人工智能估值担忧若持续，可能削弱科技投资增长对全球经济的推动，并提高金融市场波动。",
+        "markets": "全球科技板块可能面临估值调整压力，投资者将关注人工智能资本开支、盈利预期和避险资产表现。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "欧洲股市创2025年以来最大周跌幅 科技股重挫",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRGtzZU04d2VsQW1tYnBGOFBfSVRGM0Q3VEpQOWVvRlRkYTN2bmtMSXgxTFFZLU1OeC1mbk03d3k0MlBSQ3g2NjNHcWw1ZW1qVHRLSlpFbjB2WU9NbW4wSEdZZWd3SVlyQ0lJcjdYRktYRjRvRmRSMk1FRUU0aFZJSWFtalZyaHM?oc=5",
+          "publishedAt": "Fri, 20 Nov 2026 17:19:41 GMT"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Risk-off mood sweeps European stocks as AI concerns deepen",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS0RKQ2VWLVF2RE1Ka3Z5VkdoRWkyU2trTmtWQVJ6OUVZZkdqSnpSS3lFYmdFczd5NXlfYkJkTm5rcmljRXdKSm4zYVNBYTE4WTAtT0h0T0xEUWF1SVNvekF0VDI5cldqZEFfMGt5bkdjYko4QjJHYXBCd29JRDhjRGFOWFVmYzktanZXVGttV0NlWXdadlRnQWl6TFJ1aFdsRUhQWVJ3?oc=5",
+          "publishedAt": "Fri, 06 Nov 2026 08:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-21-03",
+      "headline": "金价急跌，市场关注多重因素共振",
+      "summary": "中华网报道称，金价出现急跌，多重因素共振压低价格。新浪财经同日也以“金价银价，大幅下跌”为题报道贵金属价格下跌。",
+      "concepts": [
+        {
+          "term": "黄金定价因素",
+          "explanation": "黄金价格通常受到实际利率、美元走势、通胀预期、避险需求、央行购金及市场仓位等因素共同影响。"
+        },
+        {
+          "term": "贵金属联动",
+          "explanation": "黄金和白银同属贵金属，但白银兼具工业属性，其价格还会受到制造业需求和经济周期预期影响。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "贵金属价格变化可能影响国内黄金开采、珠宝零售及投资需求，并改变部分企业库存估值。",
+        "globalEconomy": "黄金下跌可能反映避险需求、美元或实际利率预期发生变化，市场将关注其对全球金融条件的影响。",
+        "markets": "贵金属及相关矿业股波动可能加大，美元、美国利率和通胀数据将成为后续定价的重要观察变量。"
+      },
+      "sources": [
+        {
+          "publisher": "中华网",
+          "title": "金价为何急跌 多重因素共振压低价格",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HMzh4VVo4RzhPdkc1ZnlaeTdHNW5tbTBuc3F4QnVDSEhVRzBkVy1UbnVmM0FPVXRmek5sTXdxUTBINl9iVWQ3WElmV1dRcXVGVTB5MzhwdnZXTGxoNklqdEFPZVF0ZlVWMzgxTjF0Tlo?oc=5",
+          "publishedAt": "Sat, 21 Nov 2026 03:40:35 GMT"
+        },
+        {
+          "publisher": "新浪财经",
+          "title": "金价银价，大幅下跌！",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HOFFyZ00zc0YyOVVKNkpFX2dMWEJ0UmZJMDl6TlZfVFpRZjFOc3NRWHBpbFFEWjd3VzFCWE81R2h3TDA2NEJ3cmdSUEFPRlJpdi1vQWhsMUJONXYtal93REtERTVKWER0NFBxX1pEM2c4cXU4VzFtdg?oc=5",
+          "publishedAt": "Sat, 21 Nov 2026 03:11:04 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-21-04",
+      "headline": "A股指数集体跌出新低，锂矿板块跌幅突出",
+      "summary": "新浪财经报道称，锂电产业链景气寒意加深，A股指数集体跌出新低，锂矿板块成为“重灾区”。候选信息未提供指数及个股具体收盘数据。",
+      "concepts": [
+        {
+          "term": "锂电产业链",
+          "explanation": "该产业链覆盖锂矿开采、锂盐、电池材料、电芯及整车等环节，各环节盈利与库存周期通常相互影响。"
+        },
+        {
+          "term": "板块联动",
+          "explanation": "当某一上游行业的价格、库存或需求预期转弱时，板块内相关公司估值可能同步承压，并通过指数权重影响大盘表现。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "锂电产业价格和盈利承压可能影响相关制造业收入、资本开支及就业预期，但报道未提供具体宏观数据。",
+        "globalEconomy": "中国锂电产业链调整可能影响全球新能源产品供给、原材料贸易及电池成本变化。",
+        "markets": "A股阶段性波动可能提升市场对经济数据、产业政策和资金流动的关注，相关板块估值分歧或加大。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "锂电产业链寒意加深！A股指数集体跌出新低，锂矿板块成“重灾区”",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdTQtWWJ6UmlBaE5mNlpHeXNFMnV1Qnh1Tkw0MWRkSzQzNnNQRk40QlFvMkQ4dk9oRFZMRHNGd2FtTThIa1MyN2k3YmJGbVltSno5UzYzMDVIRkVzTGgybHY3b1ZEcDBEc1hfcFE4VkhhZHZXbEZHSkdiZExlNUI1SVBPY28?oc=5",
+          "publishedAt": "Sat, 21 Nov 2026 04:16:38 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-21-05",
+      "headline": "APEC中国年公布75项主要成果",
+      "summary": "中华网报道以图览形式梳理APEC中国年的75项主要成果，主题涉及共建亚太未来。候选摘要未列示各项成果的具体内容。",
+      "concepts": [
+        {
+          "term": "APEC",
+          "explanation": "亚太经济合作组织以推动亚太地区贸易投资自由化、便利化和经济技术合作among成员经济体为主要功能。"
+        },
+        {
+          "term": "区域贸易投资便利化",
+          "explanation": "减少通关和制度性交易成本、改善供应链连接及投资规则，可能促进区域企业扩大经贸往来。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "若相关成果涉及贸易、投资和产业链合作，可能影响中国参与亚太经贸协作的长期空间。",
+        "globalEconomy": "区域合作成果可能为亚太供应链、贸易往来及经济协同提供政策基础，但具体影响取决于后续落实。",
+        "markets": "市场可能关注成果涉及的行业、区域贸易、供应链及跨境投资方向，并等待更具体的实施安排。"
+      },
+      "sources": [
+        {
+          "publisher": "中华网",
+          "title": "图览APEC中国年75项主要成果 共建亚太新未来",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9peWNhTUZDaHUtbjdVZEZIU01jdm1OcTg3WkJjRzJRMkwtU3ZXVjdiNVU0R29LQ19GWDZpYkF3YU5xU0w2b3hUMy1DOTA3dmx6UVpMVTJvWjBfZ3hKbFVyWXJYWmRoRGZ2Vmx0RHpNLXQ?oc=5",
+          "publishedAt": "Sat, 21 Nov 2026 07:52:27 GMT"
+        }
+      ]
+    }
+  ],
+  "notes": "共选取5条候选来源中的可核验报道。APEC条目的候选摘要仅提供成果数量和主题，未提供75项成果明细，因此仅作概括性影响分析；部分报道缺少完整正文，摘要未补充候选信息之外的数据。"
+}

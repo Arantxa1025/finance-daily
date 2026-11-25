@@ -1,0 +1,161 @@
+{
+  "date": "2026-11-24",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-11-25T17:42:23+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-11-24-01",
+      "headline": "央行将开展8000亿元MLF操作",
+      "summary": "央行宣布将开展8000亿元MLF操作，相关报道将其视为释放流动性充裕信号。",
+      "concepts": [
+        {
+          "term": "中期借贷便利（MLF）",
+          "explanation": "中期借贷便利是央行向符合条件的金融机构提供中期资金的政策工具，其操作规模和期限会影响银行体系中期资金供给及流动性预期。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "中期资金供给可能得到补充，金融机构流动性状况或有所改善。",
+        "globalEconomy": "政策主要作用于国内金融市场，对全球经济的直接影响有限。",
+        "markets": "银行间市场资金面、国债收益率及人民币汇率可能据此受到关注。"
+      },
+      "sources": [
+        {
+          "publisher": "京报网",
+          "title": "央行最新宣布：将开展8000亿元MLF操作",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE15dTFlVk1TLVE1OFZfeEFqMUFPZGJqWDYyMTcwalRXMFFpeGtCSDhOZTRUblI5Q293VmhlWDdnNzdIdnJYZzg2QklvQ1ZQblFCbURiSG1vRkg2eHEzSHcwazl4U0JieXRwMzdFVXBKcE1xdw?oc=5",
+          "publishedAt": "Sun, 22 Nov 2026 12:57:31 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-24-02",
+      "headline": "央行开展5160亿元隔夜逆回购操作",
+      "summary": "央行于11月24日开展5160亿元隔夜逆回购操作。",
+      "concepts": [
+        {
+          "term": "逆回购",
+          "explanation": "逆回购是央行向金融机构买入短期债券等工具并约定未来回售资金的操作，有助于调节短期流动性。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "短期流动性投放可能缓解资金面波动，为银行体系平稳运行提供支持。",
+        "globalEconomy": "该操作属于国内公开市场操作，对全球经济的直接影响有限。",
+        "markets": "短端资金利率、债券收益率及股市风险偏好可能受到影响，市场将关注后续流动性变化。"
+      },
+      "sources": [
+        {
+          "publisher": "中国新闻网",
+          "title": "11月24日央行开展5160亿元隔夜逆回购操作",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94bkdpb0twTjBwUEpHZ3o4OThsSm1hVlRlT29WMV9sQUIyaTBLeURjNW5CYnJsUmhHcE9DNEJKRkgxUlo5MVdXYkRLbWJ5RzV5NTd3WGNvemFnajVuWnE2ZXdMSV9ENDBw?oc=5",
+          "publishedAt": "Tue, 24 Nov 2026 01:47:54 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-24-03",
+      "headline": "央行将在11月25日开展5000亿元7天期逆回购操作",
+      "summary": "央行表示，11月25日将开展5000亿元、期限为7天的逆回购操作。",
+      "concepts": [
+        {
+          "term": "7天期逆回购",
+          "explanation": "7天期逆回购是央行提供一周期短期资金的公开市场操作，主要影响银行体系跨周及短期资金供求。"
+        },
+        {
+          "term": "流动性管理",
+          "explanation": "流动性管理是央行通过公开市场操作等工具调节银行体系资金余缺，以维护货币市场平稳运行。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "跨周资金供给可能获得支持，银行体系流动性预期或趋于平稳。",
+        "globalEconomy": "对全球经济的直接影响有限。",
+        "markets": "货币市场利率和短期债券收益率可能随资金供求变化而波动。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "央行：11月25日将开展5000亿元7天期逆回购操作",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhZUl1T0JXMV8xS0hGb0drY3c3bG9rNXRtcVRxQmtkZy1EbmhlbEU0dEhmUVJvUVF2aktjVjJ4dUlKX3QzZFlPSVhORkxlbk13UDlNZC0wWjQwS3hsRGZ2M3Q2QWVPQTY1NzkzSUM3TlF5WWFVaGQxMi1qc21famM?oc=5",
+          "publishedAt": "Tue, 24 Nov 2026 09:17:07 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-24-04",
+      "headline": "欧洲央行管委希姆库斯称若通胀持续，2027年需进一步收紧政策",
+      "summary": "欧洲央行管委希姆库斯表示，如果通胀持续，2027年需要进一步收紧政策。",
+      "concepts": [
+        {
+          "term": "货币政策收紧",
+          "explanation": "货币政策收紧通常指央行提高政策利率或减少流动性，以抑制通胀需求和价格压力。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "对中国国内经济的直接影响有限，但可能影响跨境资本流动和人民币汇率预期。",
+        "globalEconomy": "欧洲货币条件可能进一步收紧，从而影响欧元区融资成本、增长前景及全球资金配置。",
+        "markets": "欧元、欧洲债券以及全球利率敏感型资产可能受到关注。"
+      },
+      "sources": [
+        {
+          "publisher": "手机新浪网",
+          "title": "欧洲央行管委希姆库斯：若通胀持续，2027年需要进一步收紧政策。",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLR1RFTHV0ell0cE1NWkZhNGQxZW5VTTU5Q1EtSTA2dklubk4talowa1ZaanhvZHRvUk05OF81MXFSckQzUzVsVDFqUU1ZLVU?oc=5",
+          "publishedAt": "Tue, 24 Nov 2026 08:36:46 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-24-05",
+      "headline": "国际金价大幅反弹，涨超4%",
+      "summary": "国际金价出现大幅反弹，报道显示涨幅超过4%。",
+      "concepts": [
+        {
+          "term": "黄金价格",
+          "explanation": "黄金价格受美元利率、实际利率预期、通胀避险需求、地缘风险及资金流向等多种因素共同影响。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "金价变化可能影响国内黄金开采、冶炼及零售交易，但传导范围有限。",
+        "globalEconomy": "黄金的避险属性可能使市场重新评估通胀、地缘风险和主要央行政策预期。",
+        "markets": "黄金及贵金属价格、美元指数和美债实际收益率可能成为相关资产定价的焦点。"
+      },
+      "sources": [
+        {
+          "publisher": "半岛网",
+          "title": "国际金价大幅反弹，金价涨超4%",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mM3QyNVRyY3dVQlRCZEJKR2ozc1l2YmYtYmt6SlJFNG5TbXYzU3dOUmUyZzMxc0h1cmYxdFhCb3lOc2VYRGg0ZTBObW5JeHNyWkV0eUJyWHdrU1pM?oc=5",
+          "publishedAt": "Tue, 24 Nov 2026 01:08:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-24-06",
+      "headline": "伊朗方面表示将加强霍尔木兹海峡管理",
+      "summary": "伊朗陆军司令哈塔米表示，在伊朗的条件得到满足之前，伊朗必须加强霍尔木兹海峡管理。",
+      "concepts": [
+        {
+          "term": "霍尔木兹海峡",
+          "explanation": "霍尔木兹海峡是连接波斯湾与阿曼湾的重要能源运输通道，其通行状况可能影响全球原油和天然气运输预期。"
+        },
+        {
+          "term": "地缘政治风险溢价",
+          "explanation": "地缘政治风险溢价是投资者因政治、安全或供应中断不确定性而要求的额外风险补偿，常反映在能源和避险资产价格中。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "国际能源价格及运输成本变化可能传导至国内生产与消费领域，输入性价格影响值得关注。",
+        "globalEconomy": "航运和能源供应不确定性可能上升，并影响全球通胀及经济增长预期。",
+        "markets": "原油、天然气、航运及避险资产可能对相关消息较为敏感，波动可能加大。"
+      },
+      "sources": [
+        {
+          "publisher": "手机新浪网",
+          "title": "伊朗陆军司令哈塔米表示，在伊朗的条件得到满足之前，伊朗必须加强霍尔木兹海峡管理。",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkOGoteTFtRXFSejRHaE1kWTkwVzZGN2I1VDZMVnFsVE9HeThzYUdYY0hCcDdiVVk5YmRGX2pDMF8tSTVfTGZiUG9aSmV4TUU?oc=5",
+          "publishedAt": "Tue, 24 Nov 2026 08:57:46 GMT"
+        }
+      ]
+    }
+  ]
+}

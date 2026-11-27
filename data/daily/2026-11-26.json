@@ -1,0 +1,208 @@
+{
+  "date": "2026-11-26",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-11-27T17:33:47+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-11-26-01",
+      "headline": "美国10月通胀仍未放缓，美股三大指数表现分化",
+      "summary": "新浪财经报道，美国股市周三反弹，道琼斯工业平均指数收高，抹去此前1100点跌幅；标普500指数和纳斯达克指数跌幅均收窄至不足1%。报道同时指出美国10月通胀仍未放缓。",
+      "concepts": [
+        {
+          "term": "通胀与货币政策",
+          "explanation": "通胀是衡量物价总水平变化的重要指标，其变化可能影响央行对利率路径的判断以及全球金融条件。"
+        },
+        {
+          "term": "股票指数",
+          "explanation": "股票指数用于反映一组代表性股票的整体表现，道指、标普500指数和纳指的走势常被用于观察美国股市变化。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "美国通胀走势可能通过利率预期、美元及全球资本流动影响中国企业的融资和汇率环境。",
+        "globalEconomy": "通胀未放缓可能继续影响主要经济体的政策预期与全球资产定价。",
+        "markets": "美股三大指数涨跌分化，亚洲市场可能继续关注美国通胀数据及其对科技股估值和风险偏好的影响。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "11月26日美股收盘：10月通胀仍未放缓道指周三反弹收高抹去1100点跌幅标普纳指跌幅收窄至不足1%",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb2lHMXl6TVJFZ0QwWUU5UHFOUDd5UVlOMnZfeWo2eUQtMXRLeERRV1M1WWtxN2RXTm45bEpEdWh0V09mRlVydllia2MzM0NPUXp0TVhYLTZxQndCdDF3MUFvNllaSFFBLVBTcEtCM2dlVVFoMXBScWNoVE9EbDRZYXA1NFptNUk?oc=5",
+          "publishedAt": "Wed, 25 Nov 2026 21:15:02 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-26-02",
+      "headline": "COMEX黄金被报道创1980年以来最差行情",
+      "summary": "新浪财经报道，COMEX黄金出现被描述为1980年以来最差的行情表现。候选信息未提供具体价格、跌幅及其他可核验数据。",
+      "concepts": [
+        {
+          "term": "COMEX黄金",
+          "explanation": "COMEX是美国商品交易所的期货市场，黄金期货价格反映市场在特定交割月份对黄金的定价。"
+        },
+        {
+          "term": "避险资产",
+          "explanation": "黄金通常被视为避险资产之一，其价格可能受到实际利率、美元、流动性及风险偏好的共同影响。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "黄金价格剧烈波动可能影响国内黄金生产、首饰零售及贵金属相关企业的经营与估值。",
+        "globalEconomy": "黄金波动可能反映全球通胀预期、实际利率变化和避险资金流向。",
+        "markets": "市场关注黄金与美元、美债收益率及其他风险资产的联动，以及波动是否向其他商品和股票板块传导。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "COMEX黄金，创1980年以来最惨行情",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HWnFPdGE5VXFrM1ptcllSWGFtc0Nud1ZXckpnOWhvXzFpNDlJeERCU3VTMFJlS2FMWlNGeXpJdF9SMGZnMVhMaDNzRzkwQlh0UnZrRDN6STdLRDBaM0F1Z19aLS1wcWxjZHVQVVMtT090cm9YM3c?oc=5",
+          "publishedAt": "Thu, 26 Nov 2026 07:44:39 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-26-03",
+      "headline": "A股三大股指高开，市场出现反弹",
+      "summary": "新浪财经报道，A股市场出现反弹，三大股指高开。候选信息未提供各指数具体开盘点位、涨跌幅或后续收盘表现。",
+      "concepts": [
+        {
+          "term": "A股",
+          "explanation": "A股是中国境内交易所上市股票的统称，主要包括上海、深圳和北京证券交易所的股票。"
+        },
+        {
+          "term": "市场反弹",
+          "explanation": "反弹通常指资产价格从阶段性低位回升，持续性仍取决于资金流向、盈利预期及宏观政策等因素。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "股市反弹可能改善企业融资和居民财富预期，但其宏观经济影响仍取决于市场持续性。",
+        "globalEconomy": "中国股市表现可能成为全球资金观察中国增长预期和人民币资产配置的重要信号。",
+        "markets": "三大股指高开反映短期情绪改善，市场后续关注开盘涨幅能否延续及成交与行业结构表现。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "A股反弹 三大股指高开",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93UzZSa3FNUzAtZHo2UlI2RUpaTDRvVzFmSVhDc0FUT0ZMUVVUYUNMc0t4UmJxMTBxWVJ0eE1hMUFkNDRLR1ZXV2ppVk1kSmNSRjVHc2phX2tCdThrNGQyQ0M0dEhpTk9PVU44NnpsSFZqTWNacnhyVA?oc=5",
+          "publishedAt": "Thu, 26 Nov 2026 01:53:02 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-26-04",
+      "headline": "印度股市11月涨超12%，月度表现领跑全球",
+      "summary": "每日经济新闻报道，印度股市11月涨幅超过12%，并在全球主要股指中领跑。报道将这一表现与AI相关投资联系起来。候选信息未提供具体指数名称和估值数据。",
+      "concepts": [
+        {
+          "term": "印度股市",
+          "explanation": "印度股市包括在印度主要交易所上市的证券，其价格变化受到当地增长、利率、资本流动及行业景气等因素影响。"
+        },
+        {
+          "term": "AI资本开支",
+          "explanation": "AI资本开支是企业和基础设施投资者为计算、模型及相关设施投入的资金，其预期可能推动相关产业板块估值变化。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "印度资本市场活跃可能强化当地融资和消费信心，并对区域资金配置产生影响。",
+        "globalEconomy": "印度资产吸引力上升可能影响全球资本流向以及新兴市场资金再平衡。",
+        "markets": "市场关注印度股市领涨能否延续，以及AI产业预期是否向其他市场相关板块扩散。"
+      },
+      "sources": [
+        {
+          "publisher": "每日经济新闻",
+          "title": "AI避风港！ 印度股市11月涨超12%， 领跑全球",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52ZzFzeGc2LURDTzgwSlYwTHpCNEd0YUVYNnZKVTE3Y3ByNzNmNDVXLXlDLTctTDE2akM2Q2JXbWJEblZ6c0pZVkc5enVDQUNldlpseTNxUS1qYTVVRXM5X1I4YUFKZw?oc=5",
+          "publishedAt": "Thu, 26 Nov 2026 05:35:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-26-05",
+      "headline": "爱奇艺收到纳斯达克低价警示，进入180天整改窗口期",
+      "summary": "中华网报道，爱奇艺股价跌破1美元合规线，并收到纳斯达克低价警示，180天整改窗口期由此开启。",
+      "concepts": [
+        {
+          "term": "纳斯达克上市规则",
+          "explanation": "纳斯达克对持续交易价格低于最低合规要求的上市证券设有整改与退市相关规则。"
+        },
+        {
+          "term": "整改窗口期",
+          "explanation": "整改窗口期通常指公司在规定期限内提升股价、满足合规要求或采取其他措施以避免后续处置的阶段。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "事件可能影响中概股合规风险定价，并强化市场对中国企业海外上市治理与信息披露的关注。",
+        "globalEconomy": "美国交易所合规规则可能继续影响中资企业的上市安排、融资渠道及跨境资本流动。",
+        "markets": "市场关注爱奇艺股价能否在整改期内恢复合规，以及相关警示对中概股风险偏好的影响。"
+      },
+      "sources": [
+        {
+          "publisher": "中华网",
+          "title": "爱奇艺股价跌破1美元合规线：收到纳斯达克低价警示，180天整改窗口期开启",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuTElZaXkwTTB6VndwUmRrS1BIdUxfMW9iUGoyUVZQd0dJanpHbzFQanctQUlWWlE1WE9Mc2NTWUhPUWlIZ1kzYlkxaDdYWXJZMkdHeGV2d1BHNDVfSDQtcWlZWC10QW5pd0dpWUFnaXhDdw?oc=5",
+          "publishedAt": "Thu, 26 Nov 2026 04:07:13 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-26-06",
+      "headline": "香港上市企业回购活跃，多家公司披露11月26日回购",
+      "summary": "证券之星报道显示，敏华控股当日回购293.2万股，耗资约612.17万港元；中国心连心化肥回购27万股，斥资248.24万港元；途虎-W回购6.82万股，耗资73.78万港元；心泰医疗回购1.6万股，斥资约19.48万港元；柠萌影视回购1.37万股，斥资3.09万港元；泡泡玛特回购32万股，耗资4431.26万港元。",
+      "concepts": [
+        {
+          "term": "股份回购",
+          "explanation": "股份回购是公司使用资金购回其已发行股份的行为，可能减少流通股份数量并调整每股指标。"
+        },
+        {
+          "term": "资本配置",
+          "explanation": "资本配置是企业将资金用于经营、投资、融资及股东回报等用途的决策过程。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "多家香港上市企业同步回购，反映部分企业正利用可用资金进行资本运作，但不能据此推断整体经营趋势。",
+        "globalEconomy": "中资企业的回购行为可能影响境外投资者对中国公司治理和股东回报的观察。",
+        "markets": "市场可能关注回购规模占公司股本和成交额的比重，以及回购对每股收益、流通盘和公司信心的边际影响。"
+      },
+      "sources": [
+        {
+          "publisher": "证券之星",
+          "title": "敏华控股(01999)11月26日耗资约612.17万港元回购293.2万股_经济时评_财经 - 证券之星",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3S3lnZGxrRjZndlRSWTJoQkdXVU9Ld3ZxRm1EY2xsVnU4dVc3OG9raGQ4ZTQ5WktHV3Y1M2tvR0VMelpaMkxNM1NrUkpjbzdHLVluZmtCSU1WeTFiQkVTUQ?oc=5",
+          "publishedAt": "Thu, 26 Nov 2026 13:51:44 GMT"
+        },
+        {
+          "publisher": "证券之星",
+          "title": "中国心连心化肥(01866)11月26日斥资248.24万港元回购27万股_经济时评_财经 - 证券之星",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9meG54WXd6WW1fRWVvbGkxMnRYOG9Ua3Nsc3hOVGprX3RYNUFUN3VlWEozV1BGeHd6eVQyZ3dVZzVCQlNQaFpmMXQwb1N2eUxXSHp3U0F1QkJGTW5hQ040VQ?oc=5",
+          "publishedAt": "Thu, 26 Nov 2026 11:24:58 GMT"
+        },
+        {
+          "publisher": "证券之星",
+          "title": "途虎-W(09690)11月26日斥资73.78万港元回购6.82万股_经济时评_财经 - 证券之星",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LWld4Nl93QkZtVFo0bXZfY0l1REZXa2ZkdnE0NWxlZ3ZSd1p2a1prZHZWYWRaZkVjUFZVdnNKX3Y3ZDdBM0RRbWZQWE5LcU9UNTB4akg4cWZSaDZBX2QtSw?oc=5",
+          "publishedAt": "Thu, 26 Nov 2026 11:21:56 GMT"
+        },
+        {
+          "publisher": "证券之星",
+          "title": "心泰医疗(02291)11月26日斥资约19.48万港元回购1.6万股_经济时评_财经 - 证券之星",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLMkh4T1k3VkdiS1IzSU5tVGZTalNSbEFMS0R6ckI0clAtbXlxYnpQNmFTYVR3SXp0UWVlN1B0R2hUTFQ3NWQ2MVBvMjFDYnBWckZsY2NYdGlTSFNzOVhsWg?oc=5",
+          "publishedAt": "Thu, 26 Nov 2026 10:35:21 GMT"
+        },
+        {
+          "publisher": "证券之星",
+          "title": "柠萌影视(09857)11月26日斥资3.09万港元回购1.37万股_经济时评_财经 - 证券之星",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4weWtUamE1VzM5NC02RGtsY2ZXYi1UYVVXVmpHaFlPc1JaR2oweEdnajZKcnJVbUtFQ0pLS1RzYWtaUVY2RzBUM2dDbnkwaDYtM0VNUHIxbHBBMEhyQXh5Ng?oc=5",
+          "publishedAt": "Thu, 26 Nov 2026 10:10:13 GMT"
+        },
+        {
+          "publisher": "证券之星",
+          "title": "泡泡玛特(09992)11月26日斥资4431.26万港元回购32万股_经济时评_财经 - 证券之星",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRc3pTdThZRTZnS1BaNUF5S19sS2tvT0FmWnZNcXNUVDVxazRFTnhFTU16dTFBa1VVLVlBNTNJUlFrNmxVc01SWE5md2lBUTNHMG1NQ0d1SlYxdEZhOG1qdQ?oc=5",
+          "publishedAt": "Thu, 26 Nov 2026 09:20:27 GMT"
+        }
+      ]
+    }
+  ],
+  "notes": "候选来源中多条为栏目、节目或机构主页，缺少可核验正文；本版仅选取标题和摘要能够支持具体事实的条目。原文发布时间按候选列表保留；其中欧洲央行人事候选发布时间晚于本日期，未纳入本期。"
+}

@@ -1,0 +1,156 @@
+{
+  "date": "2026-11-27",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-11-28T16:46:33+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-11-27-01",
+      "headline": "央行开展7940亿元隔夜逆回购操作",
+      "summary": "中国新闻网报道，中国人民银行于11月27日开展7940亿元隔夜逆回购操作。",
+      "concepts": [
+        {
+          "term": "公开市场操作",
+          "explanation": "中央银行通过公开市场买卖证券调节银行体系短期资金供给，逆回购通常向市场提供流动性。"
+        },
+        {
+          "term": "隔夜逆回购",
+          "explanation": "以短期国债等为抵押品向市场借入资金的操作，期限通常为一天。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "操作规模可能对银行体系短期资金供给和资金面预期产生影响。",
+        "globalEconomy": "该操作主要涉及中国国内金融市场，对全球经济的直接影响有限。",
+        "markets": "市场可能关注资金利率、债券收益率及银行间市场流动性变化。"
+      },
+      "sources": [
+        {
+          "publisher": "中国新闻网",
+          "title": "11月27日央行开展7940亿元隔夜逆回购操作",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LRDViYlJ5NjlWV3B3ajNUQndHS3lYVmM1aU5jSkN3VFMzOXc5NWVfTnRoSWJibjY1N1R5WUFPX19XNF9ZWmZ4SkdNYjVkazlkUUVGdDBjV241dE40WXlGbWYtNDVSVkN4?oc=5",
+          "publishedAt": "Fri, 27 Nov 2026 01:31:20 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-27-02",
+      "headline": "央行出台新规，取消贷款罚息利率上下限",
+      "summary": "新浪财经报道，央行出台相关新规，取消贷款罚息利率上下限。",
+      "concepts": [
+        {
+          "term": "贷款罚息",
+          "explanation": "借款人在贷款逾期等违约情形下，按照相关规则承担额外资金成本。"
+        },
+        {
+          "term": "利率市场化",
+          "explanation": "利率政策通常通过减少行政约束、增强金融机构自主定价空间，提高资金配置效率。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "新规可能影响银行罚息定价方式、贷款合同执行及借款人违约成本。",
+        "globalEconomy": "相关规则主要作用于中国境内信贷市场。",
+        "markets": "市场可能关注银行净息差、信贷投放、贷款利率及银行板块表现。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "央行出台新规，取消贷款罚息利率上下限",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRVBOSU45UVU2SWFINW9SakF3U21YNkJJdnVVcXVtZnl4c0FXeWlVaFBJLXlZWVNRWmlfS3ppeEh0aUhWRXNuSlNfTlVEYkpzbHpVQUNrSVppTGRlR2xHNDVBUmg2MDd5MVpQNUxOT2tmMFZRNkVsR001NmVPRDBQTVhvVQ?oc=5",
+          "publishedAt": "Fri, 27 Nov 2026 17:09:35 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-27-03",
+      "headline": "证监会严肃查处两人编造传播股市误导性信息",
+      "summary": "中国经营网报道，证监会查处两人编造、传播股市误导性信息案件。",
+      "concepts": [
+        {
+          "term": "市场操纵",
+          "explanation": "通过不当影响交易价格或交易行为获取不当利益，可能破坏市场公平和价格发现。"
+        },
+        {
+          "term": "投资者保护",
+          "explanation": "监管机构通过信息披露、执法和投资者教育，降低虚假信息造成的损害。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "加强查处可能有助于改善资本市场信息环境并提升投资者信心。",
+        "globalEconomy": "该事件对中国境内资本市场监管具有直接意义。",
+        "markets": "市场可能关注相关案件的处罚结果、投资者情绪及信息真实性。"
+      },
+      "sources": [
+        {
+          "publisher": "中国经营网",
+          "title": "两人编造传播股市误导性信息 证监会严肃查处",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzQW16U2ZYWVdQQy1tSzI5RnBwV3J1aFJJWXAxalRYa0hGcTMxZ0V4VFBMenZFUGpBTm1PakhsM1VBdkJUMG95bHAtU2cxN1MtUnJVYy1ZbDZDaW1aY09HeDZn?oc=5",
+          "publishedAt": "Fri, 27 Nov 2026 14:23:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-27-04",
+      "headline": "A股主要成长指数上涨，科创50指数涨超4%",
+      "summary": "新浪财经报道，创业板指涨超3%，科创50指数涨超4%，算力硬件股集体回暖。",
+      "concepts": [
+        {
+          "term": "成长股",
+          "explanation": "通常指盈利增长潜力较高、估值对利率和预期变化较敏感的股票。"
+        },
+        {
+          "term": "风险偏好",
+          "explanation": "投资者承担市场波动风险以获取潜在回报的意愿，常影响高波动资产表现。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "成长板块上涨可能反映市场对科技产业增长预期的变化，但单日行情不足以代表整体经济趋势。",
+        "globalEconomy": "该报道主要反映中国境内股票市场表现。",
+        "markets": "市场可能继续关注科技板块成交、盈利预期及资金风格变化。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "快讯：创业板指涨超3% 科创50指数涨超4% 算力硬件股集体回暖",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lOG9LTEhCcVh2ekhYNEVJRkRadVpETG11Q1Jaay1fWEU0N3I3eXNkVEVWODJoRXlVaVNMMWtodkNUSnJEaGYzdkxON3pYZ1BQVElKaHhUZ2dkMGtJUzdFT2hqcGllaGZyREUyaGJoanJFUWI2eE9v?oc=5",
+          "publishedAt": "Fri, 27 Nov 2026 03:13:20 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-27-05",
+      "headline": "原西班牙央行行长德科斯将出任欧洲央行行长",
+      "summary": "新浪财经报道，原西班牙央行行长德科斯将出任欧洲央行行长；每日经济新闻也报道其预计将出任下一任欧洲央行行长。",
+      "concepts": [
+        {
+          "term": "央行行长",
+          "explanation": "欧洲央行行长负责领导货币政策决策与执行，对利率及金融条件具有重要影响。"
+        },
+        {
+          "term": "货币政策预期",
+          "explanation": "市场会依据新任 leadership 的政策立场及沟通方式调整对利率路径的预期。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "该人事变化主要影响欧洲经济，对中国国内经济的直接影响有限。",
+        "globalEconomy": "欧洲央行政策立场可能影响欧元区通胀、利率预期及汇率。",
+        "markets": "市场可能关注欧元、欧洲国债收益率及其他主要央行政策的相对变化。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "原西班牙央行行长德科斯将出任欧洲央行行长",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc01UbjM5VFNpQ01HMUVVQnhDNkt5M0gwRlpER1Nhd3cxMHA5OVRDSEpabThseW8xb29IVG0tbHhYOXlQZ2tSZVdBSkRybTZNb0VlMGtLZU9DLU82djAtSGtZclV4NklyaUloVlRENFBaYWpVa1otNUxNMXAtRlBwektxME5Xd1U?oc=5",
+          "publishedAt": "Thu, 26 Nov 2026 21:03:51 GMT"
+        },
+        {
+          "publisher": "每日经济新闻",
+          "title": "西班牙央行前行长德科斯预计将出任下一任欧洲央行行长",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WbHRrc2xOakw1VFl6OTVWbHk3djNNWXM3Tm1tdFkzUWQwQ3I5VlJEaVpIcW9RWjdhQzJxYnAyQkRLTFI0V2V5OHhuSndxV2JhLXJPZzc5blA3ODVpbUxGMWlvdjhQQQ?oc=5",
+          "publishedAt": "Fri, 27 Nov 2026 01:01:00 GMT"
+        }
+      ]
+    }
+  ],
+  "notes": "部分候选来源仅提供标题和简短摘要，未列出正文细节；以上仅选取标题信息相对明确、能够核验的5条报道。"
+}

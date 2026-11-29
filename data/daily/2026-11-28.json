@@ -1,0 +1,178 @@
+{
+  "date": "2026-11-28",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-11-29T16:30:42+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-11-28-01",
+      "headline": "美国就业增长稳定，美联储关注重点或仍集中于通胀",
+      "summary": "彭博报道称，美国就业增长保持稳定，美联储将继续把通胀作为政策关注重点。报道提及就业与通胀数据将是评估美国经济及货币政策环境的重要依据。",
+      "concepts": [
+        {
+          "term": "货币政策与通胀",
+          "explanation": "当就业保持稳定时，央行通常可在不急于调整就业支持政策的情况下，更集中地评估通胀压力及其持续性。"
+        },
+        {
+          "term": "就业增长",
+          "explanation": "就业变化反映劳动力市场状况，并可能通过工资、收入和消费影响经济活动与通胀。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "美国就业稳定有助于维持居民收入和消费预期，但若通胀仍具黏性，政策宽松空间可能受限。",
+        "globalEconomy": "美国货币政策预期可能影响美元、全球融资成本及国际资本流向。",
+        "markets": "市场将继续关注就业和通胀数据对美联储利率路径、美元及美债收益率的定价影响。"
+      },
+      "sources": [
+        {
+          "publisher": "Bloomberg",
+          "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5",
+          "publishedAt": "Sat, 28 Nov 2026 21:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28-02",
+      "headline": "美国黑色星期五线上消费额同比增长11%，创131亿美元新高",
+      "summary": "路透社报道，美国黑色星期五线上消费额同比增长11%，达到131亿美元的新高。消费者在通胀仍具黏性的背景下继续寻找折扣商品。",
+      "concepts": [
+        {
+          "term": "消费支出",
+          "explanation": "消费支出是衡量居民需求和零售活动的重要指标，在线销售数据还可反映消费渠道的变化。"
+        },
+        {
+          "term": "黑色星期五",
+          "explanation": "黑色星期五通常指美国感恩节次日，零售商通过促销活动集中刺激年末消费。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "线上消费创新高显示年末零售需求保持韧性，但折扣促销也反映消费者对价格的敏感度。",
+        "globalEconomy": "美国消费数据可能影响市场对美国需求韧性的判断，并对零售、支付和物流相关企业形成示范效应。",
+        "markets": "市场关注该数据对零售企业收入预期、电商平台表现及美国消费周期判断的影响。"
+      },
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "title": "US Black Friday online spend rises 11% to a new high of $13.1 billion",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNTJIWUpidWRfdHdlYTBGRHFseHBGSm9rQnVTNzBfSGhZQnBnUFJFRVE2TDlCM3JSNEpieHJISnBhNDVsODZxYTktRjRrLVc1OFB1VnhWd0h4UktMa0JwSzBQdGlsUFU1RnRJWFdXMVJUWnBxcVdkdjltS1kyajFpSHE3RkhCZFM4aVlIQkJBVGFWWU9jblFFUXB1bGg3UlZ6SU85VTh2R09KWGNKWnBfZ3BjdnZXZ0FXdWx5UUZsSVBwUzNvSVFGaTZvZURqTnVIWGow?oc=5",
+          "publishedAt": "Sat, 28 Nov 2026 15:52:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28-03",
+      "headline": "伊朗里亚尔跌至约300万里亚尔兑1美元，接近历史低位",
+      "summary": "路透社报道，在通胀和制裁影响下，伊朗里亚尔兑美元跌至接近300万里亚尔兑1美元的历史低位附近。汇率压力反映出当地通胀、货币购买力下降及外部约束的影响。",
+      "concepts": [
+        {
+          "term": "汇率贬值",
+          "explanation": "本币兑外币汇率下跌意味着购买外币所需的本币增加，通常与通胀压力、资本外流或外部约束有关。"
+        },
+        {
+          "term": "恶性通胀风险",
+          "explanation": "当价格上涨与货币贬值相互强化时，居民生活成本会快速上升，汇率波动也可能进一步扩大。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "伊朗居民面临进口商品成本上升和实际收入缩水压力，政府财政与金融稳定压力可能加大。",
+        "globalEconomy": "伊朗里亚尔大幅走弱可能增加区域外汇市场波动，并对风险偏好及能源贸易预期产生间接影响。",
+        "markets": "市场关注伊朗汇率、制裁政策及伊朗相关能源资产和区域货币的波动。"
+      },
+      "sources": [
+        {
+          "publisher": "Reuters",
+          "title": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
+          "publishedAt": "Sat, 28 Nov 2026 19:34:42 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28-04",
+      "headline": "AI数据中心建设热潮加剧美国建筑劳动力压力",
+      "summary": "CNBC报道，美国AI数据中心建设热潮正在给建筑劳动力市场带来压力。相关基础设施需求扩大后，工程建设能力与人力资源供给之间的矛盾受到关注。",
+      "concepts": [
+        {
+          "term": "AI数据中心",
+          "explanation": "AI数据中心是部署算力、服务器和人工智能模型基础设施的专用设施，其建设需要大量工程与专业人员。"
+        },
+        {
+          "term": "劳动力供给约束",
+          "explanation": "当特定行业需求快速增长而专业劳动力增长有限时，招聘难度和项目成本可能上升，并形成瓶颈。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "建筑劳动力趋紧可能推高数据中心建设成本和工期，并影响相关基础设施投资节奏。",
+        "globalEconomy": "AI基础设施投资规模可能继续影响电力设备、工程服务、服务器及半导体供应链需求。",
+        "markets": "市场关注AI产业链中可能受益于资本开支扩张的公司，同时也会评估劳动力瓶颈对利润率和项目交付的影响。"
+      },
+      "sources": [
+        {
+          "publisher": "CNBC",
+          "title": "AI data center boom strains construction labor across the U.S.",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZlk5SXpqS0dld25tZjVZb0dndDNRaG0zS01pU2p0WUlQdl9EV3N6Q3h0T2F3ekdzbV9vazFDRWdEajByOHV3bUt5V2lJZ3NHSkpWWjBuc2N2dkY0NVZ4TlJfN21LanJ3aThJMUNLZkxDOWNuS1c4QWxsRW9pc1BmREw0TkE1WEdXTXJ1cWgxSdIBlAFBVV95cUxQQldXT0NtOGotNWMxTUxEUVktZkhiS3FYRHFPLVUzSU9zN3BvSzkyQmpZRlpmSnVnczFGd0taY1ZXNDJZM1drMW8wZXlqMTRnT3RqNU1FdFYtR1hZeG9tVFBWdXZHU3lkNUNqbXZsMElSejN2cnBVejNDTTUwR3lMVkFnVkF5WFBEbVotUGctaW5JN21F?oc=5",
+          "publishedAt": "Sat, 28 Nov 2026 14:00:01 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28-05",
+      "headline": "加密货币市场集体下跌，24小时全网爆仓超过4亿元",
+      "summary": "中华网报道，加密货币市场出现集体跳水，24小时内全网爆仓金额超过4亿元。该信息反映高波动资产市场在短周期内出现显著下跌及杠杆头寸平仓。",
+      "concepts": [
+        {
+          "term": "杠杆爆仓",
+          "explanation": "当抵押资产价值不足以覆盖杠杆头寸时，交易所可能强制平仓，从而放大价格波动。"
+        },
+        {
+          "term": "加密资产波动",
+          "explanation": "加密资产通常具有较高波动性，市场情绪、流动性变化和杠杆头寸可能共同影响短期价格。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "加密资产下跌对依赖相关交易、托管或挖矿业务的地区和企业收入可能形成压力，但整体宏观影响通常较为间接。",
+        "globalEconomy": "若风险厌恶向其他高波动资产传导，全球市场情绪可能受到短期扰动。",
+        "markets": "市场关注加密资产价格、杠杆规模、交易所流动性以及相关股票和稳定币市场风险的变化。"
+      },
+      "sources": [
+        {
+          "publisher": "中华网",
+          "title": "加密货币市场集体跳水 24小时全网爆仓超4亿",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mRUtTUHVTUFBkU05NS003SVQxOHBQbWtyZmFTbk9maE9LbzBaYTktWFVFTndoU19kMk9Mc3N4Y0FyVWQzeWpraC1kQ0Z6SjRNc19qQkZCQ0dsRzlHN2h6ZkZCX25jN3JROTlZdzMtWWM?oc=5",
+          "publishedAt": "Sat, 28 Nov 2026 14:33:32 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28-06",
+      "headline": "杭州制造借助人工智能加快产业升级",
+      "summary": "新浪财经报道，杭州制造正借助人工智能描绘新的产业图景。候选信息显示，当地制造企业正加快探索人工智能应用与产业升级。",
+      "concepts": [
+        {
+          "term": "人工智能与制造业",
+          "explanation": "人工智能可用于生产流程优化、质量检测、研发设计和供应链管理，其效果取决于企业应用场景与配套能力。"
+        },
+        {
+          "term": "产业升级",
+          "explanation": "产业升级指产业结构向更高附加值、更高技术含量和更强生产效率方向演进。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "AI与制造业融合可能提高部分行业生产效率，并加快技术改造和数字化人才需求。",
+        "globalEconomy": "杭州制造业的智能化进展可能成为中国制造参与全球产业链竞争的一个观察窗口。",
+        "markets": "市场可能关注AI应用相关企业、制造业数字化服务商及工业智能设备的订单与需求变化。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "杭州制造借势AI渐绘新图景 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mWHJ6anFJTDY4RzNqUFpXN25aSW8zVThRWmpaRUpRZ2lxVUU4YzNvMmtXdGRvSkY5M2hyMDVnTVVfMjI3Nzc4LWtFR1lpWWpBVEYweDVSYWhzMFF4WWdWT0JWV0c4aV9HV1hhZktIQnAwWW5obU9VNg?oc=5",
+          "publishedAt": "Sat, 28 Nov 2026 10:07:16 GMT"
+        }
+      ]
+    }
+  ],
+  "notes": "候选来源中部分条目仅提供标题和简短摘要，未披露具体调整内容、数据口径或完整事实细节，故仅选取标题与摘要可支持核验的条目；未纳入评论性、来源时间超出期次日期且缺乏完整事实信息的候选新闻。"
+}

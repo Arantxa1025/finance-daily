@@ -1,0 +1,178 @@
+{
+  "date": "2026-11-29",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-11-30T17:40:22+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-11-29-01",
+      "headline": "A股重要调整将实施，报道称近4000亿元增量资金即将进场",
+      "summary": "新浪财经相关报道标题称，一项重要调整自次日起实施，近4000亿元增量资金即将进入A股市场；候选来源未提供调整的具体制度内容及资金构成。",
+      "concepts": [
+        {
+          "term": "增量资金",
+          "explanation": "指在原有市场资金规模之外新增的可用资金，其规模、来源和进入节奏可能影响股票市场流动性与资金供求。"
+        },
+        {
+          "term": "市场流动性",
+          "explanation": "指资产在市场中的成交和资金周转能力，充裕的流动性通常有助于降低交易摩擦，但实际影响仍取决于资金结构。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "若报道所述资金如期进入，或对境内资本市场资金供给形成支持，并提升市场对相关改革和流动性安排的预期。",
+        "globalEconomy": "该报道主要涉及中国境内资本市场，对全球经济的直接影响有限。",
+        "markets": "市场可能关注资金实际流向、增量资金构成及后续成交变化，实际市场表现仍可能受到估值、盈利和外部环境影响。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经_金融信息服务商",
+          "title": "A股利好来了：重要调整明起实施 近4000亿增量资金即将进场",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVHhsclN3a2FpR3ZwbENmUjNIeU1WMDFXWkNGU1Z1blVISTNzUWdScjBNOFdkMkdwRE5sc3oxX3FMM2paRGpsZnQ2eGRKRDVNbm9qV3JHN2RLdFhSTzdCSnJxdFpuR2N5dXBfZ01pUE1JT0hFZUp0QTBkT29ScGtwc0Fvdw?oc=5",
+          "publishedAt": "Sun, 29 Nov 2026 02:29:51 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-02",
+      "headline": "韩国考虑扩大股市稳定基金，并暂不倾向全面禁止卖空",
+      "summary": "新浪财经报道称，韩国考虑将股市稳定基金规模扩大至20万亿韩元，同时暂不倾向全面禁止卖空。",
+      "concepts": [
+        {
+          "term": "股市稳定基金",
+          "explanation": "通常指在市场承压时为改善流动性和稳定市场预期而安排的资金机制，其效果取决于启用条件、规模及运作方式。"
+        },
+        {
+          "term": "卖空",
+          "explanation": "指借入证券后卖出，通常用于对冲、价格发现或投机；卖空限制变化可能影响市场流动性和波动特征。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "政策讨论主要影响韩国资本市场，短期内可能改变市场参与者对波动和流动性的预期。",
+        "globalEconomy": "若实施，可能对亚洲市场风险偏好产生一定外溢影响，并通过区域资金流动传导至其他市场。",
+        "markets": "韩国股市资金供求和卖空交易可能受到影响，投资者将关注稳定基金规模、具体规则及政策落地时间。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "韩国考虑将股市稳定基金规模扩大至20万亿韩元，暂不倾向全面禁止卖空",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BQVBvc2M2cldiTXRnZ2tWYkJNa2RZZEVyZFJ1V1RYZEx5aFI3VVN6UFNsNHYweThCX0JQSnk3WGt6LUVzczljZG1xVFAtUU9tOU1rX3BxcnM1Tm9uX3pSb0dSZmEyMTZkQWtuZ1FzY2NiakxlTl9XMw?oc=5",
+          "publishedAt": "Sun, 29 Nov 2026 04:58:54 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-03",
+      "headline": "美联储进入静默期，政策制定者关注通胀范围扩大",
+      "summary": "The National报道称，美联储已进入静默期，政策制定者认为通胀呈现扩大趋势。候选来源未提供静默期结束时间或具体政策决定。",
+      "concepts": [
+        {
+          "term": "美联储静默期",
+          "explanation": "指决策者沟通受到限制的特定阶段，通常出现在重要会议前后，以减少政策信号对市场预期造成过度扰动。"
+        },
+        {
+          "term": "通胀扩大",
+          "explanation": "一般指价格压力从少数商品或服务扩散至更广泛领域，可能影响实际收入、融资成本和央行政策考量。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "通胀范围变化可能影响美国居民实际购买力和企业成本，也可能通过利率与汇率影响其他经济体。",
+        "globalEconomy": "全球市场将关注美国通胀与就业信息对美联储后续政策路径的影响，美元、全球融资成本和跨境资本流动可能随之波动。",
+        "markets": "债券、美元及风险资产可能继续围绕美联储政策预期定价；通胀若持续扩大，可能强化市场对利率维持较高水平的关注。"
+      },
+      "sources": [
+        {
+          "publisher": "The National",
+          "title": "US Fed enters quiet period as policymakers see inflation broadening",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdzlPUHF5bHAyM3ZnXzVlb2sxU1BmQzRpTmJ2TDVSM29zdll6VVpscFdWYkhXSXNKdmh3U0NSM3V1b0ZsVUpOZFo4U1FyMmtyTnpZeEtWZFJrUzQ2Ukc2d0xtZmZ1UlZPMURqTHRWMEdXMTRTZmczZ2cxOFA3NFRnNmhnYXFkMFNFYWhDMjRNSEdMdk9UWWdvX005bFhCbjVZX0NJX01taDUzc1BUa3JLcVhjbVo5TjVvMmF4M0ZuY1lhaGk0clhN?oc=5",
+          "publishedAt": "Mon, 30 Nov 2026 07:40:58 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-04",
+      "headline": "伊朗货币对美元汇率跌至每美元300万里亚尔",
+      "summary": "半岛电视台报道称，伊朗货币对美元汇率达到每美元300万里亚尔的新水平，反映当地货币承受贬值压力。",
+      "concepts": [
+        {
+          "term": "汇率贬值",
+          "explanation": "指一国货币兑换其他货币的价格下降，可能由外部冲击、通胀、资本流动或政策因素共同驱动。"
+        },
+        {
+          "term": "外汇储备与汇率干预",
+          "explanation": "中央银行可通过外汇储备买卖本币来影响汇率供求，但可持续性取决于储备规模和市场预期。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "货币贬值可能提高进口商品和服务的本币成本，并影响通胀、居民实际购买力及企业进口投入。",
+        "globalEconomy": "伊朗汇率波动可能增加地区金融不确定性，并影响能源、航运及外汇市场对地缘风险的定价。",
+        "markets": "市场可能关注里亚尔、伊朗外汇市场及区域避险资产表现，相关波动也可能向周边货币和风险资产传导。"
+      },
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Iran’s currency hits grim new milestone of 3 million rials to the dollar",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRUV5SHVqTkd5WmZyakgxOVFpQ21HdndRVVc0NGtwSDhzaGxXWG1vUkEtV0dKSG91WDlPRm9odHRQenFLQUJHYnBuTEt6T2VXaHgwa3VMX0N4cm1SNHpJbmZTMV9TRXhzTHc1VHlyZTZITFpFWUdlbVNLaWdxRGJ3NVZXbTJ5S05obzZmd3RxZDI0NGdRaGFnQXdhNUZSX19KUWhwYjNwY1FJSXZEZVFRam56Ylplb0HSAbwBQVVfeXFMUHJ2b0lacmFTNWJrQXotWkdSVlVrVUxlZkRLZkxxOEtoSldqZlNnSlZ2YVN0MjBmN2ZUZWs4bmlMa2xBYkpiLTg2TU00cHczdjV5cUJUYmhwbmNCT1pzSjl1MkVHa2MyaEJSblBJd2ZEdTBGMkZsN2pIeTNvRmN4eXJYZVpfbHJIU0J5NGN6U2tQV3hNTVZuSndKTHpidnkzd3RVeGNXV2tOSmN5OGhacExkbFJkSzFScmZCRzE?oc=5",
+          "publishedAt": "Sun, 29 Nov 2026 13:52:14 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-05",
+      "headline": "欧洲严寒或推高能源价格，IEA称能源体系难以恢复至战前状态",
+      "summary": "BBC Business报道称，国际能源署署长Fatih Birol表示，难以想象能源体系会恢复到战前状态，并警告欧洲严寒可能令能源价格进一步上升。",
+      "concepts": [
+        {
+          "term": "能源价格传导",
+          "explanation": "能源成本上升可通过交通、工业和电力等渠道传导至企业成本及消费价格，但传导程度取决于能源结构、政策和对冲安排。"
+        },
+        {
+          "term": "能源安全",
+          "explanation": "指以可负担且可靠的供应满足经济活动需要，供应来源多元化、储备能力和需求弹性均会影响能源安全。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "欧洲严寒若推高天然气、电力和燃油成本，可能增加居民能源支出及工业生产成本，并对通胀形成压力。",
+        "globalEconomy": "欧洲能源需求和价格变化可能影响全球天然气、原油及电力市场，并通过贸易和通胀渠道影响其他经济体。",
+        "markets": "市场可能关注欧洲能源期货、天然气与原油价格，以及公用事业、运输和能源密集型行业的成本变化。"
+      },
+      "sources": [
+        {
+          "publisher": "BBC Business",
+          "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+          "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "Sun, 29 Nov 2026 08:54:20 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-06",
+      "headline": "黑色星期五支出增长近6%，消费重点集中于科技产品",
+      "summary": "CNN报道称，黑色星期五支出增长近6%，消费者关注重点为科技产品。候选来源未提供具体金额、地区拆分及统计口径。",
+      "concepts": [
+        {
+          "term": "零售销售",
+          "explanation": "反映消费者购买商品和服务的规模及变化，是观察需求、消费信心和经济活动的重要指标之一。"
+        },
+        {
+          "term": "促销消费",
+          "explanation": "指因折扣和促销安排而提前或增加发生的消费，短期数据可能受到促销周期和商品供给影响。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "科技产品促销支出增长可能反映部分消费需求，但仅凭黑色星期五单日数据不足以判断整体消费趋势。",
+        "globalEconomy": "若相关消费趋势在多个经济体同步出现，可能影响跨境零售、物流和科技供应链需求。",
+        "markets": "市场可能关注消费电子、零售电商、支付及物流企业的经营表现，同时留意促销需求对后续消费节奏的影响。"
+      },
+      "sources": [
+        {
+          "publisher": "CNN",
+          "title": "Black Friday spending climbs nearly 6% with a focus on tech products",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1aYXlfRklpMU5rRUs2Vlh5ZWpCb1UyVDNCTXMtQ3FIN05zU2kzbUFoTk80SDAySjFtbUp0S0puYUlHWmRwdzh6aTYwYV85WTF1LWM0aDZMc1ZvbkFhblBndE1ldTFOQUNtSXp2alA3QXQ4bTJsajgwd093?oc=5",
+          "publishedAt": "Sun, 29 Nov 2026 17:35:56 GMT"
+        }
+      ]
+    }
+  ],
+  "notes": "候选来源中部分文章发布时间晚于本期日期但按UTC换算落在2026年11月30日，已保留原始publishedAt。已剔除标题信息不足、明显为观点复盘或内容关联度较低的候选；涉及美国消费者监管阈值、菲律宾比索及欧洲政治等候选因候选摘要未提供足够可核验事实，未纳入本期。"
+}

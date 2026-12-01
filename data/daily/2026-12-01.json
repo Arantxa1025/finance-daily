@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-12-02T01:11:55+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-12-01-01",
+      "headline": "中国央行开展13970亿元隔夜逆回购操作",
+      "summary": "中国新闻网报道，中国人民银行12月1日开展13970亿元隔夜逆回购操作。",
+      "concepts": [
+        {
+          "term": "逆回购",
+          "explanation": "央行买入有价证券并约定未来回购，通常用于向银行体系提供短期流动性。"
+        },
+        {
+          "term": "流动性管理",
+          "explanation": "中央银行通过短期资金投放和回笼，调节银行间市场资金供求及短期利率波动。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "大额隔夜逆回购可能改善银行体系短期资金供给，市场关注后续资金面及政策利率变化。",
+        "globalEconomy": "操作主要影响中国银行间市场，对全球经济的直接影响有限。",
+        "markets": "货币市场短端利率和银行间资金价格或受到影响，债券市场亦可能关注流动性变化。"
+      },
+      "sources": [
+        {
+          "publisher": "中国新闻网",
+          "title": "12月1日央行开展13970亿元隔夜逆回购操作",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nTEhsSTRDVHhIS1hpUldtcGduNlJlNHo3UWRVX08tdXYzQlVoS0VnQkF1VlVQbGI5TUFyaTVoRWpyRWNYXzFlcG5paU8tVmE0a1pvU2owTkpxNmZiOG5Cc0ZRaE5FQUI0?oc=5",
+          "publishedAt": "Tue, 01 Dec 2026 01:33:49 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-02",
+      "headline": "巴西央行预计2026年通胀走高、2027年增长放缓",
+      "summary": "南美侨报网报道，巴西央行最新预测显示，2026年通胀将走高，2027年经济增长将放缓。",
+      "concepts": [
+        {
+          "term": "央行预测",
+          "explanation": "央行基于宏观数据和模型对通胀、产出及政策路径作出的前瞻性估计，并非已经实现的经济结果。"
+        },
+        {
+          "term": "通胀与增长组合",
+          "explanation": "通胀走高和经济放缓并存时，货币政策可能在抑制需求与稳定物价之间面临权衡。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "对中国国内经济的直接影响有限，但巴西需求变化可能影响部分商品出口需求。",
+        "globalEconomy": "巴西增长放缓及其货币政策取向可能影响新兴市场资金流向、汇率和大宗商品需求预期。",
+        "markets": "市场可能关注巴西雷亚尔、巴西国债及大宗商品相关资产波动。"
+      },
+      "sources": [
+        {
+          "publisher": "南美侨报网",
+          "title": "巴西央行最新预测：2026通胀走高，2027增长放缓",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN2Y2Qm5JRXZXcVdYYWptNTFBM25nb1pBMkZLMFE5dDBxMkt5clduM0ZQQV9yV0ZyRndQUlBjQmx6Q3E0eTNuM290bXpDTDFCSkF2WTZwSjR1X3dteGI5T2hIZ3prME8xQVBCTTNmTnVDR3VtOE54VkJhbzF6NmJQZ0JpOXB2OVRkczVlUm1R?oc=5",
+          "publishedAt": "Mon, 30 Nov 2026 18:28:19 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-03",
+      "headline": "美国天然气期货涨超6%，报3.586美元/百万英热",
+      "summary": "新浪网报道，美国天然气期货上涨超过6.00%，报3.586美元/百万英热。",
+      "concepts": [
+        {
+          "term": "天然气期货",
+          "explanation": "以未来约定价格交易的天然气金融合约，其价格反映市场对供需、运输和库存等因素的预期。"
+        },
+        {
+          "term": "能源价格传导",
+          "explanation": "天然气价格上涨可能通过发电、供暖和工业用能成本影响企业成本及居民能源支出。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "国际天然气价格上涨可能影响中国进口成本、能源企业收益以及部分工业和居民用能价格。",
+        "globalEconomy": "天然气供需和价格变化可能影响欧洲及亚洲能源采购成本，并改变能源市场预期。",
+        "markets": "天然气期货及能源相关资产波动可能加剧，电力、LNG和部分化工品种亦受关注。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪网",
+          "title": "美国天然气期货涨超6.00%，现报3.586美元/百万英热。",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1kNmhDbFBDMGdyUlh0bThrbjJ4WUdRTFc0ZnE0SnNoREVnR2dfTGlaU2RmdFptd29PU3VKUnVRVHEzc3NSVjNBbUVHdTQyYk0?oc=5",
+          "publishedAt": "Tue, 01 Dec 2026 15:53:09 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-04",
+      "headline": "上海原油连续主力合约日内上涨4%，报620.70元",
+      "summary": "新浪网报道，上海原油连续主力合约日内上涨4%，报620.70元。",
+      "concepts": [
+        {
+          "term": "原油期货",
+          "explanation": "以原油为标的的期货合约，价格受全球供需、库存、地缘风险、美元及资金预期共同影响。"
+        },
+        {
+          "term": "连续主力合约",
+          "explanation": "连续主力合约用于观察当前市场最活跃原油期货合约的连续价格表现，不能直接等同于单一到期合约价格。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "油价上涨可能抬高交通、化工和制造等行业成本，并对居民出行及生活支出形成传导压力。",
+        "globalEconomy": "国际原油价格变化可能影响主要经济体的通胀预期及能源进口国贸易条件。",
+        "markets": "原油期货波动或带动石油石化、能源运输及商品相关资产受到关注，汇率市场亦可能关注美元和通胀预期。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪网",
+          "title": "上海原油连续主力合约日内涨4%，现报620.70元。",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qa2JRYmI3OGd6XzQyVkloQkdmQ1lrZHdCeWx0ZnY3c1IxY3kxTEJHR0pFX3IwUG1YcTctMVMxbzYwM2NtOWVpb3M5cmtKcjA?oc=5",
+          "publishedAt": "Tue, 01 Dec 2026 15:07:05 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-05",
+      "headline": "福特拟结束德国汽车生产，相关工厂约2300个岗位受影响",
+      "summary": "CNBC报道，福特计划结束其位于德国科隆尼尔工厂的车辆生产，并可能计提最高22亿美元费用；相关报道称约2300个岗位将受到影响。BBC报道称，该工厂已有超过100年的汽车生产历史，福特认为无法找到使该厂实现盈利的途径。",
+      "concepts": [
+        {
+          "term": "产能重组",
+          "explanation": "企业根据成本、需求和战略调整生产地点与规模，通常会涉及资产减值、费用确认和就业变化。"
+        },
+        {
+          "term": "电动汽车转型",
+          "explanation": "汽车产业向电动化转型时，传统产能规模、产品需求和成本结构可能需要同步调整。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "对中国国内经济的直接影响有限，但欧洲汽车供应链、就业和投资预期可能受到影响。",
+        "globalEconomy": "欧洲汽车产业调整可能反映电动车竞争、成本压力及区域产能重构趋势。",
+        "markets": "福特相关汽车股、欧洲汽车制造商及电池产业链可能受到关注，市场也将评估重组费用的影响。"
+      },
+      "sources": [
+        {
+          "publisher": "CNBC Top News",
+          "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
+          "url": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
+          "publishedAt": "Tue, 01 Dec 2026 15:07:46 GMT"
+        },
+        {
+          "publisher": "BBC Business",
+          "title": "Ford to end car production in Germany after more than 100 years",
+          "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "Tue, 01 Dec 2026 13:54:09 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-06",
+      "headline": "Anthropic称发现加密技术理论弱点，当前安全系统暂不受影响",
+      "summary": "BBC报道，Anthropic称其研究发现加密技术存在理论弱点，但相关结果不会对当前安全系统造成影响，同时对在线安全的未来提出疑问。CNBC报道称，其人工智能驱动研究发现了量子计算可利用的捷径，影响美国两项后量子密码标准的数学基础。",
+      "concepts": [
+        {
+          "term": "后量子密码",
+          "explanation": "后量子密码是为应对量子计算可能带来的密码学威胁而设计的加密标准体系。"
+        },
+        {
+          "term": "网络安全",
+          "explanation": "网络安全依赖软件、硬件、身份认证和加密机制共同防护；发现理论层面的弱点不意味着现有系统已遭现实攻击。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "可能促使相关机构关注密码标准升级与网络安全投入，对宏观经济和国内企业的直接影响因行业而异。",
+        "globalEconomy": "密码标准演进可能影响全球网络安全体系、跨境数字基础设施和科技产业合规成本。",
+        "markets": "网络安全、密码技术及部分软件和云服务企业可能受到更多关注，相关技术风险定价或将变化。"
+      },
+      "sources": [
+        {
+          "publisher": "BBC Business",
+          "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "Tue, 01 Dec 2026 08:40:34 GMT"
+        },
+        {
+          "publisher": "CNBC Top News",
+          "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+          "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+          "publishedAt": "Tue, 01 Dec 2026 14:32:54 GMT"
+        }
+      ]
+    }
+  ]
+}

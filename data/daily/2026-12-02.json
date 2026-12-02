@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-12-03T06:34:44+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-12-02-01",
+      "headline": "中国人民银行开展7060亿元隔夜逆回购操作",
+      "summary": "中国人民银行于12月2日开展7060亿元隔夜逆回购操作；同期披露信息显示，11月中期借贷便利（MLF）净回笼2000亿元。",
+      "concepts": [
+        {
+          "term": "逆回购",
+          "explanation": "央行向金融体系短期注入资金的操作，有助于调节市场流动性。"
+        },
+        {
+          "term": "中期借贷便利（MLF）",
+          "explanation": "央行向符合条件的金融机构提供中期资金的工具，净回笼反映该工具当月资金投放与到期规模之差。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "公开市场资金投放可能影响银行体系流动性及短期资金面，市场同时关注MLF净回笼后的流动性变化。",
+        "globalEconomy": "中国货币市场操作可能通过人民币汇率、跨境资本流动和区域资金价格对国际市场产生间接影响。",
+        "markets": "利率与资金面可能对债券、股票及银行等利率敏感资产的定价产生影响，实际影响仍取决于后续政策操作。"
+      },
+      "sources": [
+        {
+          "publisher": "中国新闻网",
+          "title": "12月2日央行开展7060亿元隔夜逆回购操作",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vNU5VMl9MS21ZdXk2RGNZSXhseEU2Zk9pTENHczRSdElyNVJ0Z2x5Qjh2bGdZd1A0NjhsWkRYWUlRMzBFQ25jWlVPNm1jSGhxZFdvd3VsaGZ0ZTRiUmQxTG1EREF4ampD?oc=5",
+          "publishedAt": "Wed, 02 Dec 2026 01:34:29 GMT"
+        },
+        {
+          "publisher": "每日经济新闻",
+          "title": "央行：11月中期借贷便利（MLF）净回笼2000亿元",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zd2tmN3hWcHdDeF9QTnNlOFdnd0J3XzhDUXE1VnR5eWNvX2N6Y2poWmMyeG1iX1FYRVNfekFvMExCb3VtUnotNS1FOUZkckE5allDRGZQYmNXT2c4aG5tZE1GUG9JZw?oc=5",
+          "publishedAt": "Wed, 02 Dec 2026 10:16:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-02",
+      "headline": "日元跌至7月以来最低，市场关注东京当局干预可能",
+      "summary": "报道称日元跌至7月以来最低水平，交易员密切关注东京当局干预汇市的可能性。另一则报道指出，美联储鹰派预期升温，或推动日本央行加快加息。",
+      "concepts": [
+        {
+          "term": "汇率干预",
+          "explanation": "货币当局通过在外汇市场买卖本币与外币等方式影响汇率走势。"
+        },
+        {
+          "term": "货币政策分化",
+          "explanation": "不同经济体央行采取不同政策取向时，利率预期差异可能影响跨境资本流向与相对汇率。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "日元走弱可能影响日本进口成本、通胀和居民实际购买力；有关报道未提供对中国的具体影响数据。",
+        "globalEconomy": "日本央行与美联储的政策预期分化可能加剧外汇市场波动，并影响全球投资者对套息交易和主要货币走势的判断。",
+        "markets": "外汇市场将关注日本当局是否干预以及主要央行官员表态，亚洲货币和部分风险资产可能随之波动。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "日元跌至7月以来最低 交易员密切关注东京当局干预可能性",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMVVWZHNlMjRtZDVhbjd1Rjk1VXdTUGlYVjI1Z1Z6RnlMNkRRN3BzNHp1ZDlQTmVOMkY3OXd6MVE1ZWZjV3pzV0FWa2tGN28yYkFxWU1tY1hEMzRpd1J1bnVUbUEzLU9CVlBQeTZtclJaNmIyNVFheE9veTA0Y2xYUDZ2YWpSZXM?oc=5",
+          "publishedAt": "Tue, 01 Dec 2026 17:22:34 GMT"
+        },
+        {
+          "publisher": "金融界",
+          "title": "美联储鹰派预期升温，或倒逼日本央行加速加息！",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SNWRzTS1KMEhHQlN5TWU3cHBMQmk2Z2FIZnVkbHNvUFhoUW5lcWxqNTAwMnpqTVRvNjVrb1N4NXJ1b081NUoxdWxjZ1dWZ2w5Tk40Yy1LRHpfbVpFUjZjWlozOA?oc=5",
+          "publishedAt": "Wed, 02 Dec 2026 09:02:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-03",
+      "headline": "金价出现逾13年来最大跌幅，大宗商品集体承压",
+      "summary": "报道称金价创逾13年最大跌幅，大宗商品价格集体承压。瑞银同时将年底金价目标下调至4250美元，并认为央行购金需求仍可支撑其长期表现。",
+      "concepts": [
+        {
+          "term": "避险资产",
+          "explanation": "黄金通常被视为避险资产，其价格受利率预期、美元走势、风险偏好及实际利率等因素共同影响。"
+        },
+        {
+          "term": "央行购金",
+          "explanation": "央行购买黄金可增加官方部门黄金持有量，并可能影响黄金市场的结构性需求。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "黄金及大宗商品价格变化可能影响国内相关行业成本和收入，但候选报道未提供具体行业数据。",
+        "globalEconomy": "大宗商品普遍承压可能反映市场对全球增长、供需或风险偏好的重新定价，也可能影响主要经济体的通胀预期。",
+        "markets": "黄金、矿业及其他商品资产可能继续受到美元、利率预期和央行购金消息影响，波动风险值得关注。"
+      },
+      "sources": [
+        {
+          "publisher": "中华网",
+          "title": "金价创逾13年最大跌幅 大宗商品集体承压",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tWlR2X1h5OVBadEdQcVpibHpfNkstelUzU3pxU1FJUURsb2dNN2hmc0owa3Jnb25qbDNBQlJoQWx0Zm9laTlkUC1yWXJNdjQ4RlZKWXZrd0NoQVh3ZVRUSklKRU5uOHNtczlncjZCNXg?oc=5",
+          "publishedAt": "Wed, 02 Dec 2026 04:44:16 GMT"
+        },
+        {
+          "publisher": "金融界",
+          "title": "瑞银：下调年底金价目标至4250美元 长线仍看好央行购金需求支撑",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lWUREc2NaX042MlhCZEVBei1Hd01HTktNVEQ1LThfdzFpdWc0TlRSRmZEOFktNkNrYmZDU2czMGpoMml6a1JnUl9LS2EtOWtMenBQV21IQVVLejNRNU4wVU9GOC1HZw?oc=5",
+          "publishedAt": "Wed, 02 Dec 2026 11:55:52 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-04",
+      "headline": "英国央行决策层对进一步加息存在分歧",
+      "summary": "英国央行副行长Breeden表示，进一步加息并非定局，凸显货币政策决策层内部存在分歧。",
+      "concepts": [
+        {
+          "term": "加息周期",
+          "explanation": "加息通常指中央银行提高政策利率，以抑制通胀或收紧金融条件。"
+        },
+        {
+          "term": "货币政策不确定性",
+          "explanation": "当决策层对后续利率路径存在分歧时，市场对未来政策走向的定价可能更容易波动。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "报道聚焦英国决策层分歧，对中国经济的直接影响有限。",
+        "globalEconomy": "英国利率路径的不确定性可能影响英镑、英镑资产及全球资金配置，并改变投资者对主要央行政策分化的判断。",
+        "markets": "英镑和英国债券可能对后续通胀数据及央行表态较为敏感，欧洲市场波动或受到间接影响。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "英国央行副行长Breeden称进一步加息并非定局 凸显决策层分歧",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNHh6cW1lVHNLWWx3R2RfZFhOdzZwOXJLWGZ3T1FzVmZtLW92TWFzVk9zdVZCMlhzTFZlY0xUVEp3RXJxeVFtX3IwX0pBSmlQMmphNmdEQzRBM0U5RENoci1SMy1YZFdnSC1ZekdvTV9yR1FsZi1SQ3hMZXNEU296Qi0xZUZaRFk?oc=5",
+          "publishedAt": "Tue, 01 Dec 2026 20:15:55 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-05",
+      "headline": "中国外汇交易中心支持外汇交易直通多边央行数字货币桥结算",
+      "summary": "报道称，中国外汇交易中心支持外汇交易直通多边央行数字货币桥结算。",
+      "concepts": [
+        {
+          "term": "央行数字货币桥",
+          "explanation": "央行数字货币桥利用区块链等技术连接不同货币区的央行数字货币与支付基础设施。"
+        },
+        {
+          "term": "跨境结算",
+          "explanation": "跨境结算是资金跨境转移和清付的过程，结算效率及成本是金融市场关注的重要指标。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "该举措可能推动跨境支付基础设施和结算服务发展，并为贸易及投资结算提供更多渠道。",
+        "globalEconomy": "多边央行数字货币桥若被更多采用，可能提升不同货币区之间的结算效率，并影响国际支付体系协作。",
+        "markets": "跨境支付、数字金融及银行相关业务可能受到关注；实际业务规模和影响仍取决于后续落地情况。"
+      },
+      "sources": [
+        {
+          "publisher": "移动支付网",
+          "title": "中国外汇交易中心支持外汇交易直通多边央行数字货币桥结算",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZbUlVcVdHTURWODV0bFgwYkVTbWgwa3hpWTR5ajk4Mmg2dlhYS1hvanotVzFReDFPcFlkUW1YYUkyYlNDTjVia3praXVzd1pTMWpRa1JRZjVoVXNaYVdISllldw?oc=5",
+          "publishedAt": "Wed, 02 Dec 2026 01:35:46 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-06",
+      "headline": "“2026中国企业500强”发布，275家企业营收超过千亿元",
+      "summary": "据报道，2026中国企业500强榜单发布，其中275家企业营业收入超过千亿元，国家电网居首。",
+      "concepts": [
+        {
+          "term": "营业收入规模",
+          "explanation": "营业收入反映企业一定时期内的销售规模，是衡量大型企业经营体量的常用指标之一。"
+        },
+        {
+          "term": "产业集中度",
+          "explanation": "头部企业营收占比和排名结构可用于观察产业集中程度及大型企业的发展状况。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "大型企业营收规模可能反映重点行业的经营韧性和集中度变化，但榜单本身不代表盈利或增长质量。",
+        "globalEconomy": "中国企业整体规模变化可能影响全球产业链、贸易和投资预期，具体影响取决于行业构成及海外经营情况。",
+        "markets": "榜单企业及其所在行业的经营表现可能受到市场关注，但营收排名不等同于证券价格表现。"
+      },
+      "sources": [
+        {
+          "publisher": "中华网财经",
+          "title": "“2026中国企业500强”出炉：275家营收超千亿，国家电网居首（附榜单）",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mREhmc0dnaHhqMldTMHdQUWhKX0xyTnZsYU5tdkpNc0k2VzZrYmpKS092bjlHU2o4VE5WZjZTRnJyR2NYUzN0ODJpWUg2ckNNdjhfbnZjSlRJelVZSjItSG9Xd2RweVN5VUNuRUtheUZDUVU?oc=5",
+          "publishedAt": "Wed, 02 Dec 2026 02:35:06 GMT"
+        }
+      ]
+    }
+  ],
+  "notes": "共选取6条可核验候选来源；部分来源仅提供标题与摘要，相关事实和数据均严格限于候选信息。"
+}

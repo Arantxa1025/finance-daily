@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-12-04T09:54:29+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-12-03-01",
+      "headline": "央行将于12月4日开展8000亿元买断式逆回购操作",
+      "summary": "中国人民银行公告称，12月4日开展8000亿元买断式逆回购操作，期限为3个月。",
+      "concepts": [
+        {
+          "term": "买断式逆回购",
+          "explanation": "央行向市场提供中期流动性的一种货币政策工具，有助于调节银行体系资金供给和市场流动性。"
+        },
+        {
+          "term": "公开市场操作",
+          "explanation": "央行通过公开市场工具对基础货币和短期利率进行调节，以实现稳健的货币政策目标。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "操作规模较大，市场可能关注其对银行体系中期资金供给和流动性预期的影响。",
+        "globalEconomy": "中国中期流动性投放可能为亚洲市场流动性环境带来边际影响，但具体效果仍取决于后续政策安排和市场资金面。",
+        "markets": "货币市场短端利率和资金面可能受到关注；债券市场或据此评估流动性预期变化。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "央行：12月4日开展8000亿元买断式逆回购操作 期限为3个月",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVWxoV1hLZnctQ1F6ZHRRbFVMcnkwdHZiMXdmLVRSY3QzTjlGMmhSOThLNkp6LWpRYk53R1Q2MmVMeG1SOEE4TmxpQzlXeV82T0E4cUdZR3RMeXlfUF9PZFc3cWp5aXp6NDY0elZib1RaZGs0dEpHZHdJY2c1a05iUVRRVXVrUTQ?oc=5",
+          "publishedAt": "Thu, 03 Dec 2026 09:04:52 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-02",
+      "headline": "央行开展4510亿元隔夜逆回购操作",
+      "summary": "中国人民银行12月3日开展4510亿元隔夜逆回购操作。",
+      "concepts": [
+        {
+          "term": "隔夜逆回购",
+          "explanation": "央行短期向市场注入资金的操作工具，可调节金融机构短期流动性。"
+        },
+        {
+          "term": "资金面",
+          "explanation": "资金面反映银行间市场资金供给和资金价格状况，与银行负债成本及金融资产定价密切相关。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "短期流动性投放可能改善银行间资金供给，市场将关注后续资金利率和公开市场操作变化。",
+        "globalEconomy": "该操作主要影响中国国内资金面，对全球经济的直接影响相对有限。",
+        "markets": "银行间回购利率及短期债券市场定价可能受到影响，相关波动性值得市场关注。"
+      },
+      "sources": [
+        {
+          "publisher": "中国新闻网",
+          "title": "12月3日央行开展4510亿元隔夜逆回购操作",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rNTFwNmJpQkV2RUdZcUllUk5zVUNNY05FRk5uS2QyX1h6eEhzZHJrLWRCUVVpTjllOHkyWkVidDV6RkpIdmNhY2JBdUs5QnYxMUpUazlHOUhEVDhHbEwzdy1yc21EamM1?oc=5",
+          "publishedAt": "Thu, 03 Dec 2026 01:36:02 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-03",
+      "headline": "央行提出完善人工智能企业融资支持体系",
+      "summary": "央行提出进一步完善人工智能企业融资支持体系。相关报道还提到，央行将稳妥推进人工智能在货币政策形势分析、金融风险识别等领域的应用。",
+      "concepts": [
+        {
+          "term": "科技金融",
+          "explanation": "科技金融通过金融工具和制度安排支持科技创新及企业融资，融资环境是科技企业发展的重要条件。"
+        },
+        {
+          "term": "人工智能应用金融",
+          "explanation": "将人工智能用于金融分析、风险识别和业务管理，可能提升信息处理效率，但也需要关注模型风险和数据治理。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "融资支持体系进一步完善后，人工智能企业获取金融资源的渠道和效率可能受到影响。",
+        "globalEconomy": "中国支持人工智能企业融资及金融应用的举措，可能成为全球科技产业和金融政策观察的组成部分。",
+        "markets": "人工智能、算力基础设施及相关金融服务板块可能受到政策预期影响，市场关注具体配套措施落地。"
+      },
+      "sources": [
+        {
+          "publisher": "zqrb.cn",
+          "title": "央行：进一步完善人工智能企业融资支持体系",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1yQWhUZmxUaFFuRGJvYkNnWTMzQjI2WFlMR0MwTzgzRWV1V09FeU95cTF2aTV5NExRUDJ3WWJhREhFWFJSdWQzeWQzRGtsaEx0WFZlbHk4c1ZoOHVZdFNyVlh2Q3Z3b3RzYV8xQXBsanFQRnhnMm1hUUhwX1U?oc=5",
+          "publishedAt": "Thu, 03 Dec 2026 04:53:00 GMT"
+        },
+        {
+          "publisher": "金股讯",
+          "title": "潘功胜：央行将稳妥推进人工智能在货币政策形势分析、金融风险识别等领域应用- 7×24 快讯",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8zTFVrZko1bGdvZ1RJTHIwQXBEYy13dXZjWllpWldUbFktY0w3TlRZUTgxb0pkS2pRNDdUMjRKVFgyTEdRMHhTbExLVF9EUQ?oc=5",
+          "publishedAt": "Thu, 03 Dec 2026 01:54:20 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-04",
+      "headline": "央行报告提出推进公募基金改革三项任务",
+      "summary": "相关报道显示，央行报告提出产品谱系、业绩比较基准和利益绑定同步推进三项公募基金改革任务。",
+      "concepts": [
+        {
+          "term": "公募基金改革",
+          "explanation": "公募基金改革涉及产品结构、业绩评价、投资者保护和持有人利益等制度安排。"
+        },
+        {
+          "term": "业绩比较基准",
+          "explanation": "业绩比较基准用于衡量基金投资表现，有助于增强评价标准的一致性和可比性。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "改革任务可能影响公募基金行业的产品体系、评价机制及投资者保护安排。",
+        "globalEconomy": "公募基金监管与产品评价机制调整可能受到国际市场参与者关注，但主要影响集中于中国资本市场。",
+        "markets": "基金产品结构、费率竞争和行业竞争格局可能发生变化，相关公司及产品市场表现受到关注。"
+      },
+      "sources": [
+        {
+          "publisher": "中国经营网",
+          "title": "产品谱系、业绩比较基准、利益绑定同步推进 央行报告圈定公募改革三件事",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xdERVS28xUjJjdzJhbmVHYUk5Y1B2d1VhSFB4VXNJQ0c2RnVJSUtqMTNJLU5BMlBOS0lGOTlkOEljbEhBSWdoSENuYmY4aVhaMGVrblhSeFNXekFsZVE3UkpR?oc=5",
+          "publishedAt": "Thu, 03 Dec 2026 05:25:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-05",
+      "headline": "日韩股市集体高开",
+      "summary": "12月3日，日韩股市集体高开。",
+      "concepts": [
+        {
+          "term": "区域股市联动",
+          "explanation": "区域市场之间可通过资金流向、风险偏好及宏观预期相互影响，股市同步波动是常见现象。"
+        },
+        {
+          "term": "风险偏好",
+          "explanation": "风险偏好反映市场参与者对经济和资产价格波动的承受能力，并会影响不同风险资产的配置。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "日韩市场走高可能反映区域风险偏好变化，对中国经济的直接影响有限。",
+        "globalEconomy": "日韩是重要经济体，其股市表现可作为观察亚洲商业周期和全球资金情绪的参考。",
+        "markets": "亚太资产定价及跨境资金流向可能受到关注，市场同时关注后续成交量和涨势持续性。"
+      },
+      "sources": [
+        {
+          "publisher": "中国基金报",
+          "title": "日韩股市集体高开",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xel9ieVBha0p5YlpGVzRaTkctU2pRdUN6TlIwX2FoU1hIeTQyNG1SWGgtVHY0enR4UW51Wk1BLUE3aG1oQm1lZFMwMkszQjdTMGl1elNzdDdfUld6SmdHRUdhUVJaMlI4UGF2emhqbUJIR3dGU3RIeFJR?oc=5",
+          "publishedAt": "Thu, 03 Dec 2026 00:34:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-06",
+      "headline": "墨西哥总统称比索近期波动不会对墨西哥经济构成重大影响",
+      "summary": "墨西哥总统表示，比索近期波动不会对墨西哥经济构成重大影响。",
+      "concepts": [
+        {
+          "term": "汇率波动",
+          "explanation": "汇率变化反映一国货币与其他货币之间的相对价值波动，可能通过进出口价格、资本流动和债务成本影响经济。"
+        },
+        {
+          "term": "外部冲击缓冲",
+          "explanation": "经济主体对汇率波动的承受能力，受到外汇储备、贸易结构、货币政策空间和风险定价等因素影响。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "相关表态有助于稳定市场预期，但比索后续走势仍取决于外部利率、贸易及资金流动等因素。",
+        "globalEconomy": "墨西哥比索及墨西哥经济预期可能影响拉美资产定价，并受到全球投资者关注。",
+        "markets": "墨西哥比索、当地债券和股票的波动可能受到政策沟通影响，市场将关注官方表态后的实际汇率反应。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "【环球财经】墨西哥总统：比索近期波动不会对墨西哥经济构成重大影响",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSURoSTQ1X3FlUlFqYTgxMnNoQU9oRXFjTDc2XzFMZkJjNkhjeWJfNDN6MjJEc255R29MNDBDWE92dF9QcUdzbElScURNTnl5ODZMZlQxVlp6ekVERjkzTmpUa3EzZmQ3NzdrRllud3RCbkJ1eFAyWTdfNWxXdjM4elNCLUlxUmExV3gtbVNyWQ?oc=5",
+          "publishedAt": "Thu, 03 Dec 2026 08:09:17 GMT"
+        }
+      ]
+    }
+  ],
+  "notes": "候选来源中有多条标题相互印证或补充同一事件，已合并编排；其他来源因内容重复、属于评论或未提供足够可核验事实，未单独列入。"
+}

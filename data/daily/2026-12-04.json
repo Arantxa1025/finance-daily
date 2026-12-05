@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-12-05T16:54:35+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-12-04-01",
+      "headline": "央行今日开展8000亿元买断式逆回购",
+      "summary": "据zqrb.cn报道，央行开展8000亿元买断式逆回购操作。",
+      "concepts": [
+        {
+          "term": "买断式逆回购",
+          "explanation": "央行向金融市场提供中期流动性的一种货币政策工具，有助于调节资金供求和市场流动性。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "流动性投放可能影响银行体系资金面及短期融资条件。",
+        "globalEconomy": "该操作主要涉及国内货币政策，对全球经济的直接影响有限。",
+        "markets": "市场关注资金利率、债券收益率及金融板块表现。"
+      },
+      "sources": [
+        {
+          "publisher": "zqrb.cn",
+          "title": "央行今日开展8000亿元买断式逆回购",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5VQVppWThDWVVpb0dVSnEzZ1VKNWVpMkdPUlZyNlo4Z1BYWDUtNFNYM1p3UHotOTd1R1BxcF9EYzQzb255d0ZuVGFTdE9EdnRVa1pwQzRGR25sdDNxbzlSdmpaMkx4NkJibnN0ZDRDeUtMcjRRZm05Zkl3?oc=5",
+          "publishedAt": "Thu, 03 Dec 2026 17:32:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-02",
+      "headline": "央行开展2230亿元隔夜逆回购操作",
+      "summary": "据大河财立方报道，央行开展2230亿元隔夜逆回购操作。",
+      "concepts": [
+        {
+          "term": "隔夜逆回购",
+          "explanation": "央行在短期市场流动性偏紧时向金融机构提供资金，通常影响隔夜资金利率及后续流动性预期。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "操作可能缓解短期流动性压力，并影响金融机构资金安排。",
+        "globalEconomy": "该操作属于国内公开市场操作，对全球经济的直接影响有限。",
+        "markets": "市场关注银行间资金利率、债券市场及金融股表现。"
+      },
+      "sources": [
+        {
+          "publisher": "大河财立方",
+          "title": "央行开展2230亿元隔夜逆回购操作",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BWDlyNTNsenJxQzBJOGczZkpQQ3I4Y2prV0NGSUtvV2JMSExNN0MzeUNNOFJ0Q2pId0hEM1RnRlBpZS1VN05vdmJldFJqQnY0QlRz?oc=5",
+          "publishedAt": "Fri, 04 Dec 2026 01:21:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-03",
+      "headline": "人民币中间价站上四年多高点，与美元呈现“双强”格局",
+      "summary": "据新浪财经报道，人民币中间价站上四年多高点，与美元呈现“双强”格局。",
+      "concepts": [
+        {
+          "term": "人民币中间价",
+          "explanation": "人民币中间价是人民币汇率定价的重要参考，反映汇率政策取向与市场供求等因素的综合影响。"
+        },
+        {
+          "term": "双强",
+          "explanation": "通常指人民币和美元相对其他主要货币均表现较强，汇率变化可能影响跨境资金和进出口企业结算。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "人民币相对强势可能影响出口企业汇兑和进口成本，并对跨境资本流动产生影响。",
+        "globalEconomy": "人民币与美元同步偏强可能影响全球美元指数、亚洲货币表现及跨境资产配置。",
+        "markets": "市场关注人民币汇率、纺织等出口行业、外汇市场及港股表现。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "人民币中间价站上四年多高点，与美元呈现“双强”格局",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBONnBxN2dDRmFwS2RNeVhWdUJYRTVPMHB1Z1BHaUdXVThXUlFic1dPXzRLM00yMjgydmRHSmJlbERrQnVqVWZSUDcyZ05iX3psOXZNUTlmYklhYlJYa1hmT0J4Z3M5TTczakk4UmpYMHdpYUxQLVNz?oc=5",
+          "publishedAt": "Thu, 03 Dec 2026 18:44:53 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-04",
+      "headline": "印度央行意外加息50个基点至6%",
+      "summary": "据金股讯报道，印度央行意外加息50个基点，将政策利率调整至6%。",
+      "concepts": [
+        {
+          "term": "加息",
+          "explanation": "央行提高政策利率通常旨在抑制通胀、稳定汇率或收紧金融条件，但具体影响取决于通胀与经济基本面。"
+        },
+        {
+          "term": "新兴市场货币政策",
+          "explanation": "新兴市场央行政策变化可能通过资金流向、汇率和风险偏好影响国际市场。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "加息可能收紧印度金融条件，并影响当地信贷、融资成本及消费投资。",
+        "globalEconomy": "印度货币政策转向可能带动亚洲货币和区域资金流向变化，并影响新兴市场情绪。",
+        "markets": "市场关注印度卢比、印度股市、亚洲债券及区域资金流向。"
+      },
+      "sources": [
+        {
+          "publisher": "金股讯",
+          "title": "印度央行意外加息50个基点至6%",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SS3RKVW9pcEdJNko1NjJnLVFwZGtUdlRpX2k3ZE84QTR0RG9JRHFiUHpESDRJa3pTWE1ka3N3MTlWQWxCM3JOODd3YzA4Zw?oc=5",
+          "publishedAt": "Fri, 04 Dec 2026 05:33:23 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-05",
+      "headline": "欧洲央行纳格尔称乐观认为可在2027年底前将通胀率恢复至2%",
+      "summary": "据新浪网报道，欧洲央行官员纳格尔表示，欧洲央行乐观认为可在2027年底前将通胀率恢复至2%。",
+      "concepts": [
+        {
+          "term": "通胀目标",
+          "explanation": "2%是欧洲央行将中期通胀率恢复至目标水平的政策目标，相关表述会影响市场对政策路径的判断。"
+        },
+        {
+          "term": "预期管理",
+          "explanation": "央行官员对通胀前景和实现目标的判断会影响利率预期、债券收益率及汇率定价。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "该表态主要影响欧元区通胀预期、融资成本及货币政策预期。",
+        "globalEconomy": "欧洲央行政策预期变化可能影响欧元、欧洲债券及全球资金配置。",
+        "markets": "市场关注欧元区利率预期、欧元汇率、欧洲国债收益率及银行板块。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪网",
+          "title": "欧洲央行纳格尔：欧洲央行乐观认为可在2027年底前将通胀率恢复至2%。",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRaVdkbTFMM3lKUy1sek5KQWZTLWZNbVRJUlR5Z0ZqcXQzZm1EMkpsVlVlM2xwd0I1ZGJyOFc2cjFwYmV5a0UzaDcyT3FSWDg?oc=5",
+          "publishedAt": "Fri, 04 Dec 2026 14:15:50 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-06",
+      "headline": "央行：进一步完善人工智能企业融资支持体系",
+      "summary": "据温州新闻网报道，央行表示将进一步完善人工智能企业融资支持体系。",
+      "concepts": [
+        {
+          "term": "结构性货币政策工具",
+          "explanation": "结构性工具通过定向融资、信用支持等渠道引导金融资源配置到特定领域。"
+        },
+        {
+          "term": "科技金融",
+          "explanation": "科技金融通过信贷、债券、股权和保险等工具支持科技创新及其产业化。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "融资支持体系完善可能改善人工智能企业融资可得性，并推动技术研发和产业应用。",
+        "globalEconomy": "相关政策可能提升中国人工智能产业的竞争力与投资吸引力。",
+        "markets": "市场关注人工智能、算力、软件及科技金融相关板块，以及金融机构对科技企业的信贷投放。"
+      },
+      "sources": [
+        {
+          "publisher": "温州新闻网",
+          "title": "央行：进一步完善人工智能企业融资支持体系",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZcC13MGhBQjZhX0ExU3FqZ2Q4dHdBX3hYaU1XRjhGUmgtOG9jNFFmOEJQamp4MmFqdEtfVFFBYTgzSk5kazRFT3lQNXZqMXdIbnU2QXFHeWw5d2xlcE45dmRlVm81RmQwTUE?oc=5",
+          "publishedAt": "Fri, 04 Dec 2026 04:47:05 GMT"
+        }
+      ]
+    }
+  ],
+  "notes": "候选来源中仅部分条目具备明确、可核验的标题事实；本期选取宏观政策、汇率及全球货币政策等6条报道。部分候选标题未提供正文或关键数据，未纳入；未对未披露的信息作补充推断。"
+}

@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-12-06T16:40:41+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-12-05-01",
+      "headline": "央行开展8000亿元买断式逆回购，净投放3000亿元",
+      "summary": "中国人民银行开展8000亿元买断式逆回购，净投放3000亿元，以呵护年末流动性。",
+      "concepts": [
+        {
+          "term": "买断式逆回购",
+          "explanation": "央行向市场提供中期资金的货币政策工具，有助于调节银行体系流动性。"
+        },
+        {
+          "term": "净投放",
+          "explanation": "净投放反映央行操作对市场资金面的净增加程度，通常影响银行间市场资金供求。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "年末流动性得到呵护，可能有助于稳定银行体系资金面和金融机构融资环境。",
+        "globalEconomy": "该操作主要影响中国国内资金市场，对全球经济直接影响有限。",
+        "markets": "市场关注货币市场利率、债券收益率及银行间资金价格的相应变化。"
+      },
+      "sources": [
+        {
+          "publisher": "中国经营网",
+          "title": "央行开展8000亿元买断式逆回购 净投放3000亿元呵护年末流动性 - 中国经营网",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUOTh3R1JEdHg4dnhEQkVZMVJfN3h3enRFdDZ5bzhxdmJEZ0htdkY2QVlnN2ZFbVpqV1c4LVF4WXBHX3pDdW16MFlqaGYzYlRyLUpoYVMwQjRCTWhMRXNSYmxR?oc=5",
+          "publishedAt": "Sat, 05 Dec 2026 10:34:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-02",
+      "headline": "美国11月就业意外转负",
+      "summary": "公开报道显示，美国11月就业意外转负，相关分析讨论了就业数据转负的背景。",
+      "concepts": [
+        {
+          "term": "非农就业",
+          "explanation": "非农就业反映美国劳动力市场的新增岗位情况，是观察经济增长和货币政策环境的重要指标。"
+        },
+        {
+          "term": "货币政策预期",
+          "explanation": "就业数据变化可能影响市场对利率路径和流动性的判断。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "美国就业走弱可能加大经济放缓担忧，并通过外需、汇率和资本流动等渠道影响中国。",
+        "globalEconomy": "美国劳动力市场转弱可能影响美联储政策取向及全球经济预期。",
+        "markets": "市场关注美元、美债收益率及全球风险资产对就业数据的反应。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "美国11月就业意外转负的背后【国盛宏观熊园团队】 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03RVRuRWpQZDhqbHhUVmIyR25OajlkSGdBVDE0NUw0dldrZGtTdWV4LVo2TkxwMndLaEZWSWFueFhBQ040QzFDMGo1eTl3ODloMzZMTHV1aGFVRHZlUGZwOXpFUHBSTnB2MWlkOVAtUmRrNWk1VWc?oc=5",
+          "publishedAt": "Sat, 05 Dec 2026 07:38:55 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-03",
+      "headline": "全球券商预计美联储2027年至少加息25个基点",
+      "summary": "新浪财经报道援引全球券商观点，预计美联储2027年至少加息25个基点。",
+      "concepts": [
+        {
+          "term": "加息预期",
+          "explanation": "加息预期是市场对政策利率可能上调的判断，通常反映对通胀、增长和金融条件的综合预期。"
+        },
+        {
+          "term": "美元流动性",
+          "explanation": "美联储政策路径会影响美元融资成本，并可能通过跨境资本流动影响其他经济体。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "美联储可能进一步收紧政策，或对中国外部融资环境和汇率预期形成压力。",
+        "globalEconomy": "加息预期可能推高全球融资成本，并影响国际资金流向。",
+        "markets": "市场关注美元指数、美债收益率、黄金及新兴市场资产的价格波动。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "全球券商预计：美联储2027年至少加息25个基点 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOOUFHeDktZ0MtOEJZaDJiR3BjM2k1ZG9UdmtXaU5lVTd6b21NZGQzTkx1Zm1XWDA1SHdpQ0syU1djVFowS0FoV0J3ejJqMkVVN081ek5KckpoeXBDN1JiS2U5SHplaV9IY3J5OEx3SDA2RjJhY1E?oc=5",
+          "publishedAt": "Sat, 05 Dec 2026 05:56:34 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-04",
+      "headline": "布伦特原油延续跌势，股市下跌与年末交投清淡构成压力",
+      "summary": "公开报道显示，布伦特原油延续跌势，股市下跌及年末交投清淡构成压力。",
+      "concepts": [
+        {
+          "term": "布伦特原油",
+          "explanation": "布伦特原油是国际原油市场的重要基准价格之一，常用于观察全球能源成本和通胀压力。"
+        },
+        {
+          "term": "风险偏好",
+          "explanation": "原油与股票市场常受需求预期、流动性和风险偏好的共同影响。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "国际油价走弱可能缓解部分进口成本与输入性通胀压力，但也可能反映需求预期降温。",
+        "globalEconomy": "油价下行或反映能源需求和风险偏好变化，并影响主要经济体的通胀前景。",
+        "markets": "市场关注原油期货、能源股、航空运输业及其他大宗商品价格的联动表现。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "原油：布伦特续挫 股市下跌及年末交投清淡构成压力 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcDlhcEw3UHJPR3lRZjJFUDQ1WWdlQnRXdmJ6eTV5U2VqWFp3UmVRZVRvUVZ6SXF1WTk5SlhiWC1OQ0Vhb1FhLVdMS2ZUUGw3SmtJM1lfejNpV1d2OUE4TzFNVHJ1ZXZHZkdjdXQza3RyR0xFSkpkUGl6TkdnRk5QNEpNcjRGWDA?oc=5",
+          "publishedAt": "Fri, 04 Dec 2026 20:49:24 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-05",
+      "headline": "纽约期金突破3820美元/盎司，日内上涨1.31%",
+      "summary": "公开行情信息显示，纽约期金突破3820美元/盎司，日内上涨1.31%。",
+      "concepts": [
+        {
+          "term": "黄金避险属性",
+          "explanation": "黄金通常被视为避险和抗通胀资产，其需求可能受到地缘风险、美元及实际利率预期影响。"
+        },
+        {
+          "term": "大宗商品定价",
+          "explanation": "商品价格由供需、库存、美元和资金成本等多种因素共同决定，单日波动不代表长期趋势。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "国际金价上涨可能影响国内黄金开采、冶炼及零售定价，并提升部分主体的避险需求。",
+        "globalEconomy": "金价上涨可能反映避险情绪或美元、利率预期的变化。",
+        "markets": "市场关注黄金期货、现货黄金、黄金生产企业及珠宝零售相关资产的价格波动。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪网",
+          "title": "纽约期金突破3820美元/盎司，日内涨1.31%。 - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5yc2xDRjFTeWlrMnBWNWRnSUlpWE1udkxZVnhhNWRFLXhHSzgxX3ZLd05xcDcwVmwwbDBlOGh4bHRERUt6QlNnMDdMaXFBNjQ?oc=5",
+          "publishedAt": "Fri, 04 Dec 2026 21:54:38 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-06",
+      "headline": "国家级脑机接口数据中心启动建设",
+      "summary": "公开报道显示，国家级脑机接口数据中心启动建设。",
+      "concepts": [
+        {
+          "term": "脑机接口",
+          "explanation": "脑机接口是尝试在神经系统与计算设备之间建立信息通道的技术体系。"
+        },
+        {
+          "term": "算力基础设施",
+          "explanation": "数据中心为数据处理、模型训练和应用研发提供计算、存储及网络基础设施。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "国家级脑机接口数据中心建设可能推动相关技术研发和产业基础设施建设。",
+        "globalEconomy": "该项目可能加深全球脑机接口和人工智能基础设施领域的研发竞争。",
+        "markets": "市场关注脑机接口、医疗设备、人工智能、算力基础设施及数据服务等相关领域。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "国家级脑机接口数据中心启动建设 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01SXpoU2Izem91bGlxSXNDeTlJTmdOLXBKWlJPdzdpZGNOQjg0RlRYdFZsYjZBOUpQdmdIVGt1MlhfYk1PN2x6clF3dWlOQlR0b1FCeTB4UEtRMVZ6blllcFZ1M29fLW1OaEtZemZNMEcwRjhLNnRR?oc=5",
+          "publishedAt": "Sat, 05 Dec 2026 14:51:00 GMT"
+        }
+      ]
+    }
+  ],
+  "notes": "候选来源中仅部分条目具备可核验的标题摘要信息，共选取6条；未采用标题信息不完整、事实指向不清或财经相关性较低的候选内容。"
+}

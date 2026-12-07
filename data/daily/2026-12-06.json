@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-12-07T17:38:41+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-12-06-01",
+      "headline": "日本央行据报计划将政策利率由1.25%上调至1.5%",
+      "summary": "新浪网报道称，日本央行已通知政府，计划在12月17日至18日举行的下次货币政策会议上，将政策利率从当前的1.25%上调至1.5%。",
+      "concepts": [
+        {
+          "term": "政策利率",
+          "explanation": "中央银行通过设定政策利率影响银行间资金成本、信贷条件和金融市场流动性。"
+        },
+        {
+          "term": "日元融资成本",
+          "explanation": "日本利率变化可能影响日元融资成本、日元汇率以及全球资金流向。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "日本融资成本或将发生变化，利率上升可能影响借贷支出、融资成本与资产价格。",
+        "globalEconomy": "日本利率变化可能影响日元汇率、全球债券收益率及国际资本流动。",
+        "markets": "市场可能关注日元、日债及全球利率敏感资产的波动。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪网",
+          "title": "日本央行已通知政府，计划在12月17日和18日的下次货币政策会议上将政策利率从当前的1.25%上调至1.5%。 - 新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44NFBKQ0VGZ0E3VDZOLV9fWnVGWEtrX2RPdUhXd3l5SE5DT05hUVBhN2RILThhYnlCRFJyS1VjNWM5ZFBZdVdHdFVvTEhRUWM?oc=5",
+          "publishedAt": "Sun, 06 Dec 2026 06:21:53 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-02",
+      "headline": "中国央行副行长提出进一步扩大内需、大力提振消费",
+      "summary": "早晨报报道，中国央行副行长表示，将进一步扩大内需，大力提振消费。候选来源未提供具体政策措施、实施规模或时间表。",
+      "concepts": [
+        {
+          "term": "扩大内需",
+          "explanation": "通过稳定居民消费、企业投资和公共服务需求，增强国内经济循环。"
+        },
+        {
+          "term": "货币政策传导",
+          "explanation": "央行政策通过利率、信贷和流动性等渠道影响实体经济中的消费与投资条件。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "扩内需和提振消费的政策取向或有利于稳定内需相关领域，但实际效果取决于后续具体措施。",
+        "globalEconomy": "中国内需变化可能影响全球商品需求、跨境贸易及主要经济体增长预期。",
+        "markets": "市场可能关注消费、零售、服务业及顺周期板块对政策预期的反应。"
+      },
+      "sources": [
+        {
+          "publisher": "早晨报",
+          "title": "中国央行副行长：进一步扩大内需 大力提振消费 - 早晨报",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jWGlFMmItVVFFRGFMUU1oSDJpSS1JR2lXc1ZoUk8zVDltU3FGcEFfTWFqR2p0c3haYVRTRE9uLVlxd0V4LTNadGwwLWtsU1dwUnZHMHNzbC15ejY1QzdOWGVXcnhlSVVMalM3RlBtUQ?oc=5",
+          "publishedAt": "Sun, 06 Dec 2026 02:20:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-03",
+      "headline": "全球市场进入多国央行决议、美国CPI和美股延长交易时段集中期",
+      "summary": "香港电台将本周焦点概括为超级央行周、美国CPI及美股开展23小时交易；金融界候选报道也提到五大央行利率决议、美国CPI和AI巨头财报等事件。候选来源未提供各项事件的完整日程和预期数据。",
+      "concepts": [
+        {
+          "term": "超级央行周",
+          "explanation": "多家主要央行在相近时段公布利率决议，市场会综合评估其政策取向。"
+        },
+        {
+          "term": "消费者价格指数（CPI）",
+          "explanation": "CPI反映消费价格变动，是观察通胀压力和货币政策空间的重要指标。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "全球利率与通胀信号可能影响外部融资条件、跨境资本流动和汇率预期。",
+        "globalEconomy": "多国央行政策与美国通胀数据可能成为全球增长、通胀和流动性预期的重要变量。",
+        "markets": "市场可能关注美元、全球债券、股票及大宗商品对利率和通胀预期变化的反应。"
+      },
+      "sources": [
+        {
+          "publisher": "香港電台",
+          "title": "本周焦点：超级央行周、美国CPI、美股开展23小时交易 - 香港電台",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNzV3clcyZV9HUGtxOUNQMEhsdjVfQk45Y2h4bjJuQzYwT2F1QzlzM2VRd05yWmFoSmo2clNDR2tBOVVoSmhnaC0tRWVpSTl0YnlXXzZrWlNTYjlfSjZDZkxjOHJ4X1ZjNm5Xd1BnNTM0bUR2RktEVDBtNnlvaEViTENyY09QNnlCZWxPNGtfSWRrVW9XWm02YVRSOFIySkpfLVB3?oc=5",
+          "publishedAt": "Sun, 06 Dec 2026 22:22:00 GMT"
+        },
+        {
+          "publisher": "金融界",
+          "title": "超级央行周重磅来袭！五大央行利率决议、美国CPI、AI巨头财报重磅来袭 警惕美联储鹰派意外 - 金融界",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhbGZ3SXpxbTBhTGNoM2ZoeVNhS2t4VGlPSlVhOEN2Y3N1ZXZ1ZTl4ZHJJVXVpMGNVcXBHeGF6eXNqeXRRbDZiRTk0Vlhac0ZGd0dBTHRvZTJHbTgtTzFLNzdpejRacFF1REtuakZqdlM5NC1M?oc=5",
+          "publishedAt": "Sun, 06 Dec 2026 05:15:02 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-04",
+      "headline": "中央经济工作会议前瞻聚焦稳中求进与扩大内需",
+      "summary": "中华网发布的中央经济工作会议前瞻将“稳中求进”和“扩内需”列为关注重点。候选来源未披露会议具体日期、议程或政策增量。",
+      "concepts": [
+        {
+          "term": "稳中求进",
+          "explanation": "在保持经济稳定的同时推进结构调整和重点领域改革。"
+        },
+        {
+          "term": "扩内需",
+          "explanation": "通过扩大消费和投资需求，增强经济内生增长动力。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "政策预期或进一步影响消费、投资和产业政策预期，具体影响需以后续会议表述为准。",
+        "globalEconomy": "中国经济政策预期变化可能影响全球增长、商品需求及国际资本配置。",
+        "markets": "市场可能关注消费、基建、产业升级及政策受益相关资产的表现。"
+      },
+      "sources": [
+        {
+          "publisher": "中华网",
+          "title": "中央经济工作会议前瞻 稳中求进扩内需 - 中华网",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yMkJzS09EZXpMSWhfTVBxRXR3WXhTOHZaUmhZcGFHb2lvX2ZBSTBVNFdHaHZRdGowcTBHaHpBWURGNnJRN3VxZFBpV2Q3MERqbDZaRXl4bTFQWWtBcHlXUjFoS3hpc1hCbHlIaTd0UlE?oc=5",
+          "publishedAt": "Sun, 06 Dec 2026 14:52:37 GMT"
+        }
+      ]
+    }
+  ],
+  "notes": "候选来源中部分为事件预告、栏目汇总或标题信息，缺少完整正文与关键数据；本期仅选取可核验且具有宏观或市场广泛影响的事实性条目。"
+}

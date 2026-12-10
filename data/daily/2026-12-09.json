@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-12-10T23:12:10+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-12-09-01",
+      "headline": "中央政治局会议强调强化宏观政策与改革举措协同配合",
+      "summary": "据中国经营网报道，中央政治局会议提出强化宏观政策与改革举措协同配合。",
+      "concepts": [
+        {
+          "term": "宏观政策协同",
+          "explanation": "指财政、货币、产业等政策工具在目标、实施节奏和传导机制上相互配合，以改善政策效果。"
+        },
+        {
+          "term": "改革与增长",
+          "explanation": "结构性改革可能通过资源配置效率、需求和风险处置等渠道影响中长期增长。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "市场将关注后续宏观政策与改革举措的协调方式及其对内需、投资和企业经营环境的影响。",
+        "globalEconomy": "中国宏观政策信号可能影响全球增长预期、贸易环境及跨境资本流动。",
+        "markets": "A股、人民币及境内债市可能对后续政策细则和执行节奏保持较高关注。"
+      },
+      "sources": [
+        {
+          "publisher": "中国经营网",
+          "title": "中央政治局会议：强化宏观政策与改革举措协同配合",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5pSkVucURJX25pclJPdTZMYVF1aVdQUTF1Z1g0NTdydmF1UDU3MlRDSk80b1NvaUZMc25oaUVhM1Y4NUVpdGcxRk9xdEFlM2x1R2xnSDZxWU5DUmEwV3JiRFZR?oc=5",
+          "publishedAt": "Tue, 08 Dec 2026 23:33:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-02",
+      "headline": "沃什称美联储并未落后于形势，预计其他央行同步收紧货币政策",
+      "summary": "据香港电台报道，沃什表示美联储并未落后于形势，并预计其他央行同步收紧货币政策。",
+      "concepts": [
+        {
+          "term": "货币政策协同",
+          "explanation": "主要央行同步调整政策通常会通过利率、汇率和跨境资本流动影响国际金融条件。"
+        },
+        {
+          "term": "货币政策紧缩",
+          "explanation": "收紧货币政策通常指降低流动性供给或提高政策利率，以抑制需求和通胀压力。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "全球利率预期变化可能影响境内融资成本、汇率及跨境资本流动。",
+        "globalEconomy": "其他央行若同步收紧，全球金融条件可能趋紧，融资和汇率波动或加大。",
+        "markets": "美元、全球债券、主要股指以及黄金等资产可能关注该政策预期。"
+      },
+      "sources": [
+        {
+          "publisher": "香港電台",
+          "title": "沃什：联储局并未落后于形势 料其他央行同步收紧货币政策",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeGVldzBseVVvdVdHUmVuZHBUTEhVSzloSW9ib1lxa3VTU1lQZndhQjVVSFJReWFTa01WQjV2X1Q1ZWxQVGRjRFZrWlFPQWpuY2JwUFlMbHZPNWdTWTQ2TTRncTRpTWxFMlZjVjhUVW1OVllDM0U1cnNhYnhjSF8tOTV5QVNKTzJienp2X2RnajJmcXNFNktHT183Ml8xZEcxNGpr?oc=5",
+          "publishedAt": "Wed, 09 Dec 2026 21:30:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-03",
+      "headline": "纽约股市三大股指8日上涨",
+      "summary": "据新浪新闻报道，纽约股市三大股指8日上涨。",
+      "concepts": [
+        {
+          "term": "美股三大股指",
+          "explanation": "通常指道琼斯工业平均指数、标普500指数和纳斯达克综合指数，是观察美国股票市场整体表现的主要指标。"
+        },
+        {
+          "term": "风险偏好",
+          "explanation": "风险偏好反映市场参与者对经济、盈利和金融条件变化的总体态度，常影响不同资产之间的资金配置。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "全球股市情绪变化可能通过财富效应和风险传导影响境内消费与投资预期。",
+        "globalEconomy": "美国股市走势可能反映市场对美国增长、盈利及政策预期的变化。",
+        "markets": "亚太股市、港股和A股可能关注外围风险偏好的传导，汇率及大宗商品市场亦可能受到影响。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪新闻_手机新浪网",
+          "title": "纽约股市三大股指8日上涨",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CVjFjZS1LaFkyTHMyMmYyTDdxTHhVZ29sSVFKNVhPZWIxclpFSXlMMWJXZTc3Q3IwX1VLRmk0a3ZQSUp1bmtqS0R5dzBzem10a2hoNTFrSmthV2RRb1hVVnZKUUJKUWFfY1dTTGE3V0JqR3JSZFhsYldKRmdHSm8?oc=5",
+          "publishedAt": "Tue, 08 Dec 2026 23:26:56 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-04",
+      "headline": "美元指数窄幅震荡，市场等待美联储议息指引",
+      "summary": "据新浪财经报道，美元指数窄幅震荡，市场等待FOMC决议指引方向。",
+      "concepts": [
+        {
+          "term": "美元指数",
+          "explanation": "美元指数是衡量美元相对一篮子主要货币综合强弱的指标，常用于观察美元定价能力。"
+        },
+        {
+          "term": "政策预期",
+          "explanation": "资产价格通常会提前反映市场对政策利率、流动性及经济前景的预期，实际决议可能引发重新定价。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "美元及美联储政策预期变化可能影响人民币汇率、跨境资金流动和国内融资环境。",
+        "globalEconomy": "美元方向和全球主要央行政策预期可能影响国际融资成本及资本配置。",
+        "markets": "外汇、黄金、原油和全球股指可能关注美联储议息结果及相关政策信号。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "美元指数窄幅震荡，静待 FOMC 决议指引方向",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbGJvNDBWSkdxUjJLV01vMkRoVnZWd0JacktZOTQzeFZWSEZhSVFHYUNBR2otZ1VJR3pUNHlkN1NfWldHVThSS1RnWU9uZk15ZGhHMlBrMjBmdGM0X1Z0alloejA3eF9kdC1GbUxobnFWdDlvTllEUzNmdUt3bkNtTVhBbjZMalct?oc=5",
+          "publishedAt": "Wed, 09 Dec 2026 07:16:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-05",
+      "headline": "机构预计金价未来三至六个月承压，但认为托底支撑仍在",
+      "summary": "据新浪财经报道，有机构预计金价未来三至六个月承压，同时表示托底支撑仍在，长期趋势判断未变。",
+      "concepts": [
+        {
+          "term": "黄金定价",
+          "explanation": "黄金价格通常受到实际利率、美元走势、通胀预期、避险需求和央行购金等因素共同影响。"
+        },
+        {
+          "term": "避险资产",
+          "explanation": "避险资产通常被视为市场风险上升时可提供一定保护的资产，但其价格仍可能受到利率和美元变化影响。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "金价变化可能影响黄金生产、冶炼和零售行业收入，也可能改变部分居民的资产配置行为。",
+        "globalEconomy": "黄金供需及主要央行购金动向可能对全球资产配置和美元信用预期产生影响。",
+        "markets": "黄金期货、现货黄金、黄金ETF及贵金属相关股票可能受到金价预期变化影响。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "机构：预计金价未来三至六个月承压，但托底支撑仍在，长牛逻辑不动摇",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT01qVFN1ejRDV0NBUG5BYm1XSmFMN3JVSy02ci1ETmt4QmJkYktpczVXM2pMenQ5LWhlUzdPYVJDLTdpbEI4YkRvM1JodVpCenpYV0w2T21WSzJkR3FjazlOeG9NbzZrb1huSXRWLWV1ZkFGbGVxQUk5d2pPU2x5a3BsekhqWWMz?oc=5",
+          "publishedAt": "Wed, 09 Dec 2026 03:33:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-06",
+      "headline": "11月中国乘用车出口同比增长46.8%",
+      "summary": "据新浪财经报道，11月中国乘用车出口同比增长46.8%。",
+      "concepts": [
+        {
+          "term": "汽车出口",
+          "explanation": "汽车出口反映国内汽车产业的外需拓展、海外销售和全球供应链竞争力。"
+        },
+        {
+          "term": "外需对增长的影响",
+          "explanation": "出口增长可能直接增加生产与相关服务收入，但持续性仍受海外需求、贸易政策和竞争格局影响。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "乘用车出口增长可能带动汽车制造、零部件、物流及售后服务等产业链，但行业影响仍取决于具体市场分布。",
+        "globalEconomy": "中国汽车出口增加可能影响全球汽车贸易及主要出口市场的竞争格局。",
+        "markets": "汽车整车、零部件和航运相关板块可能关注出口持续性、海外关税及汇率变化。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "11月中国乘用车出口同比增长46.8%",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45al9FMmtUd3FLUm05TzU5QjFya3FrbGhvaDh0LXBLTk1SNFFUZVphT3UwTDNpTkIyRzQtVkc0VndwLUpCaXQ5MkE3MlJabExfMlFaejBWM0tFYmU5X2R2ZEk4ek42WDNaMmx0LTlXQ3IzaXVrNjRwNw?oc=5",
+          "publishedAt": "Wed, 09 Dec 2026 10:14:42 GMT"
+        }
+      ]
+    }
+  ],
+  "notes": "候选来源中可核验且信息相对明确的条目已整理为6条；部分候选仅有标题或摘要，未纳入事实细节不足的条目。"
+}

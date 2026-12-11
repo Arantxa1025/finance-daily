@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-12-12T00:14:01+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-12-11-01",
+      "headline": "央行开展2560亿元隔夜逆回购操作",
+      "summary": "中国央行于12月11日开展2560亿元隔夜逆回购操作。",
+      "concepts": [
+        {
+          "term": "逆回购",
+          "explanation": "央行向市场提供短期资金的操作，有助于调节银行体系流动性。"
+        },
+        {
+          "term": "银行间流动性",
+          "explanation": "银行间资金供给与融资成本的变化会影响货币市场利率和金融机构资金安排。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "操作规模和期限可能影响短期资金面，宽松操作或有助于保持银行体系流动性合理充裕。",
+        "globalEconomy": "对全球经济的直接影响有限，但可能通过人民币汇率和跨境资本流动产生间接影响。",
+        "markets": "货币市场利率及债券市场可能关注此次操作后的资金面变化；市场也可能关注后续政策操作信号。"
+      },
+      "sources": [
+        {
+          "publisher": "中国新闻网",
+          "title": "12月11日央行开展2560亿元隔夜逆回购操作",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CT1R4U0I1RHB2SHFYcnVRWlk1QzBNcjBveXpNbjZVcGsxbXAtbmVZVExPZWh1NDFodG03c0hKMjlIMHNvbUxUOTlHVGZReDZVX0d5TXBoV2VhX0RpNGFPVUdiZU10X3Rq?oc=5",
+          "publishedAt": "Fri, 11 Dec 2026 01:42:13 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-02",
+      "headline": "央行将于12月16日招投标500亿元21天期国库现金定期存款",
+      "summary": "央行公告称，将于12月16日招投标500亿元、期限为21天的国库现金定期存款。",
+      "concepts": [
+        {
+          "term": "国库现金定期存款",
+          "explanation": "商业银行以定期存款形式持有国库现金，有助于提高国库资金使用效率，并影响市场流动性。"
+        },
+        {
+          "term": "流动性管理",
+          "explanation": "公开市场操作与国库现金管理是央行调节银行体系资金面的重要工具。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "操作可能为银行体系提供或引导资金安排，并对短期流动性管理产生影响。",
+        "globalEconomy": "对全球经济的直接影响有限。",
+        "markets": "市场可能关注操作对银行间资金利率和债券收益率的影响。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "央行：将于12月16日招投标500亿元21天期国库现金定期存款",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0OEpYXy00NFZLSVJZU3hGelR1bWpqLTdqRTdoZzNEa25DUGFlNGRfVFI2eENoenBUbzJCMWF0UDZDcXVpbl9Ra0U0RVhjMXFXbFliUHBlZnNIM2lNamp3Y3JzUTduQlctLXZQUDlqTi1ZU3J0WUltaG1sQi1oUHM?oc=5",
+          "publishedAt": "Fri, 11 Dec 2026 10:30:25 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-03",
+      "headline": "中央就楼市股市政策定调，同提一个关键字",
+      "summary": "中国新闻网报道，中央在楼市和股市政策表述中共同提及一个关键字。",
+      "concepts": [
+        {
+          "term": "资本市场政策",
+          "explanation": "政策表述可能影响市场对经济增长、金融风险防范和资金供给环境的预期。"
+        },
+        {
+          "term": "房地产政策",
+          "explanation": "房地产政策通过融资、投资、交易和财富效应等渠道影响宏观经济与金融市场。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "楼市与股市政策信号可能影响居民和企业的预期，以及房地产与金融市场的运行。",
+        "globalEconomy": "对全球经济的直接影响有限。",
+        "markets": "市场可能关注相关政策表述对房地产、股票及债券市场的含义。"
+      },
+      "sources": [
+        {
+          "publisher": "中国新闻网",
+          "title": "中央定调楼市股市，同提一个字",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xVEFDbzZXU3pmRUlKU0l3NnRYdUc3bmFVSVJvQmV5YVJuZkFjODY2S1dDRG1LbUtpaTRSWnp4aU5iLVZsMU5DNE9UT3dpTnZFZDFfR3AwMkF5MjhJSlQxZFVFSERjYmJ3M1M5Q1VoZVMyVlJUY0E?oc=5",
+          "publishedAt": "Fri, 11 Dec 2026 06:02:00 GMT"
+        },
+        {
+          "publisher": "新浪财经",
+          "title": "中央定调楼市股市，同提一个字",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVktoRjNpMnlUTjdZa1lZTDZQN3dSb0lKV3U3Z1NYMUhEUTZMbVpxZmJxVldCNjJwXzVKUUhCVXZtblAzbTJ0TFg0bDhMREVnbHRua2hLc05iVFNRcW9NQnZ0U1hQOXNLWWRvLXQ5Y0dMTmZ4eVd1R19FM3djYVBIbG4tSV9CU0pqZEJZ?oc=5",
+          "publishedAt": "Fri, 11 Dec 2026 10:14:02 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-04",
+      "headline": "港交所建议将创业板GEM并入主板",
+      "summary": "港交所刊发咨询文件，建议将创业板GEM并入主板。",
+      "concepts": [
+        {
+          "term": "GEM",
+          "explanation": "GEM是香港联交所创业板市场，面向符合相关上市条件的公司提供融资和交易平台。"
+        },
+        {
+          "term": "市场层级整合",
+          "explanation": "市场层级调整可能影响投资者结构、上市规则、交易安排及不同板块之间的流动性。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "对内地实体经济可能存在间接影响，主要涉及香港资本市场功能及两地融资联系。",
+        "globalEconomy": "香港市场制度变化可能影响国际投资者对港股市场的参与安排。",
+        "markets": "GEM上市公司、潜在新股及香港市场投资者可能关注咨询细节和后续实施安排。"
+      },
+      "sources": [
+        {
+          "publisher": "TVB",
+          "title": "港交所刊发咨询文件 建议将创业板GEM并入主板",
+          "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOa0dQUFA5Q01GNFZCMlgtVGNYdUFLclU3endFamIxYlNUUldmZ3RRTnlySlZsb09HMTA2ZWxyc01mVmU1VjBkcEJJZXhPQzc5R3h0U2Y1YWJsc2ZpSVZDVThGdzFNM1AtVElTY2ZRY2lpWHEtMWZvbHhVeUMxM3ZLXzZSRDdCc0d3TnhMT2RDVzBGdEM0d2ZhUDdNT3hyVjZkWVNsZ0VjV19QeWprc1hBNGQ0OE9uYjVjT1I4Rld6djFuSVMyN1h3dlBqVENPMk5BWXFyN0ZPb1RqcjFlZEhyUzJZRjAtdWhiWHFhYmxrZ1dzc08tVVJFMTJJSEpRSnZMRnZheUtOeGwzb1VPQUt0UDNYMUtwMUhzVnBPakpqYzA2a0lkazJ3a1dXa08tTkk?oc=5",
+          "publishedAt": "Fri, 11 Dec 2026 09:49:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-05",
+      "headline": "WTI原油跌破79美元每桶，日内下跌3.56%",
+      "summary": "报道显示，WTI原油当日跌破79美元每桶，日内跌幅为3.56%。",
+      "concepts": [
+        {
+          "term": "原油价格",
+          "explanation": "原油价格变化会通过能源成本、运输成本和通胀预期影响经济运行。"
+        },
+        {
+          "term": "输入型通胀",
+          "explanation": "能源价格上涨可能推升生产与消费成本，但本条报道所述油价下跌通常表现为相反方向的通胀压力。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "油价回落可能缓解部分能源和运输成本，并影响能源相关行业收入。",
+        "globalEconomy": "油价变化可能影响能源贸易、全球通胀预期及主要经济体的货币政策路径。",
+        "markets": "能源股和商品市场可能关注油价变化，汇率与债券市场也可能关注通胀预期和美元走势。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪网",
+          "title": "WTI原油失守79美元/桶，日内跌3.56%。",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jYXh1NnhTM3IyOS16MWsxanNybjFZUWxXdU83WTVoUlFqTmdBYVZCRlBJbk5vYUNMUHpUMUNSbTJaaTZzSVBSa2xfT1o5NEU?oc=5",
+          "publishedAt": "Fri, 11 Dec 2026 06:59:14 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-06",
+      "headline": "特朗普称美联储利率政策导致美国股市大幅下跌",
+      "summary": "特朗普表示，美联储的利率政策导致美国股市大幅下跌。",
+      "concepts": [
+        {
+          "term": "货币政策与资产价格",
+          "explanation": "利率路径和实际利率变化会影响融资成本、估值水平及资产配置行为。"
+        },
+        {
+          "term": "美联储政策预期",
+          "explanation": "市场对政策利率预期的调整通常会先反映在美元、债券收益率和股票估值中。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "对美国经济的影响可能通过融资成本、美元和金融条件传导，中国经济亦可能受到间接影响。",
+        "globalEconomy": "美联储政策预期可能影响全球资本流动、汇率及主要经济体金融条件。",
+        "markets": "市场关注美国利率政策预期变化对美股、美元和全球风险资产的波动影响。"
+      },
+      "sources": [
+        {
+          "publisher": "央视网",
+          "title": "特朗普称美联储利率政策导致美国股市大幅下跌",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ENmNwOG1DWFg2MVU1dDBMeENVb2lCU0dxcnhWZE9JT0t2YnkzYWs5R0k2SHIwUk13MGZfZGl6bXlrdTlfcl9aWG51ZEY2MFJWcl9ucGNBa0tGVEZkLU1ERXBwOGFMaGh4NWp5VVhTSUk0eWszQXNnZg?oc=5",
+          "publishedAt": "Thu, 10 Dec 2026 20:45:01 GMT"
+        }
+      ]
+    }
+  ],
+  "notes": "候选来源中有部分标题信息有限，日报仅选取可由标题直接核验事实的宏观政策、金融市场及大宗商品相关条目；涉及分析机构观点的条目未纳入。"
+}

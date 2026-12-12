@@ -2,27 +2,27 @@
   "date": "2026-12-11",
   "timezone": "Asia/Shanghai",
   "title": "财经日报",
-  "generatedAt": "2026-12-12T00:14:01+08:00",
+  "generatedAt": "2026-12-12T23:29:33+08:00",
   "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
   "items": [
     {
       "id": "2026-12-11-01",
       "headline": "央行开展2560亿元隔夜逆回购操作",
-      "summary": "中国央行于12月11日开展2560亿元隔夜逆回购操作。",
+      "summary": "中国人民银行12月11日开展2560亿元隔夜逆回购操作。",
       "concepts": [
         {
           "term": "逆回购",
-          "explanation": "央行向市场提供短期资金的操作，有助于调节银行体系流动性。"
+          "explanation": "央行向市场短期投放资金的操作，有助于调节流动性。"
         },
         {
-          "term": "银行间流动性",
-          "explanation": "银行间资金供给与融资成本的变化会影响货币市场利率和金融机构资金安排。"
+          "term": "银行间市场流动性",
+          "explanation": "短期资金供给变化可能影响资金利率和金融机构融资环境。"
         }
       ],
       "impacts": {
-        "domesticEconomy": "操作规模和期限可能影响短期资金面，宽松操作或有助于保持银行体系流动性合理充裕。",
-        "globalEconomy": "对全球经济的直接影响有限，但可能通过人民币汇率和跨境资本流动产生间接影响。",
-        "markets": "货币市场利率及债券市场可能关注此次操作后的资金面变化；市场也可能关注后续政策操作信号。"
+        "domesticEconomy": "流动性投放可能改善短期资金面，市场将关注后续资金利率变化。",
+        "globalEconomy": "该操作主要影响中国银行间市场，对全球经济的直接影响有限。",
+        "markets": "货币市场及债券市场可能关注资金面变化，股票市场可能受到流动性预期影响。"
       },
       "sources": [
         {
@@ -35,50 +35,22 @@
     },
     {
       "id": "2026-12-11-02",
-      "headline": "央行将于12月16日招投标500亿元21天期国库现金定期存款",
-      "summary": "央行公告称，将于12月16日招投标500亿元、期限为21天的国库现金定期存款。",
+      "headline": "中央定调楼市股市，同提一个字",
+      "summary": "中国新闻网报道，中央对楼市和股市作出定调，并在相关表述中共同提到一个字。候选来源未提供具体表述内容。",
       "concepts": [
         {
-          "term": "国库现金定期存款",
-          "explanation": "商业银行以定期存款形式持有国库现金，有助于提高国库资金使用效率，并影响市场流动性。"
+          "term": "房地产与资本市场",
+          "explanation": "楼市和股市分别是反映居民资产负债表与金融资产价格的重要领域。"
         },
         {
-          "term": "流动性管理",
-          "explanation": "公开市场操作与国库现金管理是央行调节银行体系资金面的重要工具。"
+          "term": "政策预期",
+          "explanation": "政策定调可能影响市场对房地产支持措施及资本市场稳定预期的理解。"
         }
       ],
       "impacts": {
-        "domesticEconomy": "操作可能为银行体系提供或引导资金安排，并对短期流动性管理产生影响。",
-        "globalEconomy": "对全球经济的直接影响有限。",
-        "markets": "市场可能关注操作对银行间资金利率和债券收益率的影响。"
-      },
-      "sources": [
-        {
-          "publisher": "新浪财经",
-          "title": "央行：将于12月16日招投标500亿元21天期国库现金定期存款",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0OEpYXy00NFZLSVJZU3hGelR1bWpqLTdqRTdoZzNEa25DUGFlNGRfVFI2eENoenBUbzJCMWF0UDZDcXVpbl9Ra0U0RVhjMXFXbFliUHBlZnNIM2lNamp3Y3JzUTduQlctLXZQUDlqTi1ZU3J0WUltaG1sQi1oUHM?oc=5",
-          "publishedAt": "Fri, 11 Dec 2026 10:30:25 GMT"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-11-03",
-      "headline": "中央就楼市股市政策定调，同提一个关键字",
-      "summary": "中国新闻网报道，中央在楼市和股市政策表述中共同提及一个关键字。",
-      "concepts": [
-        {
-          "term": "资本市场政策",
-          "explanation": "政策表述可能影响市场对经济增长、金融风险防范和资金供给环境的预期。"
-        },
-        {
-          "term": "房地产政策",
-          "explanation": "房地产政策通过融资、投资、交易和财富效应等渠道影响宏观经济与金融市场。"
-        }
-      ],
-      "impacts": {
-        "domesticEconomy": "楼市与股市政策信号可能影响居民和企业的预期，以及房地产与金融市场的运行。",
-        "globalEconomy": "对全球经济的直接影响有限。",
-        "markets": "市场可能关注相关政策表述对房地产、股票及债券市场的含义。"
+        "domesticEconomy": "楼市与股市政策信号可能影响居民和企业的预期，房地产市场与资本市场或继续关注后续落实措施。",
+        "globalEconomy": "该定调主要涉及国内政策，对全球经济的影响取决于后续具体措施及其外部效应。",
+        "markets": "房地产、券商及其他资本市场板块可能关注政策含义与后续配套安排。"
       },
       "sources": [
         {
@@ -86,99 +58,121 @@
           "title": "中央定调楼市股市，同提一个字",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xVEFDbzZXU3pmRUlKU0l3NnRYdUc3bmFVSVJvQmV5YVJuZkFjODY2S1dDRG1LbUtpaTRSWnp4aU5iLVZsMU5DNE9UT3dpTnZFZDFfR3AwMkF5MjhJSlQxZFVFSERjYmJ3M1M5Q1VoZVMyVlJUY0E?oc=5",
           "publishedAt": "Fri, 11 Dec 2026 06:02:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-03",
+      "headline": "纽约股市三大股指10日均重挫",
+      "summary": "中国金融信息网报道，纽约股市三大股指在12月10日均大幅下跌，报道将原因概括为多个利空因素打压。",
+      "concepts": [
+        {
+          "term": "美股三大股指",
+          "explanation": "道琼斯工业平均指数、标普500指数和纳斯达克综合指数常用于观察美国股票市场表现。"
         },
         {
-          "publisher": "新浪财经",
-          "title": "中央定调楼市股市，同提一个字",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVktoRjNpMnlUTjdZa1lZTDZQN3dSb0lKV3U3Z1NYMUhEUTZMbVpxZmJxVldCNjJwXzVKUUhCVXZtblAzbTJ0TFg0bDhMREVnbHRua2hLc05iVFNRcW9NQnZ0U1hQOXNLWWRvLXQ5Y0dMTmZ4eVd1R19FM3djYVBIbG4tSV9CU0pqZEJZ?oc=5",
-          "publishedAt": "Fri, 11 Dec 2026 10:14:02 GMT"
+          "term": "风险偏好",
+          "explanation": "股票市场下跌通常反映投资者对盈利前景、利率水平或潜在风险的担忧。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "全球市场波动可能影响中国投资者情绪，并通过美元、利率和资本流动等渠道传导。",
+        "globalEconomy": "美股普遍下跌可能反映对全球增长、流动性或风险偏好的重新定价。",
+        "markets": "全球股票市场波动可能加大，美元、美债收益率及大宗商品价格可能受到关注。"
+      },
+      "sources": [
+        {
+          "publisher": "中国金融信息网",
+          "title": "【环球财经】多个利空打压 纽约股市三大股指10日均重挫 - 中国金融信息网",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqdzAtZXdHeFQ4OFl4eGhPTEdqMWJQNFozclR0R3lfUjVRa2VyczBMYjBZOFIwS18wWVVDYTJuZlRERjV4ckpFNHZBQlpUOTdrLWFzRFUwLVg1S0h0eWF6NFJEUFdzV3RVYlE?oc=5",
+          "publishedAt": "Thu, 10 Dec 2026 23:07:00 GMT"
         }
       ]
     },
     {
       "id": "2026-12-11-04",
-      "headline": "港交所建议将创业板GEM并入主板",
-      "summary": "港交所刊发咨询文件，建议将创业板GEM并入主板。",
+      "headline": "中国证监会严肃查处晶华微财务造假案件",
+      "summary": "中国证监会表示，正在严肃查处晶华微财务造假案件。候选来源未披露案件具体细节。",
       "concepts": [
         {
-          "term": "GEM",
-          "explanation": "GEM是香港联交所创业板市场，面向符合相关上市条件的公司提供融资和交易平台。"
+          "term": "财务造假监管",
+          "explanation": "监管机构依法查处上市公司虚假披露，有助于提高信息披露质量。"
         },
         {
-          "term": "市场层级整合",
-          "explanation": "市场层级调整可能影响投资者结构、上市规则、交易安排及不同板块之间的流动性。"
+          "term": "投资者保护",
+          "explanation": "严格执法可能通过规范市场秩序和维护信息真实性来降低投资者决策风险。"
         }
       ],
       "impacts": {
-        "domesticEconomy": "对内地实体经济可能存在间接影响，主要涉及香港资本市场功能及两地融资联系。",
-        "globalEconomy": "香港市场制度变化可能影响国际投资者对港股市场的参与安排。",
-        "markets": "GEM上市公司、潜在新股及香港市场投资者可能关注咨询细节和后续实施安排。"
+        "domesticEconomy": "案件查处可能强化资本市场纪律，并影响涉事企业的经营与融资环境。",
+        "globalEconomy": "该事件对中国资本市场监管具有示范意义，对全球经济的直接影响有限。",
+        "markets": "相关股票及半导体板块可能受到事件进展和监管尺度的关注。"
       },
       "sources": [
         {
-          "publisher": "TVB",
-          "title": "港交所刊发咨询文件 建议将创业板GEM并入主板",
-          "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOa0dQUFA5Q01GNFZCMlgtVGNYdUFLclU3endFamIxYlNUUldmZ3RRTnlySlZsb09HMTA2ZWxyc01mVmU1VjBkcEJJZXhPQzc5R3h0U2Y1YWJsc2ZpSVZDVThGdzFNM1AtVElTY2ZRY2lpWHEtMWZvbHhVeUMxM3ZLXzZSRDdCc0d3TnhMT2RDVzBGdEM0d2ZhUDdNT3hyVjZkWVNsZ0VjV19QeWprc1hBNGQ0OE9uYjVjT1I4Rld6djFuSVMyN1h3dlBqVENPMk5BWXFyN0ZPb1RqcjFlZEhyUzJZRjAtdWhiWHFhYmxrZ1dzc08tVVJFMTJJSEpRSnZMRnZheUtOeGwzb1VPQUt0UDNYMUtwMUhzVnBPakpqYzA2a0lkazJ3a1dXa08tTkk?oc=5",
-          "publishedAt": "Fri, 11 Dec 2026 09:49:00 GMT"
+          "publisher": "中国新闻网",
+          "title": "中国证监会严肃查处晶华微财务造假案件 - 中国新闻网",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xUmgza3VvZFVBcThxV3NJamxkNE5UUExFUHpwbVJ4OXVFaWZnbHdYbU5aVTF2Y29QdDBPR3E0dnpMZTFRUUR6T1dVSjNBRmtOX1AwaDY1czR5bjljYkVSWHBDM3V5VXZM?oc=5",
+          "publishedAt": "Fri, 11 Dec 2026 12:40:41 GMT"
         }
       ]
     },
     {
       "id": "2026-12-11-05",
-      "headline": "WTI原油跌破79美元每桶，日内下跌3.56%",
-      "summary": "报道显示，WTI原油当日跌破79美元每桶，日内跌幅为3.56%。",
+      "headline": "欧洲股市受压，德股跌逾1%创半个月新低",
+      "summary": "香港电台报道，欧洲股市承压，德国股市指数跌幅超过1%，并创半个月新低。",
       "concepts": [
         {
-          "term": "原油价格",
-          "explanation": "原油价格变化会通过能源成本、运输成本和通胀预期影响经济运行。"
+          "term": "欧洲股票市场",
+          "explanation": "欧洲股市表现通常受到欧洲经济增长、通胀、货币政策和企业盈利预期影响。"
         },
         {
-          "term": "输入型通胀",
-          "explanation": "能源价格上涨可能推升生产与消费成本，但本条报道所述油价下跌通常表现为相反方向的通胀压力。"
+          "term": "政策预期",
+          "explanation": "在欧洲央行会议临近之际，市场可能重新评估利率路径和流动性条件。"
         }
       ],
       "impacts": {
-        "domesticEconomy": "油价回落可能缓解部分能源和运输成本，并影响能源相关行业收入。",
-        "globalEconomy": "油价变化可能影响能源贸易、全球通胀预期及主要经济体的货币政策路径。",
-        "markets": "能源股和商品市场可能关注油价变化，汇率与债券市场也可能关注通胀预期和美元走势。"
+        "domesticEconomy": "欧洲市场走弱可能通过全球风险偏好、汇率和资本流动影响中国市场情绪。",
+        "globalEconomy": "欧洲股市承压可能反映投资者对欧洲增长及货币政策前景的担忧。",
+        "markets": "欧洲股票、欧元和欧洲利率资产可能继续受到政策预期变化影响。"
       },
       "sources": [
         {
-          "publisher": "新浪网",
-          "title": "WTI原油失守79美元/桶，日内跌3.56%。",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jYXh1NnhTM3IyOS16MWsxanNybjFZUWxXdU83WTVoUlFqTmdBYVZCRlBJbk5vYUNMUHpUMUNSbTJaaTZzSVBSa2xfT1o5NEU?oc=5",
-          "publishedAt": "Fri, 11 Dec 2026 06:59:14 GMT"
+          "publisher": "香港電台",
+          "title": "欧洲股市受压 德股挫逾1%创半个月新低 - 香港電台",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaGo3MThDQWJBb2NrTzNSOEtscm82a2hiZEE5R3lveV9OdDlNWHFGcGp3b2tvT3pKVWFEVkJqY1V6eUh2RjZTN2c0blp6dlQ2MlFOcTE1aG0yV3EwdUdBVjU0RmZUYXljWGNBWWU5V3pET3Yyc29ZVmVMR0VPUDJtWHpDaEh2OUd0UFZreWtaT2NYYU9fTmZLQ1hRQUZNOFhmRmdF?oc=5",
+          "publishedAt": "Fri, 11 Dec 2026 22:16:00 GMT"
         }
       ]
     },
     {
       "id": "2026-12-11-06",
-      "headline": "特朗普称美联储利率政策导致美国股市大幅下跌",
-      "summary": "特朗普表示，美联储的利率政策导致美国股市大幅下跌。",
+      "headline": "卡塔尔央行正式发布开放银行监管条例",
+      "summary": "移动支付网报道，卡塔尔央行正式发布开放银行监管条例。候选来源未提供条例具体条款。",
       "concepts": [
         {
-          "term": "货币政策与资产价格",
-          "explanation": "利率路径和实际利率变化会影响融资成本、估值水平及资产配置行为。"
+          "term": "开放银行",
+          "explanation": "开放银行通常涉及金融机构通过标准化接口向经授权的第三方提供数据和支付服务。"
         },
         {
-          "term": "美联储政策预期",
-          "explanation": "市场对政策利率预期的调整通常会先反映在美元、债券收益率和股票估值中。"
+          "term": "金融数据共享",
+          "explanation": "监管条例可能影响客户授权、数据使用、接口安全及第三方机构准入要求。"
         }
       ],
       "impacts": {
-        "domesticEconomy": "对美国经济的影响可能通过融资成本、美元和金融条件传导，中国经济亦可能受到间接影响。",
-        "globalEconomy": "美联储政策预期可能影响全球资本流动、汇率及主要经济体金融条件。",
-        "markets": "市场关注美国利率政策预期变化对美股、美元和全球风险资产的波动影响。"
+        "domesticEconomy": "该条例主要影响卡塔尔金融服务供给，对中国国内经济的直接影响有限。",
+        "globalEconomy": "开放银行监管可能成为中东金融市场数字化和跨境金融合作的新制度安排。",
+        "markets": "银行、支付服务及金融科技企业可能关注准入、运营成本和技术合规要求。"
       },
       "sources": [
         {
-          "publisher": "央视网",
-          "title": "特朗普称美联储利率政策导致美国股市大幅下跌",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ENmNwOG1DWFg2MVU1dDBMeENVb2lCU0dxcnhWZE9JT0t2YnkzYWs5R0k2SHIwUk13MGZfZGl6bXlrdTlfcl9aWG51ZEY2MFJWcl9ucGNBa0tGVEZkLU1ERXBwOGFMaGh4NWp5VVhTSUk0eWszQXNnZg?oc=5",
-          "publishedAt": "Thu, 10 Dec 2026 20:45:01 GMT"
+          "publisher": "移动支付网",
+          "title": "卡塔尔央行正式发布开放银行监管条例 - 移动支付网",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EWUF1TnhXalB0Z0hnVGx2bkpsT0lzWTJKQXd6d2VncjEzN3JwcFg2OVZKVWZXUW1RbE1oQWJHSnJLQU1aR0JkTXZtTkw1R1JjaGNIUmZWRXUtNkYxU2pRREJzNA?oc=5",
+          "publishedAt": "Fri, 11 Dec 2026 10:27:17 GMT"
         }
       ]
     }
   ],
-  "notes": "候选来源中有部分标题信息有限，日报仅选取可由标题直接核验事实的宏观政策、金融市场及大宗商品相关条目；涉及分析机构观点的条目未纳入。"
+  "notes": "候选来源部分标题仅概括主题或缺少正文细节，相关条目仅按标题与摘要中可核验信息整理，未补充未经来源支持的数据、政策细节或因果判断。"
 }

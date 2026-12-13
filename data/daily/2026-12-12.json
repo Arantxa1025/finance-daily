@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-12",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-12-13T22:17:54+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-12-12-01",
+      "headline": "日本央行12月加息几成定局",
+      "summary": "金融界报道，日本央行12月加息几成定局。",
+      "concepts": [
+        {
+          "term": "货币政策",
+          "explanation": "央行调整政策利率是收紧或宽松金融条件的重要手段，可能影响融资成本、汇率和跨境资本流动。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "若加息落地，可能影响日本融资成本和居民、企业信贷条件。",
+        "globalEconomy": "日本利率变化可能影响日元套息交易、全球资金流向及主要经济体融资环境。",
+        "markets": "日元、日债收益率及全球风险资产可能对政策预期作出反应。"
+      },
+      "sources": [
+        {
+          "publisher": "金融界",
+          "title": "日本央行12月加息几成定局 - 金融界",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xcHdLNUE2UXBveDQzb0ZNN3VjTWJvSW1oc1cyLUlpMTRIZThFS2Voejl6cDhiWHJiX2U1aURoVWlTREhXZDEtQm9LTnRPZ1Q4M21sc0FQdkxJZXdIUVJERlhramJGUzhmRjNxNE1Zb2Z4UQ?oc=5",
+          "publishedAt": "Sat, 12 Dec 2026 00:09:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-02",
+      "headline": "美联储官员称个别领域通胀情况正恶化",
+      "summary": "TVB报道，美联储官员指出个别领域通胀情况正在恶化。",
+      "concepts": [
+        {
+          "term": "通胀分化",
+          "explanation": "不同商品和服务价格变动存在差异，整体通胀率稳定时，局部领域仍可能反复。"
+        },
+        {
+          "term": "货币政策预期",
+          "explanation": "通胀变化会影响市场对政策利率路径和货币政策松紧程度的判断。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "美国通胀压力若持续，可能影响居民实际购买力和美联储后续政策取向。",
+        "globalEconomy": "美元利率预期变化可能传导至全球融资成本、汇率和资本流动。",
+        "markets": "美债收益率、美元及美国股票市场可能关注通胀演变及其政策含义。"
+      },
+      "sources": [
+        {
+          "publisher": "TVB",
+          "title": "美联储官员指个别领域通胀情况正恶化 - TVB",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQcHdLUXRFR25lU0VFTmxZWkdQUEVVUHNZNW9kMERfX0pqVDdWekVxemdWZWNMZHdmWU5rcEVfeFhQT3p5YWFSVndfZ0lYdHd0anl1eDduQ1R6WmV2ZkYtWEt2ejRvQnJiVU5RXzNOemREbGUzaGpEbHF4V3BvMnlNWTA3MW9FQ2hwTVJURURPcDZoakgtaFg0SHF3SGNZdGVGN1Bwc0hTcWVwdUVQbTdkX1dVSHRsRFh1d3JsQjJoY3VfY1RDOGtveGdhdXNyRXZDd1VvQ0RXRU1XUXpkajFYWWY1WTloWGVHUXJGcVNubVFRM3RycE9tc2dDcllNc1pjRndBaDJIX213YWgxVTFwRDI4bw?oc=5",
+          "publishedAt": "Fri, 11 Dec 2026 23:15:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-03",
+      "headline": "持续加息预期推动美元汇价连续七周上涨",
+      "summary": "TVB报道，在持续加息预期下，美元汇价连续七个星期上升。",
+      "concepts": [
+        {
+          "term": "利差",
+          "explanation": "不同经济体之间的利率差异会影响资金流向，并可能对汇率产生作用。"
+        },
+        {
+          "term": "美元指数",
+          "explanation": "美元指数综合衡量美元兑主要货币的汇率表现，连续上涨反映美元阶段性走强。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "美元走强可能影响以美元计价的大宗商品价格及进口成本。",
+        "globalEconomy": "美元持续升值可能对新兴经济体货币和跨境融资条件形成压力。",
+        "markets": "外汇、黄金及其他大宗商品市场可能关注美元利率预期和资金流向变化。"
+      },
+      "sources": [
+        {
+          "publisher": "TVB",
+          "title": "持续加息预期下 美元汇价连升七个星期 - TVB",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNQTJnQS00b3F5UkZkYUhVOFFCY3I2LTFSYms2R205LWI0R0x5dmsyQ0lVNktWMmxSWWgweDFhaENuOEh5MGFkMnVWYmNuNThYUXg3Y1F3eC1pVDBGVW4zaTROTlRsVFplZ3QtT2RXdWxrcWhialloYkMyU05tWHJRX0RtUjQtUnc4VDFJX1RkcGZhdDhWSGRDUXl4WVZMRXlWS1ByVmlKQ2FPWGV2UUFtRjE4QlVwMkI3cW82emtSZjE4cl9ncWtxeHdLZzgxZ01xVVI2aW9SQmY0ckhPVE9YLXNkRkZJN0p6Yl82RUpXck9JdG5uRWtoakZvZXI1QWtWNFFWMHVZYjA0aFVzRjdocUF3Zw?oc=5",
+          "publishedAt": "Fri, 11 Dec 2026 22:47:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-04",
+      "headline": "油价大幅回落改善投资气氛，美股三大指数走势分化",
+      "summary": "TVB报道，油价大幅回落对投资气氛形成利好，美股三大指数个别发展。",
+      "concepts": [
+        {
+          "term": "能源价格传导",
+          "explanation": "油价变化可通过运输、生产和消费成本影响通胀与企业利润预期。"
+        },
+        {
+          "term": "市场轮动",
+          "explanation": "不同经济板块对能源成本变化的敏感度不同，指数走势可能因此出现分化。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "能源成本下降可能缓解部分行业投入成本，但对能源生产环节形成相反影响。",
+        "globalEconomy": "油价回落可能影响主要经济体的通胀判断及产油国收入预期。",
+        "markets": "能源板块、運輸板块和整体风险偏好可能随油价变化而波动。"
+      },
+      "sources": [
+        {
+          "publisher": "TVB",
+          "title": "油价大幅回落利好投资气氛 美股三大指数个别发展 - TVB",
+          "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOb1RBenJ6T3ZTdWg3RDVSYUNlaS1wRmVRcnF6anBpdExvOVFKVDM2aDlsbjFsdkViVkMzTWZiNC1WT19JbmY0UXBZMlZhVE8xRWNqNmc1Z3FxVExlaEtEY19MLW52REp3bzRFX1BXVFBWcWFIRmxVSVRDZDZyY1hWRGY1VEJfSXlSUGZyOWE1OWRSTmdSa3ZwNmQ1RnZTa2NYMHdjQWFhQTFfWi0xY1p2WE1HY1hXYUNoOWU1VUNBdF84eTZCR3ZMMVZfSWV1SGo4enhyRFozNVhhWTBla2Y4Nmx2NkNjQmVUaVpoYVJkeFJRUUZIX3l3VnZUM0NmXzYyNGl1bGNoN2RqQ2x4blZxUnltbnppcXZqbWhLamlWU1hYRDJjalk5QUVQcVdaZkxPTm1UR0hxT0Jhb1VKeGF1MVA2ZGNVZGdsbzAxMVRNdw?oc=5",
+          "publishedAt": "Fri, 11 Dec 2026 22:32:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-05",
+      "headline": "美银称AI资本开支温和放缓，商业化变现成为关键",
+      "summary": "中华网报道，美银认为人工智能领域的资本开支正在温和放缓，商业化变现成为关键。",
+      "concepts": [
+        {
+          "term": "资本开支",
+          "explanation": "资本开支是企业用于建设和购置长期生产资源的支出，其变化会影响相关产业链需求。"
+        },
+        {
+          "term": "商业化变现",
+          "explanation": "商业化变现是企业将技术能力转化为收入、利润或现金流的过程。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "相关企业投资节奏变化可能影响算力基础设施、服务器及软件服务需求。",
+        "globalEconomy": "大型金融机构对AI投资回报的判断可能影响全球科技产业融资与资本配置。",
+        "markets": "科技股及算力产业链可能关注资本开支增速、商业收入和盈利能力等指标。"
+      },
+      "sources": [
+        {
+          "publisher": "中华网",
+          "title": "美银：AI资本开支温和放缓 商业化变现成关键 - 中华网",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NMXZuRGtKdUpvLXpxR0ZZWXlyRXlvVlVmRFRnMHVoX19meHZDX2MzZkswODJITFdvcXJCMjh6cmhFT0hOQkR5am0xakdUX3pRZ3h3VHpxNkptU3dLU3BfcjdPNEtieUc3VWhNaTloSUQ?oc=5",
+          "publishedAt": "Fri, 11 Dec 2026 16:08:35 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-06",
+      "headline": "高盛据报考虑削减年度初级人员招聘规模至少一成",
+      "summary": "TVB报道，随着人工智能应用日益普及，高盛据报正考虑将年度初级人员招聘规模削减至少一成。",
+      "concepts": [
+        {
+          "term": "人工智能与劳动力市场",
+          "explanation": "技术应用可能改变岗位结构、工作流程和部分岗位的招聘需求。"
+        },
+        {
+          "term": "招聘计划",
+          "explanation": "招聘规模变化可以反映机构对业务需求、成本控制及组织扩张的预期。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "若招聘收缩扩大，可能影响金融服务相关岗位需求及毕业生就业预期。",
+        "globalEconomy": "大型金融机构调整招聘可能成为金融机构应用AI并调整人力结构的参考信号。",
+        "markets": "银行股及人力资源服务行业可能关注技术投入、运营成本和就业变化。"
+      },
+      "sources": [
+        {
+          "publisher": "TVB",
+          "title": "AI应用越趋普及 高盛据报正考虑削减年度初级人员招聘规模最少一成 - TVB",
+          "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxNUTRua2s1V3JQZVRaSnZiNHB3MkhaVEZlbks1eXRRRzJBRDVSN3pma3Eta3ctNHBGUFB1ZmNKR3FHdXBGMUR4SUhiU2dwRllBNG5qZzdPeGdmY3ZXUkJzYzh1ZEd2bjRnM3E0anhCYXhHZG9oZzdUNE5fZXUtQ2hhT3pKT3JabTlIWUhmZmJpSkFwV3pWVE1VemNmTDNOd3JDcVBPYlBqbWZidTVZY1pjTktxSTJhb1p5b2V5QWExbDZSX0hmemh3Uk5ZNTVzVVdvSXRhWnpVa3F5SnVoM0pXNXh3VWMyeUhlSlpKWmRwdnN2RWhoM2g4dW9FX2xDRlV2RkIxX2FhaGhxUnBfVm55NVl1aUs5Rzg1ZjBNQXJEQ0Jxb2xpb29WWVhBWjN6MjlTaWI3MVZjcVJWZGl1OF9Mc2RfTXRzVXJjTXo3TW1sLUNFSnlpWWEzVlBsa1N0WjN5WHlVTThjQ1FXNHoyRXRJNTBlLVBaOTBremxHeGR5QVBmODMyNm1rd0ZYU0VON1VKN1Y2MzdPVkE0cjZGeFFRTmQ5MFR1UQ?oc=5",
+          "publishedAt": "Fri, 11 Dec 2026 23:18:00 GMT"
+        }
+      ]
+    }
+  ]
+}

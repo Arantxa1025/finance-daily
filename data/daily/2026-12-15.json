@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-12-16T04:08:01+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-12-15-01",
+      "headline": "央行开展1815亿元隔夜逆回购操作",
+      "summary": "中国新闻网报道，12月15日央行开展1815亿元隔夜逆回购操作。证券日报同日报道，央行以“长短结合”方式呵护年末资金面；央广财经早报提及9000亿元流动性投放落地。",
+      "concepts": [
+        {
+          "term": "逆回购",
+          "explanation": "央行向金融机构短期提供资金，并约定未来购回，可用于调节银行体系流动性。"
+        },
+        {
+          "term": "公开市场操作",
+          "explanation": "央行通过买卖有价证券等方式调节短期资金供求和利率预期。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "年末资金面可能得到呵护，短期流动性安排有助于降低金融机构资金紧张压力。",
+        "globalEconomy": "该操作主要影响中国银行体系，对全球经济的直接影响有限。",
+        "markets": "银行间市场资金利率和债券收益率可能受到政策操作及年末流动性预期影响。"
+      },
+      "sources": [
+        {
+          "publisher": "中国新闻网",
+          "title": "12月15日央行开展1815亿元隔夜逆回购操作",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1raTRPYVhpN213YWU0SmJwVWpTUllYTURDZ1BzVWFvenFNSHo4UGdUNTAzVGgycXZFVXZqRVFmcnAtQTJDOElxQkMyY3BtbVVHallZa3F6WnRMbFJLMlNBMnJRS3VTeU1i?oc=5",
+          "publishedAt": "Tue, 15 Dec 2026 01:39:37 GMT"
+        },
+        {
+          "publisher": "证券日报",
+          "title": "央行“长短结合”呵护年末资金面",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BeG92VnpGT1g4dWRMZEV3MUdTV2pGdVNVbFZmU1BPQndNZU1hN0tfS2gyUzdIU2tzWVcwd0RUeDE4TjZ1aUdpbEg1MkJydmI3TW1ZVmg4RndvNzR5MUM2THJualI4dms3LXlKY2JaMkJKUERxQjVDV1BoV3o?oc=5",
+          "publishedAt": "Tue, 15 Dec 2026 02:48:00 GMT"
+        },
+        {
+          "publisher": "央广财经",
+          "title": "央广财经早报（12月15日）｜11月国民经济数据将发布；央行9000亿流动性投放落地；英伟达创年内收盘新低",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzSUVwak1xVFFnMlVidDNVcVFnR2d4Z3RMVVNSZVpMc1NmOVc2YW5PRTAyNXh5QUJQdjNSYkE5bjgyQklRWV9NOUotVlNINjUzcGlaREc3NFQ5bVd0cXpFUmIwS2Y0Rkw0akF3TDlBZw?oc=5",
+          "publishedAt": "Mon, 14 Dec 2026 23:00:15 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-02",
+      "headline": "11月国民经济数据将发布",
+      "summary": "央广财经早报称，11月国民经济数据将发布。候选来源未提供具体统计指标及数值。",
+      "concepts": [
+        {
+          "term": "国民经济运行数据",
+          "explanation": "用于观察经济活动、生产、需求和就业等宏观运行状况的统计信息。"
+        },
+        {
+          "term": "数据预期",
+          "explanation": "市场通常会比较实际数据与此前预期，从而调整对增长、通胀和政策走向的判断。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "11月数据可能为判断近期经济运行和后续政策空间提供参考。",
+        "globalEconomy": "中国经济数据可能影响国际市场对中国增长前景的评估。",
+        "markets": "相关数据发布前后，市场可能关注利率、汇率、周期行业及消费板块表现。"
+      },
+      "sources": [
+        {
+          "publisher": "央广财经",
+          "title": "央广财经早报（12月15日）｜11月国民经济数据将发布；央行9000亿流动性投放落地；英伟达创年内收盘新低",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzSUVwak1xVFFnMlVidDNVcVFnR2d4Z3RMVVNSZVpMc1NmOVc2YW5PRTAyNXh5QUJQdjNSYkE5bjgyQklRWV9NOUotVlNINjUzcGlaREc3NFQ5bVd0cXpFUmIwS2Y0Rkw0akF3TDlBZw?oc=5",
+          "publishedAt": "Mon, 14 Dec 2026 23:00:15 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-03",
+      "headline": "A股收盘沪指跌0.14%，光刻机板块活跃",
+      "summary": "新浪财经报道，A股收盘沪指跌0.14%，光刻机板块活跃。另一则市场报道显示，12月15日三大指数涨跌互现，机器人与半导体板块走强，行情延续缩量特征。",
+      "concepts": [
+        {
+          "term": "缩量行情",
+          "explanation": "市场成交活跃度相对下降，反映资金参与意愿和交易强度可能减弱。"
+        },
+        {
+          "term": "板块轮动",
+          "explanation": "资金在不同行业板块之间重新配置，可能使各板块表现出现分化。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "板块交易活跃反映资本市场对部分产业主题的关注，不等同于实体经济表现已发生变化。",
+        "globalEconomy": "A股局部板块波动可能受到全球科技产业预期及风险偏好变化影响。",
+        "markets": "沪指小幅收跌、成交缩量，科技相关板块相对活跃，市场结构分化特征明显。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "A股收盘｜沪指跌0.14% 光刻机板块活跃",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqQlEwbFItdkhFX1lDUDdxcEZrZEx1TkJNSzRkTk5CYm5kdUxkMk9DaVhId1RrMzl3ek56ZlM3RVAwOWFVNXdGOGNBX2g3RVhMd0pNVUZJSmtEcjE0MkJza2pJeEFCenJCdTYzVXBjaWZKNFA4SlpTbg?oc=5",
+          "publishedAt": "Tue, 15 Dec 2026 07:10:10 GMT"
+        },
+        {
+          "publisher": "新浪财经",
+          "title": "缩量行情延续，三大指数涨跌互现，机器人+半导体双主线走强| 华宝基金3A日报（2026.12.15）",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZkR0azhmMWFPSTE2cUx5S093aHk1ZEstbER2M3NRbmUwWlVoQzEyZEZ6UDNrbGpBNHNhQWRxWW9xY1MxUG5HUkROZ1JJdlhQYmxWRjM0N3BfVHFuV09pU3daMk9CQlZHcW45Qk1pbzJzV3dqaHBQd1RJc0hibEctVnFySjVqdw?oc=5",
+          "publishedAt": "Tue, 15 Dec 2026 10:06:18 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-04",
+      "headline": "美元指数升至近106水平，市场关注多间央行议息",
+      "summary": "香港电台报道，美元指数升至近106水平，市场观望多间央行本周议息结果。新浪财经称，美元指数站稳21个月高点附近，美联储官员鹰派讲话为市场表现提供支撑。",
+      "concepts": [
+        {
+          "term": "美元指数",
+          "explanation": "衡量美元相对于一篮子主要货币总体强弱的指标，用于观察美元汇率环境。"
+        },
+        {
+          "term": "利率预期",
+          "explanation": "市场通常根据经济数据、通胀形势和央行表态调整对未来政策利率的预期。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "美元走强可能影响人民币汇率、跨境资本流动以及出口企业汇兑环境。",
+        "globalEconomy": "美元与主要央行政策预期变化可能影响全球融资条件、汇率和风险资产定价。",
+        "markets": "外汇、黄金、债券及股票市场可能继续关注美国通胀数据和央行政策信号。"
+      },
+      "sources": [
+        {
+          "publisher": "香港電台",
+          "title": "美元指数升至近106水平 市场观望多间央行本周议息结果",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUUExa0JnUlEwcnZTX2FRVFhkeDA5RHJiQUpIM1RjMWtxMFk4cDU0MmJQMzBSelpHVkptdlZsczdCVzF4a2RhX3c4R0czYk1XU04xSnNqc2NybUQ5TDBfV0tJMmpvYmVZTjVWU2tVWDZPWl9IeEdtTzJIbmhkR0RyQkRSNndrTk1NUGg5djhTRlVQZ01oYXZHS2FpekdOVXI0ak1v?oc=5",
+          "publishedAt": "Mon, 14 Dec 2026 22:23:00 GMT"
+        },
+        {
+          "publisher": "新浪财经",
+          "title": "美元指数站稳21个月高点附近，美联储官员鹰派讲话加持，静待PPI与零售销售考验多头",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbGZzUm5GU0hmcmM4TUVSQXdid0hoQ1FIY3NrR2xtbFZ0ZGE2czFjbEw2SnJ1UU9idEdJQnpyNGwwdE5EbVhYV3Bza2JaOGVqSlJzeEhJMXRvdUJ1bExjZW1lSmJjOUNjN3JwRXF4RllkYk94dUtjTmhKV19XMnN5cjdLM1ZTaWRl?oc=5",
+          "publishedAt": "Tue, 15 Dec 2026 06:26:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-05",
+      "headline": "澳大利亚央行宣布售出约36吨黄金",
+      "summary": "中国基金报报道，澳大利亚央行宣布售出约36吨黄金。候选来源未披露此次出售的更多背景或后续安排。",
+      "concepts": [
+        {
+          "term": "官方黄金储备",
+          "explanation": "由中央银行或货币当局持有、用于金融稳定、流动性及储备管理的黄金资产。"
+        },
+        {
+          "term": "黄金供应",
+          "explanation": "官方部门出售黄金会增加特定时点的市场供给，并可能影响交易者对供需和储备需求的判断。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "该事件主要涉及澳大利亚官方储备管理，对中国国内经济的直接影响有限。",
+        "globalEconomy": "官方黄金出售可能受到国际市场对黄金供需、储备资产配置和美元走势的关注。",
+        "markets": "黄金现货及相关期货价格可能对官方供给变化和美元表现作出反应。"
+      },
+      "sources": [
+        {
+          "publisher": "中国基金报",
+          "title": "澳大利亚央行宣布，售出约36吨黄金",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXWDRyV1RhYlFzMXFoNmtxMzZOM21kdl9fSk5nUUVoVjg2YllrangxUGNXR3lDUWhUMzNnYUJTSTBTODRsSVNPUW94N05wRzNZckJaRS10NzdsOEpyRlVuSGF5TWNXM0lSSER1cUtJeVdSY0h3R1JkdF9n?oc=5",
+          "publishedAt": "Tue, 15 Dec 2026 02:43:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-06",
+      "headline": "今年退市股票数量31只，超过过去一年",
+      "summary": "新浪财经报道称，今年退市股票数量为31只，超过过去一年。候选来源未提供比较期的具体数量及统计口径。",
+      "concepts": [
+        {
+          "term": "退市制度",
+          "explanation": "资本市场对不符合上市持续经营、财务或规范运作要求公司的退出机制，有助于提高上市公司质量约束。"
+        },
+        {
+          "term": "退市数量",
+          "explanation": "通常反映一定时期内上市证券退出市场的数量，但需结合统计范围和具体标准解读。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "退市数量增加可能强化资本市场优胜劣汰机制，并影响投资者对规范经营和信息披露的重视。",
+        "globalEconomy": "该事项主要涉及中国境内资本市场，对全球经济影响有限。",
+        "markets": "市场可能更关注退市规则执行、风险警示和公司治理表现，相关板块波动或受个股事件影响。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "今年退市股票数量31只超过去年",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sUGZrZV8yWHc0V2ZTSjdJUWh4bno4aGprMk9GNTVQX1BQLUE0YWxxRFZnTmFvcERtRm1WYS13TmlvM2g5NFRrNWw5OFl3NUhiOTlRTjZoXzdueUo3ZU1leV8xUmpjZzJ1SHYydFBodF9ybzNDUnc?oc=5",
+          "publishedAt": "Tue, 15 Dec 2026 15:20:21 GMT"
+        }
+      ]
+    }
+  ],
+  "notes": "候选来源共40条；本版选取6条信息相对明确、具有宏观或市场代表性的报道。部分条目原始标题较概括，未据此补充未披露的数据、背景或结论。"
+}

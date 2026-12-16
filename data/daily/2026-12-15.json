@@ -2,27 +2,27 @@
   "date": "2026-12-15",
   "timezone": "Asia/Shanghai",
   "title": "财经日报",
-  "generatedAt": "2026-12-16T04:08:01+08:00",
+  "generatedAt": "2026-12-16T20:11:21+08:00",
   "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
   "items": [
     {
       "id": "2026-12-15-01",
       "headline": "央行开展1815亿元隔夜逆回购操作",
-      "summary": "中国新闻网报道，12月15日央行开展1815亿元隔夜逆回购操作。证券日报同日报道，央行以“长短结合”方式呵护年末资金面；央广财经早报提及9000亿元流动性投放落地。",
+      "summary": "中国人民银行于12月15日开展1815亿元隔夜逆回购操作。相关报道同时提到，央行将开展5000亿元买断式逆回购操作，以长短结合方式呵护年末资金面。",
       "concepts": [
         {
           "term": "逆回购",
-          "explanation": "央行向金融机构短期提供资金，并约定未来购回，可用于调节银行体系流动性。"
+          "explanation": "央行买入短期债券等高流动性资产，向银行体系提供短期资金，有助于调节流动性。"
         },
         {
-          "term": "公开市场操作",
-          "explanation": "央行通过买卖有价证券等方式调节短期资金供求和利率预期。"
+          "term": "买断式逆回购",
+          "explanation": "央行与交易对手通过买断式交易投放中期流动性，相较普通逆回购的期限更长。"
         }
       ],
       "impacts": {
-        "domesticEconomy": "年末资金面可能得到呵护，短期流动性安排有助于降低金融机构资金紧张压力。",
-        "globalEconomy": "该操作主要影响中国银行体系，对全球经济的直接影响有限。",
-        "markets": "银行间市场资金利率和债券收益率可能受到政策操作及年末流动性预期影响。"
+        "domesticEconomy": "年末流动性投放可能缓解银行体系资金压力，并降低短期资金面波动。",
+        "globalEconomy": "相关操作主要影响中国国内货币市场，对全球经济的直接影响有限。",
+        "markets": "市场可能关注资金利率、债券收益率及银行间市场流动性变化。"
       },
       "sources": [
         {
@@ -32,99 +32,65 @@
           "publishedAt": "Tue, 15 Dec 2026 01:39:37 GMT"
         },
         {
-          "publisher": "证券日报",
-          "title": "央行“长短结合”呵护年末资金面",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BeG92VnpGT1g4dWRMZEV3MUdTV2pGdVNVbFZmU1BPQndNZU1hN0tfS2gyUzdIU2tzWVcwd0RUeDE4TjZ1aUdpbEg1MkJydmI3TW1ZVmg4RndvNzR5MUM2THJualI4dms3LXlKY2JaMkJKUERxQjVDV1BoV3o?oc=5",
-          "publishedAt": "Tue, 15 Dec 2026 02:48:00 GMT"
-        },
-        {
-          "publisher": "央广财经",
-          "title": "央广财经早报（12月15日）｜11月国民经济数据将发布；央行9000亿流动性投放落地；英伟达创年内收盘新低",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzSUVwak1xVFFnMlVidDNVcVFnR2d4Z3RMVVNSZVpMc1NmOVc2YW5PRTAyNXh5QUJQdjNSYkE5bjgyQklRWV9NOUotVlNINjUzcGlaREc3NFQ5bVd0cXpFUmIwS2Y0Rkw0akF3TDlBZw?oc=5",
-          "publishedAt": "Mon, 14 Dec 2026 23:00:15 GMT"
+          "publisher": "新浪财经",
+          "title": "央行将开展5000亿元买断式逆回购操作",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40ZjVBU0E2b0JsTFV5eTNGLUk3a2ZsVmY2eTVOdGViR1NZOS1KZkdIR2JGdzE2SHdBc2hMUW9zdml1RWh1NnFuMW1RSVgyazNObW1waWQ2T3Q5MnhBMmlmWnI3NHlCZm5PQ3FOSU9nREZCR0JzTjBB?oc=5",
+          "publishedAt": "Mon, 14 Dec 2026 17:10:13 GMT"
         }
       ]
     },
     {
       "id": "2026-12-15-02",
-      "headline": "11月国民经济数据将发布",
-      "summary": "央广财经早报称，11月国民经济数据将发布。候选来源未提供具体统计指标及数值。",
+      "headline": "澳大利亚央行售出约36吨黄金",
+      "summary": "澳大利亚央行宣布售出约36吨黄金，报道指该数量接近其黄金持仓总量的一半。另有报道将此次出售与美元走强带来的压力联系起来。",
       "concepts": [
         {
-          "term": "国民经济运行数据",
-          "explanation": "用于观察经济活动、生产、需求和就业等宏观运行状况的统计信息。"
+          "term": "央行黄金储备",
+          "explanation": "央行持有黄金可作为外汇储备资产的一部分，用于增强官方储备的多元性和稳定性。"
         },
         {
-          "term": "数据预期",
-          "explanation": "市场通常会比较实际数据与此前预期，从而调整对增长、通胀和政策走向的判断。"
+          "term": "黄金供给",
+          "explanation": "央行出售黄金会增加市场可流通的黄金供给，其影响可能与美元走势、利率预期及避险需求共同相关。"
         }
       ],
       "impacts": {
-        "domesticEconomy": "11月数据可能为判断近期经济运行和后续政策空间提供参考。",
-        "globalEconomy": "中国经济数据可能影响国际市场对中国增长前景的评估。",
-        "markets": "相关数据发布前后，市场可能关注利率、汇率、周期行业及消费板块表现。"
+        "domesticEconomy": "该交易主要涉及澳大利亚官方储备，对中国国内经济的直接影响有限。",
+        "globalEconomy": "央行黄金出售可能影响全球黄金供给，并成为观察主要央行储备配置的信号。",
+        "markets": "黄金价格、美元走势及央行资产配置可能受到市场关注，短线波动或有所增加。"
       },
       "sources": [
         {
-          "publisher": "央广财经",
-          "title": "央广财经早报（12月15日）｜11月国民经济数据将发布；央行9000亿流动性投放落地；英伟达创年内收盘新低",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzSUVwak1xVFFnMlVidDNVcVFnR2d4Z3RMVVNSZVpMc1NmOVc2YW5PRTAyNXh5QUJQdjNSYkE5bjgyQklRWV9NOUotVlNINjUzcGlaREc3NFQ5bVd0cXpFUmIwS2Y0Rkw0akF3TDlBZw?oc=5",
-          "publishedAt": "Mon, 14 Dec 2026 23:00:15 GMT"
+          "publisher": "中国基金报",
+          "title": "澳大利亚央行宣布，售出约36吨黄金",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXWDRyV1RhYlFzMXFoNmtxMzZOM21kdl9fSk5nUUVoVjg2YllrangxUGNXR3lDUWhUMzNnYUJTSTBTODRsSVNPUW94N05wRzNZckJaRS10NzdsOEpyRlVuSGF5TWNXM0lSSER1cUtJeVdSY0h3R1JkdF9n?oc=5",
+          "publishedAt": "Tue, 15 Dec 2026 02:43:00 GMT"
+        },
+        {
+          "publisher": "新浪财经",
+          "title": "澳央行抛售近半数黄金储备，美元走强构成压力",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTWZDbmlnLUZTRnYwTVVCdEkyeDNUaE5ST0Q3LVV3WldzZTZ2V2hoMC13c2hnUzFRMDZNVC1OOUpOTlJLclZVYXhENXhxSWYzcXl2empaUHZKQWlQZDNaV3o0MHBlbG53QmlNSEdGQUQ3b1RtV1puam56dzhtUkhocXhSc002WjQ?oc=5",
+          "publishedAt": "Tue, 15 Dec 2026 13:32:41 GMT"
         }
       ]
     },
     {
       "id": "2026-12-15-03",
-      "headline": "A股收盘沪指跌0.14%，光刻机板块活跃",
-      "summary": "新浪财经报道，A股收盘沪指跌0.14%，光刻机板块活跃。另一则市场报道显示，12月15日三大指数涨跌互现，机器人与半导体板块走强，行情延续缩量特征。",
-      "concepts": [
-        {
-          "term": "缩量行情",
-          "explanation": "市场成交活跃度相对下降，反映资金参与意愿和交易强度可能减弱。"
-        },
-        {
-          "term": "板块轮动",
-          "explanation": "资金在不同行业板块之间重新配置，可能使各板块表现出现分化。"
-        }
-      ],
-      "impacts": {
-        "domesticEconomy": "板块交易活跃反映资本市场对部分产业主题的关注，不等同于实体经济表现已发生变化。",
-        "globalEconomy": "A股局部板块波动可能受到全球科技产业预期及风险偏好变化影响。",
-        "markets": "沪指小幅收跌、成交缩量，科技相关板块相对活跃，市场结构分化特征明显。"
-      },
-      "sources": [
-        {
-          "publisher": "新浪财经",
-          "title": "A股收盘｜沪指跌0.14% 光刻机板块活跃",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqQlEwbFItdkhFX1lDUDdxcEZrZEx1TkJNSzRkTk5CYm5kdUxkMk9DaVhId1RrMzl3ek56ZlM3RVAwOWFVNXdGOGNBX2g3RVhMd0pNVUZJSmtEcjE0MkJza2pJeEFCenJCdTYzVXBjaWZKNFA4SlpTbg?oc=5",
-          "publishedAt": "Tue, 15 Dec 2026 07:10:10 GMT"
-        },
-        {
-          "publisher": "新浪财经",
-          "title": "缩量行情延续，三大指数涨跌互现，机器人+半导体双主线走强| 华宝基金3A日报（2026.12.15）",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZkR0azhmMWFPSTE2cUx5S093aHk1ZEstbER2M3NRbmUwWlVoQzEyZEZ6UDNrbGpBNHNhQWRxWW9xY1MxUG5HUkROZ1JJdlhQYmxWRjM0N3BfVHFuV09pU3daMk9CQlZHcW45Qk1pbzJzV3dqaHBQd1RJc0hibEctVnFySjVqdw?oc=5",
-          "publishedAt": "Tue, 15 Dec 2026 10:06:18 GMT"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-04",
-      "headline": "美元指数升至近106水平，市场关注多间央行议息",
-      "summary": "香港电台报道，美元指数升至近106水平，市场观望多间央行本周议息结果。新浪财经称，美元指数站稳21个月高点附近，美联储官员鹰派讲话为市场表现提供支撑。",
+      "headline": "美元指数升至近106水平，市场关注多间央行议息结果",
+      "summary": "美元指数升至接近106的水平。报道指出，美联储官员的鹰派讲话为美元提供支撑，市场同时等待美国生产者价格指数、零售销售数据以及多间央行的议息结果。",
       "concepts": [
         {
           "term": "美元指数",
-          "explanation": "衡量美元相对于一篮子主要货币总体强弱的指标，用于观察美元汇率环境。"
+          "explanation": "美元指数是衡量美元对一篮子主要货币汇率变化的综合指标。"
         },
         {
-          "term": "利率预期",
-          "explanation": "市场通常根据经济数据、通胀形势和央行表态调整对未来政策利率的预期。"
+          "term": "货币政策预期",
+          "explanation": "央行官员表态及通胀、就业等数据可能改变市场对未来利率路径的判断，从而影响汇率和风险资产定价。"
         }
       ],
       "impacts": {
-        "domesticEconomy": "美元走强可能影响人民币汇率、跨境资本流动以及出口企业汇兑环境。",
-        "globalEconomy": "美元与主要央行政策预期变化可能影响全球融资条件、汇率和风险资产定价。",
-        "markets": "外汇、黄金、债券及股票市场可能继续关注美国通胀数据和央行政策信号。"
+        "domesticEconomy": "美元走强可能影响人民币汇率表现以及跨境资金流动。",
+        "globalEconomy": "主要央行政策预期分化可能加大全球汇率和流动性环境波动。",
+        "markets": "外汇、黄金、美元债及大宗商品市场可能关注美国通胀数据和央行决议。"
       },
       "sources": [
         {
@@ -142,61 +108,67 @@
       ]
     },
     {
-      "id": "2026-12-15-05",
-      "headline": "澳大利亚央行宣布售出约36吨黄金",
-      "summary": "中国基金报报道，澳大利亚央行宣布售出约36吨黄金。候选来源未披露此次出售的更多背景或后续安排。",
+      "id": "2026-12-15-04",
+      "headline": "英国启动数字资产调查，聚焦稳定币、代币化和央行数字货币",
+      "summary": "英国启动数字资产调查，调查重点包括稳定币、代币化以及央行数字货币。",
       "concepts": [
         {
-          "term": "官方黄金储备",
-          "explanation": "由中央银行或货币当局持有、用于金融稳定、流动性及储备管理的黄金资产。"
+          "term": "央行数字货币",
+          "explanation": "央行数字货币是由中央银行负债支持的数字形式货币，其制度设计通常涉及发行、流通和隐私保护。"
         },
         {
-          "term": "黄金供应",
-          "explanation": "官方部门出售黄金会增加特定时点的市场供给，并可能影响交易者对供需和储备需求的判断。"
+          "term": "资产代币化",
+          "explanation": "资产代币化是将现实资产权益或所有权映射为链上代币，涉及法律效力、托管和风险隔离等问题。"
         }
       ],
       "impacts": {
-        "domesticEconomy": "该事件主要涉及澳大利亚官方储备管理，对中国国内经济的直接影响有限。",
-        "globalEconomy": "官方黄金出售可能受到国际市场对黄金供需、储备资产配置和美元走势的关注。",
-        "markets": "黄金现货及相关期货价格可能对官方供给变化和美元表现作出反应。"
+        "domesticEconomy": "相关调查可能为英国数字资产及支付体系监管提供依据，对中国国内经济的直接影响有限。",
+        "globalEconomy": "调查可能影响英国对稳定币和数字资产监管的政策取向，并受到国际市场关注。",
+        "markets": "数字资产、支付及金融科技相关企业可能面临更明确或更具约束性的监管预期。"
       },
       "sources": [
         {
-          "publisher": "中国基金报",
-          "title": "澳大利亚央行宣布，售出约36吨黄金",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXWDRyV1RhYlFzMXFoNmtxMzZOM21kdl9fSk5nUUVoVjg2YllrangxUGNXR3lDUWhUMzNnYUJTSTBTODRsSVNPUW94N05wRzNZckJaRS10NzdsOEpyRlVuSGF5TWNXM0lSSER1cUtJeVdSY0h3R1JkdF9n?oc=5",
-          "publishedAt": "Tue, 15 Dec 2026 02:43:00 GMT"
+          "publisher": "移动支付网",
+          "title": "英国启动数字资产调查，聚焦稳定币、代币化和央行数字货币",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45amlHWHlUcE5OWG9SQnNiM0g2bUtaTGEyVFZlU2pDXy1yX2dFLWNjZW5fR1BDS1lxZ2l4bXltUFZjWEs2RER6Q0ZKVDFTWGtNTmM0NU83R2hJYW9uSGZ5S3R2MA?oc=5",
+          "publishedAt": "Tue, 15 Dec 2026 07:56:01 GMT"
         }
       ]
     },
     {
-      "id": "2026-12-15-06",
-      "headline": "今年退市股票数量31只，超过过去一年",
-      "summary": "新浪财经报道称，今年退市股票数量为31只，超过过去一年。候选来源未提供比较期的具体数量及统计口径。",
+      "id": "2026-12-15-05",
+      "headline": "沪深股市半日下跌0.2%至0.6%，收盘个股表现分化",
+      "summary": "沪深股市12月15日半日跌幅介于0.2%至0.6%。当日收盘报道显示，市场整体表现分化，个股升跌幅度不大。",
       "concepts": [
         {
-          "term": "退市制度",
-          "explanation": "资本市场对不符合上市持续经营、财务或规范运作要求公司的退出机制，有助于提高上市公司质量约束。"
+          "term": "市场宽度",
+          "explanation": "市场宽度通过上涨与下跌个股数量及涨跌分布，衡量整体指数变动背后的个股参与情况。"
         },
         {
-          "term": "退市数量",
-          "explanation": "通常反映一定时期内上市证券退出市场的数量，但需结合统计范围和具体标准解读。"
+          "term": "指数与个股分化",
+          "explanation": "指数表现与多数个股走势不一致时，可能反映权重股或其他少数板块对指数的支撑或拖累。"
         }
       ],
       "impacts": {
-        "domesticEconomy": "退市数量增加可能强化资本市场优胜劣汰机制，并影响投资者对规范经营和信息披露的重视。",
-        "globalEconomy": "该事项主要涉及中国境内资本市场，对全球经济影响有限。",
-        "markets": "市场可能更关注退市规则执行、风险警示和公司治理表现，相关板块波动或受个股事件影响。"
+        "domesticEconomy": "股市短期波动反映市场对经济、政策和资金面的预期，但单日走势不足以判断经济趋势。",
+        "globalEconomy": "国内市场表现可能受全球利率、美元和风险偏好变化影响。",
+        "markets": "市场关注年末流动性安排、主要央行政策及美国经济数据对风险偏好的后续影响。"
       },
       "sources": [
         {
-          "publisher": "新浪财经",
-          "title": "今年退市股票数量31只超过去年",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sUGZrZV8yWHc0V2ZTSjdJUWh4bno4aGprMk9GNTVQX1BQLUE0YWxxRFZnTmFvcERtRm1WYS13TmlvM2g5NFRrNWw5OFl3NUhiOTlRTjZoXzdueUo3ZU1leV8xUmpjZzJ1SHYydFBodF9ybzNDUnc?oc=5",
-          "publishedAt": "Tue, 15 Dec 2026 15:20:21 GMT"
+          "publisher": "香港電台",
+          "title": "沪深股市半日跌近0.2%至0.6%",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcTlMd2tRX1JqbW1oTEFoV3IzT3g3VU1POERFWmVwVjJWNmZMM3BSRXV2SmFuX1JRLUhTbE5sUkEybUhzeEFpLWFlT19VelVTZ0kwYUw5SWc5ODhRM0JtMDM0b2JkTXQ3bTc3QVVLNXZFdEFqZFpPVUxDMkRKN3FWaUVBeGZqMGgtajlJOUl1aXdsSzdTMDRFSEV2LVZMc1RHcHpJ?oc=5",
+          "publishedAt": "Tue, 15 Dec 2026 03:44:00 GMT"
+        },
+        {
+          "publisher": "香港電台",
+          "title": "沪深股市收市个别发展 升跌幅度不大",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTllkWk8yTmRDVHk4d0VzTHotVmRiMlNiQ1l5TTJxQTlTcHBzdWtUenlFcVhPVXF2MTdQYWVrZXVTMzNpMHlxZlZsU2RXTDM2aU1OVzJZSVJ6c2JXUmV6LUNvSUZ4YVQxWHFkNE9wbVJQWXc3cjhqYm43M1hEZWhqT2M4VnJRaUdITklrb2pmVGRWeXVfSkdwLTRfZW03a1pWMW9F?oc=5",
+          "publishedAt": "Tue, 15 Dec 2026 07:29:00 GMT"
         }
       ]
     }
   ],
-  "notes": "候选来源共40条；本版选取6条信息相对明确、具有宏观或市场代表性的报道。部分条目原始标题较概括，未据此补充未披露的数据、背景或结论。"
+  "notes": "候选来源中部分条目的发布时间晚于本期日期或标题信息不足，未纳入本期整理。"
 }

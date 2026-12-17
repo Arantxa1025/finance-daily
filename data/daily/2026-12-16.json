@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-16",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-12-17T15:00:17+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-12-16-01",
+      "headline": "中国央行开展535亿元隔夜逆回购操作",
+      "summary": "中国新闻网报道，中国人民银行12月16日开展535亿元隔夜逆回购操作。",
+      "concepts": [
+        {
+          "term": "公开市场操作",
+          "explanation": "央行通过买入或卖出短期证券调节银行体系流动性，逆回购属于提供流动性的操作。"
+        },
+        {
+          "term": "银行间流动性",
+          "explanation": "央行短期操作可能影响银行间市场资金供求、利率及金融机构融资环境。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "操作可能影响短期资金面与市场流动性，政策含义仍需结合到期规模、利率及其他操作判断。",
+        "globalEconomy": "主要通过人民币利率和跨境资本流动预期影响外部环境。",
+        "markets": "市场可能关注资金面及短端利率变化对债券、股票等资产的影响。"
+      },
+      "sources": [
+        {
+          "publisher": "中国新闻网",
+          "title": "12月16日央行开展535亿元隔夜逆回购操作",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XNFBIXzZ2blNxVjAzMktrdER3cmlCdDJLUENYYVpoQllBN0F4QXlrSUl0aEhtTEhJTldndGY2NTBrSFl6aGtZZDYtUW5VZndkTEJmWWF3dGRpMHhLdTNLbVFfREc3LTU2?oc=5",
+          "publishedAt": "Wed, 16 Dec 2026 01:36:26 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-02",
+      "headline": "中越金融与货币合作工作组第七次会议召开",
+      "summary": "新浪财经报道，中越金融与货币合作工作组第七次会议召开。",
+      "concepts": [
+        {
+          "term": "金融与货币合作",
+          "explanation": "此类合作通常涉及货币政策协调、金融市场互联、跨境结算及风险管理等议题。"
+        },
+        {
+          "term": "跨境资本流动",
+          "explanation": "国际金融合作可能通过资金往来、汇率预期和风险处置机制影响跨境资本流动。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "合作或有助于深化双边金融联系，区域市场主体可能关注跨境结算与金融开放安排。",
+        "globalEconomy": "中越金融联系深化可能对区域贸易投资和亚洲金融市场协同产生影响。",
+        "markets": "市场可能关注人民币与越南盾汇率、跨境结算及区域资产流动变化。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "中越金融与货币合作工作组第七次会议召开",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWjBESlkzaGZLSE5OWTBpNnIzNkk5T3F5NGt5Y3QzUXNBaTFfVEFrSjVGcjFTUWhqT1psbFE4WVNVUk1SeFdDMGhqRnVBRzRUTFM4anBER3hVTVdwQzNOREk0SllEOFBrNy1QS0J3UW44RC1veXhvQWszNkFscldVX2JpUTJMN2p6ckFkZnh3?oc=5",
+          "publishedAt": "Wed, 16 Dec 2026 07:52:55 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-03",
+      "headline": "瑞典央行维持利率不变，早期加息预期下降",
+      "summary": "香港电台报道，瑞典央行维持利率不变，市场对其明年初加息的预期下降。",
+      "concepts": [
+        {
+          "term": "货币政策预期",
+          "explanation": "央行利率路径会影响市场对未来通胀、信贷条件和资本流向的判断。"
+        },
+        {
+          "term": "汇率与资本流动",
+          "explanation": "主要央行政策预期变化可能通过利差影响汇率，并影响跨境资金配置。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "政策预期变化主要影响瑞典及其周边地区的融资条件、通胀预期和汇率表现。",
+        "globalEconomy": "瑞典是欧洲经济体，其政策预期变化可能影响北欧市场及部分跨境资金配置。",
+        "markets": "市场可能关注瑞典克朗、瑞典国债及欧洲相关资产对利率预期的反应。"
+      },
+      "sources": [
+        {
+          "publisher": "香港電台",
+          "title": "瑞典央行维持利率不变 料明年初加息机会下降",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVDVPalNObUJpcHdFMW9oTzBDNUQ3R2p4eU1UcUJ2dWNFOVowMFdFT3NGTWlsQUlJSW4yQWNnN2RHQmVQNDB3QTh4SHZEeV9UMzEyNjZpRTNvemlkVGFEYUdhSFR3ZlczMm1LVDVVNmw2Tnl4TUxKQlktOUFCQ095MVYxdEFRbDBVV05JVlpOeWJRRnVXbmZKLXNWTGJuSUtHNUZZ?oc=5",
+          "publishedAt": "Wed, 16 Dec 2026 08:52:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-04",
+      "headline": "英法德主要股指收低逾1%",
+      "summary": "香港电台报道，英国、法国和德国股市收低，跌幅均超过1%。",
+      "concepts": [
+        {
+          "term": "欧洲股市",
+          "explanation": "欧洲主要股指通常反映区域增长预期、货币政策环境和全球风险偏好。"
+        },
+        {
+          "term": "风险偏好",
+          "explanation": "风险偏好下降时，资金可能减少对波动较高资产的需求。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "欧洲主要市场走弱可能反映区域市场情绪偏谨慎。",
+        "globalEconomy": "欧洲股市普遍下跌可能影响全球风险资产情绪，但候选信息未提供具体成因。",
+        "markets": "市场可能关注欧洲国债、欧元及全球股指的后续波动。"
+      },
+      "sources": [
+        {
+          "publisher": "香港電台",
+          "title": "英法德股市低收逾1%",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUnhHV001MFBvbUM5cjZmVkduVktvVWt2OC0zT0ZDYWRNOHJpZTdYUmp6ZU5PVlozTU5VeHgtYmNycDdnSUR2UXBKUm1mN2l1T0pOdlBGTFdsRzBFbWo2bGZ4TG1abTVaX3BUeER4VF84MTgwWFJKLXBOOE56MVVwYjVXM2JYUm5XLWxOZ2JXUU9KVHpoYllsR0d2eUQxYnIyLUEw?oc=5",
+          "publishedAt": "Wed, 16 Dec 2026 21:35:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-05",
+      "headline": "黄金小幅下跌，央行货币政策预期形成压制",
+      "summary": "新浪财经报道，黄金价格小幅下跌，各国央行货币政策预期持续对黄金形成压制。",
+      "concepts": [
+        {
+          "term": "黄金价格",
+          "explanation": "黄金通常兼具商品和金融资产属性，其价格受美元、实际利率、通胀预期及避险需求等因素影响。"
+        },
+        {
+          "term": "央行购金",
+          "explanation": "央行买卖黄金会影响黄金市场供求及价格预期，其影响可能受交易规模、节奏和市场定价影响。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "黄金价格变化可能影响国内黄金生产、首饰消费及以黄金计价商品的资产表现。",
+        "globalEconomy": "黄金与美元和全球利率预期关联较强，其走势可能反映避险需求与货币政策预期的变化。",
+        "markets": "市场可能关注黄金价格、美元指数、美债实际利率及相关商品资产波动。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "今日黄金：小幅下跌，各国央行货币政策预期持续形成压制",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ0RsUzlUdTVvczJuc3pwSmpDdWxPME12Ukd2MTFQQUxRemh6OFpUbjliZHZJQlppNHQ4aWFfM08wbW5BY1JFQmtKTjJQS1JvNkVmS09kaERSWnIwNTh1WXI4VFc3cE03d0djcUNGX2RZaFRrRlZ3LXFsSXk5czVaQ21vSjc4eFk?oc=5",
+          "publishedAt": "Wed, 16 Dec 2026 06:18:10 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-06",
+      "headline": "澳大利亚央行被报道抛售36吨黄金",
+      "summary": "每日经济新闻报道，澳大利亚央行抛售36吨黄金。",
+      "concepts": [
+        {
+          "term": "央行黄金储备",
+          "explanation": "央行持有黄金可作为储备资产，黄金出售可能改变官方部门黄金供求并影响市场对储备管理的解读。"
+        },
+        {
+          "term": "黄金市场流动性",
+          "explanation": "大额官方交易可能影响现货供需、租赁市场及黄金价格预期。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "报道事件对澳大利亚国内经济的直接影响有限，但可能影响其储备资产结构的市场解读。",
+        "globalEconomy": "官方部门减持黄金可能成为全球黄金供求和储备管理预期的观察因素。",
+        "markets": "市场可能关注黄金价格、央行购金趋势及其他央行的储备政策变化。"
+      },
+      "sources": [
+        {
+          "publisher": "每日经济新闻",
+          "title": "澳大利亚央行，抛售36吨黄金！",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rOGlBMHdzdFlXQzlCUllBRmpmSTZ4S1l4Y0hPSmxsQ2RRLUlWSFM4T2dmOThRcHJ3VnpqODdZLXcwWUtIMm1lWU5FWlFZY3NfX1FYWGN2VFh3TnNnUGh2cXdfdXNrdw?oc=5",
+          "publishedAt": "Wed, 16 Dec 2026 11:12:00 GMT"
+        }
+      ]
+    }
+  ],
+  "notes": "候选来源已按标题、日期及URL原样保留；部分候选虽来自2026年12月16日，但发布时间显示为12月17日UTC，换算至Asia/Shanghai可能已进入次日，故仅选取与本日期刊发时点相容的条目。部分报道仅提供标题级信息，相关摘要未补充候选之外的事实。"
+}

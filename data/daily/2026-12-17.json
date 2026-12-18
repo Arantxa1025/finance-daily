@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-17",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-12-18T14:23:19+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-12-17-01",
+      "headline": "中国人民银行开展2625亿元隔夜逆回购操作",
+      "summary": "中国新闻网报道，中国人民银行于12月17日开展2625亿元隔夜逆回购操作。候选来源未提供本次操作利率及到期规模等进一步信息。",
+      "concepts": [
+        {
+          "term": "逆回购",
+          "explanation": "中央银行买入有价证券并约定未来短期卖出，以向银行体系提供流动性。"
+        },
+        {
+          "term": "银行体系流动性",
+          "explanation": "央行通过公开市场操作调节金融机构可使用资金的数量和成本。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "操作规模可能影响银行体系短期资金供给与流动性预期，具体效果仍需结合到期规模、利率及后续政策判断。",
+        "globalEconomy": "该操作主要作用于中国银行体系，对全球经济的直接影响可能有限。",
+        "markets": "市场关注资金面及央行流动性管理信号；债券和货币市场利率可能出现短期波动。"
+      },
+      "sources": [
+        {
+          "publisher": "中国新闻网",
+          "title": "12月17日央行开展2625亿元隔夜逆回购操作",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wNDkwM2hRaWozVTRjYno4OGV1N21uaUxtVklTcTVFaXhRcWFDdlljVGhHdElqNTRVNVRmQmhZYVBFUTVtX2YtRXEzYXdvXzZHdnZHZ0ZGcHhBT3d1b0cwSmhlX1VDdnhL?oc=5",
+          "publishedAt": "Thu, 17 Dec 2026 02:12:04 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-02",
+      "headline": "欧洲央行年内第三次加息，三大关键利率上调25个基点",
+      "summary": "广州日报新花城和旅日侨网报道，欧洲央行年内第三次加息，将三大关键利率上调25个基点。候选来源未提供具体利率水平及政策决定细节。",
+      "concepts": [
+        {
+          "term": "货币政策紧缩",
+          "explanation": "央行提高政策利率通常旨在抑制通胀和稳定货币预期，但也可能提高融资成本并压低需求。"
+        },
+        {
+          "term": "关键利率",
+          "explanation": "政策利率是央行影响银行间市场、贷款利率及整体金融条件的重要参考。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "欧洲金融条件可能趋紧，欧元区融资成本和需求环境值得关注；通过贸易、汇率及资本流动，中国经济亦可能受到间接影响。",
+        "globalEconomy": "欧洲紧缩政策可能影响欧元区增长预期、欧元及国际资本流向，并加剧全球货币政策分化。",
+        "markets": "欧洲债券、股票和欧元资产定价可能重新评估利率路径；全球利率和汇率市场也将关注这一政策信号。"
+      },
+      "sources": [
+        {
+          "publisher": "广州日报新花城",
+          "title": "欧洲央行年内第三次加息",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZjcwQk9vQnJlbjkxaDNOcUtSa0U3RFFCTW1LdVI5YzZsVzAwaEdZNm44YnZfWENNenVIVEZZazNMU0RBb01jOXJqT2M2QVNZaEVPOV9INnVlTXRjUzFqc0NGUjZUZGtxOUVKYy00bERwb1JLNkpDX0F3UlhlaGhxNEU4NENCQ3JzQ0E?oc=5",
+          "publishedAt": "Thu, 17 Dec 2026 14:38:00 GMT"
+        },
+        {
+          "publisher": "旅日侨网",
+          "title": "欧洲央行上调三大关键利率25个基点",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcnF0b2JFV1BxWml1bk5YWE4wSFlidmR3NElsMnhQNTR6cGRvSk1sV3dCNTJnVHBzQXgxd1NhWkxxZnhrS0duMGNRYkg1Qi1MUElpRzlNWUZaZFpyNFgteUM2T3ZRZTFnMy02cXFSRHJaVkJBQV91NnNLWjYtYjBGdk1Tc1o5YVJRQnc?oc=5",
+          "publishedAt": "Thu, 17 Dec 2026 18:09:54 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-03",
+      "headline": "欧洲理事会任命德科斯为欧洲央行下任行长",
+      "summary": "大河财立方和澳門廣播電視股份有限公司报道，欧洲理事会任命德科斯为欧洲央行下任行长。候选来源未提供任期起止时间等细节。",
+      "concepts": [
+        {
+          "term": "央行领导层",
+          "explanation": "央行行长的人事安排会影响政策沟通方式、决策重点及市场对政策连续性的预期。"
+        },
+        {
+          "term": "政策预期",
+          "explanation": "金融市场通常会根据央行人事及表态重新评估未来利率路径和资产定价。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "人事变化可能通过欧元、欧洲融资条件及资本流动对中国经济产生间接影响。",
+        "globalEconomy": "欧洲央行领导层变化可能影响欧元区政策取向预期及欧洲资产在全球资金配置中的吸引力。",
+        "markets": "市场可能关注德科斯上任后的政策沟通和利率立场，欧债、欧元及欧洲股票波动或受其影响。"
+      },
+      "sources": [
+        {
+          "publisher": "大河财立方",
+          "title": "欧洲理事会任命德科斯为欧洲央行下任行长",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ZR0dnZ2J6NW91dzBKbUpWOW5hWDVjTFpWcmNrUzEwMjFKc0RPWmNkOW9IZUlkRzVFbmhXU01Db3NWUTR6NFNFc2VWUjZXU1lWY2w4?oc=5",
+          "publishedAt": "Wed, 16 Dec 2026 23:47:24 GMT"
+        },
+        {
+          "publisher": "澳門廣播電視股份有限公司",
+          "title": "德科斯获任命为欧洲央行下任行长",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ1hNblVyYloycjZsclJuaWQ0cWMzOEM2ZWJ2NXdMa29COTNDSnlxbTNqd1dOSGtUTDM3TjZ3bWpjU3pPSkFHM0djcFRmQUNuMVozeVF6ZnBXWGtjQXVYbW5DNHc2N0sxNFBaeGhfTTRTYjdaRHkyX0JUS0xmUm9sS3NxWlJRd2FLOVJIYjRzRUlWcFVWN1pjb1VSZ1FUM2p0Rm5VWjJB?oc=5",
+          "publishedAt": "Thu, 17 Dec 2026 01:55:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-04",
+      "headline": "欧洲央行年内第三次加息，全球股市全年涨幅接近“归零”",
+      "summary": "新浪财经报道，全球股市全年涨幅接近“归零”，投行认为市场已开始担忧增长，而美联储仍在讨论通胀。欧洲央行年内第三次加息可能进一步强化全球金融条件变化。",
+      "concepts": [
+        {
+          "term": "资产价格与经济增长预期",
+          "explanation": "当市场担忧增长放缓时，盈利预期下降可能抵消利率变化对估值的影响。"
+        },
+        {
+          "term": "政策分化",
+          "explanation": "不同央行在增长与通胀之间采取不同立场，可能导致资金在不同市场间重新配置。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "全球增长预期走弱和主要央行政策分化可能影响外需、汇率及跨境资本流动。",
+        "globalEconomy": "增长担忧与通胀压力并存，可能使全球经济面临更大的政策不确定性。",
+        "markets": "全球股市全年涨幅承压，市场或继续关注通胀、就业和增长数据；欧洲加息可能影响全球债券与汇率波动。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "全球股市全年涨幅接近“归零”，投行点评：市场已开始担忧增长，而美联储仍在谈论通胀",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9uMDd0dzFsb0NGQUVNYU5abzFGYXZocHZCeUZIUjU4OV91UkR3TkQxTHJTb29DYjZYNFNraktQazdZVVlLUldrSnQ3QUdlZzQ0QVRDai1QN2N1UFlMZjRORlZSdVRqdzF0ZHZGUElxb2wzXzhId1NvNw?oc=5",
+          "publishedAt": "Thu, 17 Dec 2026 02:17:50 GMT"
+        },
+        {
+          "publisher": "广州日报新花城",
+          "title": "欧洲央行年内第三次加息",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZjcwQk9vQnJlbjkxaDNOcUtSa0U3RFFCTW1LdVI5YzZsVzAwaEdZNm44YnZfWENNenVIVEZZazNMU0RBb01jOXJqT2M2QVNZaEVPOV9INnVlTXRjUzFqc0NGUjZUZGtxOUVKYy00bERwb1JLNkpDX0F3UlhlaGhxNEU4NENCQ3JzQ0E?oc=5",
+          "publishedAt": "Thu, 17 Dec 2026 14:38:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-05",
+      "headline": "现货黄金突破3670，纽约期金突破3690",
+      "summary": "新浪财经快讯报道，现货黄金突破3670，纽约期金突破3690。相关报道还提及欧洲央行年内第三次加息及全球增长担忧，但候选来源未提供金价上涨的完整驱动因素。",
+      "concepts": [
+        {
+          "term": "避险资产",
+          "explanation": "黄金通常被视为避险和储备资产，其价格可能受到实际利率、美元、货币政策及风险情绪影响。"
+        },
+        {
+          "term": "黄金定价",
+          "explanation": "黄金以美元报价，并受金融条件、央行购金和投资需求等因素共同影响。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "金价变化可能影响黄金生产、贸易和持有黄金资产的企业及居民，但传导程度取决于相关业务敞口。",
+        "globalEconomy": "央行购金与货币政策分化可能持续影响全球黄金配置需求。",
+        "markets": "市场关注金价能否维持突破水平，以及美元、美国利率和全球风险偏好变化带来的波动。"
+      },
+      "sources": [
+        {
+          "publisher": "手机新浪网",
+          "title": "现货黄金突破3670......_7x24快讯_新浪财经 - 手机新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93c2c5bkhaZnBuSmU1VEYzWjU1S3Jqd05abkstVVpQVzI1TEVUS1lYcjhRWXNRb1hQQ1VGd3RXR1luQl9WS2EzTWl0dXdNRnlP?oc=5",
+          "publishedAt": "Wed, 16 Dec 2026 23:21:07 GMT"
+        },
+        {
+          "publisher": "手机新浪网",
+          "title": "纽约期金突破3690......_7x24快讯_新浪财经 - 手机新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE12emprbHhLcllyMGh2bWxWYU54eVplcG9jRm8yenZiV0xpTWRKbHhJN3hRSjh5Ui14dGhGUm04enEwUHM5ZmZmU1NfZ1ZTTmdz?oc=5",
+          "publishedAt": "Wed, 16 Dec 2026 23:20:56 GMT"
+        },
+        {
+          "publisher": "新浪财经",
+          "title": "25个月不停手，央行买金买的是什么？",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSnlLcndhd2tibmxiMm1MTG5CaGJIOVFXejZBa19KMEplQi1JRnBlb180ZWpFdlZqcGluLTdVT3gzblhqZlRTNGdEWFFRX3ZjMkVjSlVfaWVRNmdIbmFyR0hOb1pUWkp6dXk0MTJaSDJBaXF0OHl2M1JyX2xXYWdjbU50QjVEVkxUdnc?oc=5",
+          "publishedAt": "Thu, 17 Dec 2026 09:32:24 GMT"
+        }
+      ]
+    }
+  ],
+  "notes": "候选来源中部分标题信息不完整，未纳入无法从标题或摘要核实具体事实的条目；已选取可由候选标题及摘要直接核验的5条新闻。"
+}

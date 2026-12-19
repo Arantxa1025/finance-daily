@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-18",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-12-19T14:00:55+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-12-18-01",
+      "headline": "12月18日央行开展2465亿元隔夜逆回购操作",
+      "summary": "中国新闻网报道，中国人民银行于12月18日开展2465亿元隔夜逆回购操作。",
+      "concepts": [
+        {
+          "term": "逆回购",
+          "explanation": "央行向金融机构提供短期资金的操作，有助于调节银行体系流动性。"
+        },
+        {
+          "term": "流动性管理",
+          "explanation": "央行通过短期资金工具应对资金面变化，维护金融市场平稳运行。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "短期流动性安排可能影响银行间资金面，市场关注后续公开市场操作规模与节奏。",
+        "globalEconomy": "该操作主要作用于中国银行体系，对全球经济的直接影响有限。",
+        "markets": "可能对利率和流动性预期产生影响，债券及资金市场或对此保持关注。"
+      },
+      "sources": [
+        {
+          "publisher": "中国新闻网",
+          "title": "12月18日央行开展2465亿元隔夜逆回购操作",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05ZF92NF90Ti1GN3NYMXhNZzBoVFJZa1pKYkF5VjRIS2F0cG5CYUY1N3Vuck1BUm1qWWlmQUEySU5qOWNLRkJMTTFaeEo1RWhJd243S0lSR1FxWHd2TTRfczNsQ2pWQldv?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 01:45:19 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-02",
+      "headline": "欧洲央行上调三大关键利率25个基点",
+      "summary": "紫荆网报道，欧洲央行将三大关键利率上调25个基点；中华网将其与应对持续通胀压力相联系。",
+      "concepts": [
+        {
+          "term": "货币政策",
+          "explanation": "央行通过调整政策利率影响融资成本、信贷条件和通胀预期。"
+        },
+        {
+          "term": "利率上调",
+          "explanation": "政策利率上升通常会提高融资成本，并可能影响汇率、债券价格及资产估值。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "欧洲货币政策收紧可能通过全球资金成本、汇率和贸易融资条件影响中国经济的外部环境。",
+        "globalEconomy": "欧洲利率上行或将影响欧元区融资需求、汇率及全球资本流向。",
+        "markets": "可能推动欧洲债券和股票估值重新定价，并加大全球利率敏感型资产波动。"
+      },
+      "sources": [
+        {
+          "publisher": "紫荆网",
+          "title": "欧洲央行上调三大关键利率25个基点",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUlkyNWI0c0dQU1A1MVV3WVhtX2pvZ0o2ZW9zUXU5WF82VGNPZER2Vkd1VWxEaVBsREZ1RTRPLXZyRHZyM1NmQU9GVnRSYzNLcUpDZjVVM2ZXSWlDekpvbUZTNlcta2xLTlN4S0drcUZaaExVMGZnUUhhZlQ3MVpZOG9HVzdDWEZBS0lzcTBhcVJ3Ry1w?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 03:52:18 GMT"
+        },
+        {
+          "publisher": "中华网",
+          "title": "欧洲央行加息25个基点 应对持续通胀压力",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GbXZ0TmgzV0ZVWmxrZTlyX2tPemMyb3JNaWh3ek9UNHB0eTlScHA2d29YNVZGeDFIVWVLRWRGWDBVNW1pVmwteERFbFRQTzFWY2syMVVQTHd4U19SQlJHc3FoWm84Z1NMTG5aYU9vS0c?oc=5",
+          "publishedAt": "Thu, 17 Dec 2026 16:19:37 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-03",
+      "headline": "日本央行加息0.25厘，预计经济维持温和增长",
+      "summary": "香港电台报道，日本央行加息0.25厘，并预计经济维持温和增长。",
+      "concepts": [
+        {
+          "term": "政策利率",
+          "explanation": "政策利率是央行调节短期资金价格和货币条件的重要工具。"
+        },
+        {
+          "term": "日元融资成本",
+          "explanation": "日本利率变化可能影响日元融资成本、汇率以及国际资本配置。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "日本货币条件变化可能通过贸易、汇率和区域资金流动影响中国经济外部环境。",
+        "globalEconomy": "日本利率调整可能影响日元融资、跨境资本流向及亚太货币政策预期。",
+        "markets": "市场可能关注日元、日债及区域股市对政策变化的反应。"
+      },
+      "sources": [
+        {
+          "publisher": "香港電台",
+          "title": "日本央行加息0.25厘 央行料经济维持温和增长",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVldkNEU0R0pPMXFKOHdyb2RiZjJ2cm9sd0s0UnpKeld2bjhnSzFqS0U2dDF1Tm1ZUmlQSGVYOUM4UW9DVXVfSlQydmRSd2ZwVWh4UjlxNnQ1U2lXM2JEQXFrWnNXQVZQQ3pSaGRZeDA1VUlaRzFnMzEwaVZEcEk4NFB4NlhMMkpQNkdOQzlSM1NzWXVxRGRMZHk0U3pocDJZb0VJ?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 03:14:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-04",
+      "headline": "英国央行暂缓加息，关注能源冲击的第二轮效应",
+      "summary": "新浪财经报道，英国央行暂缓加息，并表示下次是否加息将取决于能源冲击的第二轮效应。",
+      "concepts": [
+        {
+          "term": "暂停加息",
+          "explanation": "央行暂缓调整政策利率，意味着其在增长风险与通胀压力之间继续评估。"
+        },
+        {
+          "term": "能源冲击",
+          "explanation": "能源价格上涨可能直接推高通胀，并可能通过工资和消费形成后续影响。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "英国货币政策路径变化可能通过英镑、跨境资本流动和金融条件影响中国经济外部环境。",
+        "globalEconomy": "能源通胀与英国利率预期可能影响主要经济体的通胀判断和货币政策预期。",
+        "markets": "可能引发英镑、英国国债及欧洲利率敏感型资产重新定价。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "英国央行暂缓加息 下次是否加息取决于能源冲击的第二轮效应",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOWVRNk9EZ3l6TTNqTGtOajVWdGt4YTBVYkFMNGx3bU1NM0QxanlKWWUwVDJ5YXlxQU8tSkRJYUZpdXNDbjlxRTI4cE5aczRIMHZJQVVhNGVBZloxa2o5QzFkeG1zaVN3MU5jWUhEVUhLb0MyWUFDTGo1TW9PYkVId1dLX3J4RnM?oc=5",
+          "publishedAt": "Thu, 17 Dec 2026 20:17:31 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-05",
+      "headline": "巴西央行将明年增长预期降一半，上调通胀预期",
+      "summary": "南美侨报网报道，巴西央行将2027年增长预期下调一半，并上调通胀预期。",
+      "concepts": [
+        {
+          "term": "增长预期",
+          "explanation": "增长预期反映央行对后续经济活动走势的判断，可用于调整政策立场。"
+        },
+        {
+          "term": "通胀预期",
+          "explanation": "通胀预期会影响实际利率、工资谈判、消费决策和金融市场定价。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "巴西增长与通胀前景变化可能影响新兴市场资金流向，并通过汇率和商品价格传导至中国。",
+        "globalEconomy": "巴西政策预期调整可能影响拉美金融市场及部分新兴市场经济体的融资环境。",
+        "markets": "市场可能关注巴西雷亚尔、当地债券以及大宗商品相关资产波动。"
+      },
+      "sources": [
+        {
+          "publisher": "南美侨报网",
+          "title": "巴西央行将明年增长预期降一半，上调通胀预期",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTm5SZ05DTlIwZkZpQ2Vhc01YYkRyRm95MHl0RFNZTEowZGtwN3daMzJmcFRxX2hORTEzVUVtV25ZRUpsaVVxWElqYzA2Z09vdjQyUC1SUFRXS3I1NjRtUWpZSHZsWkdPUUN5R0tmWW1oTEx6UmNOSDRIZTlKajNYd1g0WC1wTjQ1cy1pRlN3?oc=5",
+          "publishedAt": "Thu, 17 Dec 2026 19:01:31 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-06",
+      "headline": "美团收购麦芽田落地，监管要求数据隔离、不得差别待遇",
+      "summary": "新浪财经报道，美团收购麦芽田事项落地，监管要求相关业务进行数据隔离，并不得实施差别待遇。",
+      "concepts": [
+        {
+          "term": "数据隔离",
+          "explanation": "数据隔离要求不同业务或用户群体的信息按规则分开管理，以限制不当访问或使用。"
+        },
+        {
+          "term": "经营者集中",
+          "explanation": "经营者集中涉及交易合并及其竞争影响，监管通常关注市场结构与公平竞争。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "相关监管条件可能影响本地生活及零售行业的并购安排与合规成本。",
+        "globalEconomy": "该交易对美国市场的影响主要局限于相关消费服务及跨境业务合作。",
+        "markets": "可能影响相关平台的经营预期、竞争格局及投资者对监管合规风险的评价。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "美团收购麦芽田落地，监管要求数据隔离、不得差别待遇",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZYVRFUW9pZHdFVGk1TkJoeHh6T1UwWXJBbWoyWjlwQ0M1TXhuYmIwQjk0czdFOHAyNUhtbExHeUNZTExPZTZ4SDlVMkE2QmVEdVdkTy12SUJKdXhhWk1PbGk0djh4ek54clYyME5OVlNiQ040WXl5Qg?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 11:19:08 GMT"
+        }
+      ]
+    }
+  ],
+  "notes": "已选取6条可核验候选报道。候选来源中多篇标题仅反映市场动态或机构观点，缺少完整事实信息，未纳入条目；黄金、美元、半导体及个股相关候选带有预测性表述或信息不完整，未作为独立事实性新闻纳入。"
+}

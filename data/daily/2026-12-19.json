@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-19",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-12-20T13:59:46+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-12-19-01",
+      "headline": "央行授权中国银行澳门分行担任葡语国家人民币清算行",
+      "summary": "中国人民银行决定授权中国银行澳门分行担任葡语国家人民币清算行。",
+      "concepts": [
+        {
+          "term": "人民币清算行",
+          "explanation": "人民币清算行是为跨境人民币收付提供结算和资金安排服务的指定金融机构。"
+        },
+        {
+          "term": "人民币国际化",
+          "explanation": "跨境人民币使用范围扩大，有助于提升人民币在贸易、投资和金融往来中的使用便利度。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "可能提升澳门作为人民币离岸市场节点的金融服务功能，并拓展内地与葡语国家之间的金融协作。",
+        "globalEconomy": "葡语国家与中国的跨境贸易结算渠道可能进一步便利，人民币跨境使用范围或将扩大。",
+        "markets": "市场可能关注相关离岸人民币流动性、澳门的金融交易活跃度及人民币相关资产。"
+      },
+      "sources": [
+        {
+          "publisher": "大河财立方",
+          "title": "央行决定授权中国银行澳门分行担任葡语国家人民币清算行",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBES3Z0UVlvX0pzU2oyYUQ1VWlraXZmdDdVakJXamhOcUJmT1dwTC1rcjNzTGJDSExKX2dHaFdJX2xKZE5zS0U5dUN4WllMZw?oc=5",
+          "publishedAt": "Sat, 19 Dec 2026 07:04:23 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-02",
+      "headline": "李强提出进一步加强财政资源和预算统筹",
+      "summary": "李强表示，要进一步加强财政资源和预算统筹。",
+      "concepts": [
+        {
+          "term": "预算统筹",
+          "explanation": "预算统筹是对不同部门和项目的财政资源进行协调、配置与统筹安排。"
+        },
+        {
+          "term": "财政资金使用效率",
+          "explanation": "财政资金使用效率强调资源配置与政策目标相匹配，并关注资金投入的实际效果。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "财政资源统筹可能影响公共资金配置效率和重点领域支持力度，市场关注后续政策落实。",
+        "globalEconomy": "国内财政资源配置若更加协调，可能改善宏观政策稳定性，并影响跨境资金对人民币资产的预期。",
+        "markets": "市场可能关注财政支出结构、预算执行进度及相关行业政策信号。"
+      },
+      "sources": [
+        {
+          "publisher": "TVB",
+          "title": "李强：要进一步加强财政资源和预算统筹",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPV21FY2VrVFJqZG5iUkR4alNnNFpLZmYzREt1NTNhZEtmWjdmNzZBNHhRUHFQX25XeVJybXBONFQwV1FDVjUyNTQ4N1hRRE5hazRLQndxMER1blNSR0VNQ0pBMnNiUGpoY2xkdGNYZGd5OENtZ0N5VnA0RTRGWUJHb2VLQXU1S3l4bFlVcHc1VEZBdi0zalEwZHgxZng5bThzWG8wdFdZX2phYlJLNnZvUlA4bi1nSmNzZWVwSnZmTGdFUUw4bGMtMzlvXzFFcmRfejZVSXltaDVmbGQxc3VlT2xpcl92OTZOVXBhUmlNaXY2QWVtX1VXMG1vVmlPNFg3aVE3V0JvT0lLdDJRRFAzX0IxMA?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 23:15:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-03",
+      "headline": "中国证监会表示将深化资本市场投融资综合改革",
+      "summary": "中国证监会表示，将深化资本市场投融资综合改革。",
+      "concepts": [
+        {
+          "term": "投融资综合改革",
+          "explanation": "投融资综合改革是对资本市场融资、投资功能及制度安排进行协同调整。"
+        },
+        {
+          "term": "服务实体经济",
+          "explanation": "资本市场可通过直接融资和资源配置渠道，为实体经济企业提供融资支持。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "改革举措可能影响企业直接融资、投资者交易安排及资本市场服务实体经济的方式。",
+        "globalEconomy": "中国资本市场制度变化可能成为境外机构评估人民币资产和跨境投资环境的重要参考。",
+        "markets": "市场关注后续配套政策、融资制度变化、交易机制及相关板块表现。"
+      },
+      "sources": [
+        {
+          "publisher": "TVB",
+          "title": "中证监：将深化资本市场投融资综合改革",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNbml1REdfLW03NElxZkxESFFyVkJfNUlmM2s3ODQ4QXNhNUNoVlE4OWsxTGJnUE5tYkEtdUdmUGZUYVF1Y2o5am5rbjBOb2c2ZlRiSW9Gd085Tk9XbC1rdXU3RUFDSk9RdnN5VnU4V3ZTS0QtSUxYVTduWDJLal92V2dSWjZTelhERFB5aDdpVEw3a3Zhek5YVVgtNTQyN083RkEzaEZUdGdSWDZxeHBsMUMyUlhnRXhoUDdoMm82VmdKdzZwWUpnSzVxdlVIYm9VQ2NlSTRxTWl4dkdQcnBNeXZTYWJYVWV5VVJURFFWNjdGUmR1a2JGOWs0TXd6UjF5YU5EakVMYnF2OVE0Zk9pdFVscw?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 23:58:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-04",
+      "headline": "美国当局上调明年经济增长和通胀预期",
+      "summary": "美国当局上调了对下一年度经济增长和通胀的预期。",
+      "concepts": [
+        {
+          "term": "经济增长预期",
+          "explanation": "经济增长预期是对未来一段时间产出、收入及企业活动改善情况的预测。"
+        },
+        {
+          "term": "通胀预期",
+          "explanation": "通胀预期是市场或决策者对未来价格水平变化方向和幅度的判断。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "美国增长与通胀预期同步调整，可能通过美元、利率和全球需求变化影响中国出口及跨境资本流动。",
+        "globalEconomy": "预期变化可能影响主要央行的政策路径评估，并改变全球经济复苏与通胀演进预期。",
+        "markets": "市场可能重新评估美元利率路径、全球债券收益率、贵金属及风险资产的定价。"
+      },
+      "sources": [
+        {
+          "publisher": "TVB",
+          "title": "美国当局上调明年经济增长和通胀预期",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPbmdWRHZMS21CaEthZldIQ3R2ZUdEZmRTRm1vQmh1V1RxQzY3dUVYb0xyWVRsOFJJTks5R2t5ZG0tWmJ6LXp6SkZwczJXUWhYUU5YcGdCM0duNm9QX0FqNm42WUF3NGdmeDJJZjdqMFY3ZXdxUzV5U2RiaURHTDFFYjFkUU4ycU1FNWJvY3d6SDhGYzVBbGFJLV9TQkJLMi05OHBfVjJGWXRSRUFWYTJRNk5ZbkdmR1Q5aVloWnlYaG5vZ1NHRGs0MEMxVmkzamJYYnhfR09HNWlWdU5nZHQxeWZ4N0VhN3hjYzN0UFd0alc1dXptYlNFcElYN2tic1hHRnNQd2ZZeFFBRHhVVzFzQlQ2RQ?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 22:50:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-05",
+      "headline": "市场预期美国将持续加息，金价承压",
+      "summary": "报道称，市场预期美国将持续加息，国际金价因此受到压力；国际贵金属期货随后普遍收跌。",
+      "concepts": [
+        {
+          "term": "利率与黄金",
+          "explanation": "利率上升可能提高持有黄金的机会成本，并通过美元和实际利率变化影响黄金价格。"
+        },
+        {
+          "term": "贵金属期货",
+          "explanation": "贵金属期货是标准化合约，涨跌幅反映市场对黄金、白银等贵金属未来价格的预期。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "国际金价变化可能影响国内黄金开采、加工和零售企业收入，也可能传导至珠宝消费价格。",
+        "globalEconomy": "美国加息预期可能影响美元融资成本、全球利率路径及避险资产定价。",
+        "markets": "市场关注美元指数、实际利率、黄金和白银期货，以及黄金相关股票的波动。"
+      },
+      "sources": [
+        {
+          "publisher": "TVB",
+          "title": "市场预期美国将持续加息 金价受压",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPTzVTLVJVYnlScS1WWTZfaE5nQm0zeENuT0xURHdzSmhxSzlINmlNS2c3VUR1eUdTaHp1b1ZGVzVIUlhXX2tWVzVxVkstalB6Q0NmMUkwY0t5WURPRUo3eHUtdl80YmFqMXZsVmpPdWJ6YmVWLWYzR3hIZFYzSEVOR2YybHNZTkF0SGl6cUk5Tm1qYUdVM2ZDQkllUFp2dkdfRm5vTUM4VThGVXRTUmw1M3RWYzVBdEZEUEdFZDlyZ3VsaTRjbVNNMG94ZzE4Y1ktV1AzbUlveHpSUVVMa3NpUlc3SFJNLVk3RDF6dDV2Vm5mRExXUDdUMEJaMA?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 22:44:00 GMT"
+        },
+        {
+          "publisher": "新浪财经",
+          "title": "国际贵金属期货普遍收跌",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9iX2lTX0xEVUh4cnVCcl9vanVFSnJNVDNvLS1LaHFUWFVTRWdRNWJGSHoxRUZRdVZlRFlMaHZHRFpIWnhmSndiSU1BRWhLM1M5ZmRLaUlrMTlmVHEwY0FxMUZzMkhKcmdqcDZTeUdfbUt3aHNKLXExVA?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 22:07:24 GMT"
+        }
+      ]
+    }
+  ],
+  "notes": "候选信息中部分标题未提供报道正文或具体数据，相关影响仅依据标题所示事实作一般性梳理；未将天气预报、非财经类内容及缺乏明确事实细节的条目纳入。"
+}

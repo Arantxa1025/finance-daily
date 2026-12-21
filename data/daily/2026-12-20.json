@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-20",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-12-21T15:01:49+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-12-20-01",
+      "headline": "美联储“三号人物”再次释放偏鹰信号",
+      "summary": "新浪财经报道，美联储“三号人物”再次放鹰。候选来源标题未提供其具体讲话内容、政策主张及讲话时间。",
+      "concepts": [
+        {
+          "term": "货币政策预期",
+          "explanation": "美联储官员的公开表态可能影响市场对利率路径、降息节奏和通胀风险的预期。"
+        },
+        {
+          "term": "美元与全球流动性",
+          "explanation": "偏紧的货币政策预期通常会影响美元、美国国债收益率及全球融资成本。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "美联储政策立场可能通过美元流动性、资本流动和外部融资成本影响中国经济运行。",
+        "globalEconomy": "若偏鹰预期进一步强化，全球通胀和利率环境可能维持较高水平。",
+        "markets": "市场或关注美元、美国国债收益率及全球权益资产对利率预期的重新定价。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "美联储“三号人物”，再次放鹰",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1VdHF2bzJGMTRXbGJJbWNaSVdqQV80cW5pcVhPd3Q0cjh6M0JaVWtGZTNyQlRBN1Q4b1dVYnNNSVYwQ3p2VDRhUzJreEJWZ3lvT2dFMTVzdkFrXzZGYXA5aS1Jd1N5REwweUloYVA0bFNlTmVBMUVoWg?oc=5",
+          "publishedAt": "Sun, 20 Dec 2026 02:22:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-02",
+      "headline": "美元指数连续八周上涨",
+      "summary": "新浪财经报道，美元指数已连续八周上涨。候选来源标题未提供本周涨幅、具体点位或主要驱动因素。",
+      "concepts": [
+        {
+          "term": "美元指数",
+          "explanation": "美元指数是衡量美元对一篮子主要货币相对强弱的综合指标。"
+        },
+        {
+          "term": "汇率传导",
+          "explanation": "美元走强可能影响国际商品定价、跨境资本流动以及出口企业的汇率折算。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "美元走强可能影响人民币汇率预期，并改变外贸企业结售汇及进口成本。",
+        "globalEconomy": "美元持续走强可能收紧非美元地区的金融条件，并加大新兴市场汇率波动。",
+        "markets": "外汇、贵金属、大宗商品及美股等资产可能继续对美元强弱和利率预期作出反应。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "美元指数连涨八周，释放哪些信号？",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa2wtYTlwNUo1TkRPVlBrVGtYUmZ2aU04eGdfWnpiOHI3Y29pcWY2QTN2WHlTVEVnTW0tczRmc2JvdFlobjlJR205UjcwbVJ4LWF1WjR2dVpLTVRWaUpFcGJWZG96Y1dzbnZHQnJzX2hIUkpBaXhiU2ZrMGxtQ0JjbmFlYUI?oc=5",
+          "publishedAt": "Sun, 20 Dec 2026 00:06:45 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-03",
+      "headline": "金价一周内五次测试3700关口但未突破",
+      "summary": "新浪财经报道，金价在一周内五次触及或测试3700关口，但均未突破。候选来源标题未提供金价计价口径、具体报价及测试期间的价格路径。",
+      "concepts": [
+        {
+          "term": "黄金与避险需求",
+          "explanation": "黄金价格通常受到避险需求、实际利率、美元走势和央行购金等因素影响。"
+        },
+        {
+          "term": "价格关口",
+          "explanation": "整数关口常被市场用于观察供需力量和交易情绪，但价格反复测试并不必然代表突破。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "黄金价格波动可能影响国内黄金开采、零售及投资业务，并以不同方式影响相关企业收入。",
+        "globalEconomy": "若避险需求、实际利率或美元走势发生变化，全球黄金交易和央行购金节奏可能受到影响。",
+        "markets": "市场或继续关注金价在3700关口附近的反复博弈，以及美元和利率预期对贵金属的联动影响。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "金价这道3700的门，这一周被撞了五次，一次都没推开",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZY19FMWpKQmJPSno1X3JpNDk3R0h5bmpvMWlLYlc5bVVNbS1OU1k4bVNud2N1UlBMRDlJamdNNmJ2c3NiSTZBdEZ4c2RnSzBWcWI1ZEx2YnJjd1BDa042Mnc4U0R6d2I5ZXdGczlIWklFZHExZWc?oc=5",
+          "publishedAt": "Sun, 20 Dec 2026 06:27:17 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-04",
+      "headline": "人工智能产业科协在杭州成立",
+      "summary": "新浪财经报道，人工智能产业科协在杭州成立。候选来源标题未提供组织发起单位、成员构成及具体工作安排。",
+      "concepts": [
+        {
+          "term": "产业组织",
+          "explanation": "产业科协通常连接科研机构、企业、专家与政府，可促进产学研协同和行业交流。"
+        },
+        {
+          "term": "人工智能产业生态",
+          "explanation": "人工智能产业发展除技术和资本投入外，还依赖人才、基础设施、标准制定与成果转化机制。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "该组织可能为杭州及周边人工智能产学研合作和成果转化提供新的协作平台。",
+        "globalEconomy": "地方人工智能产业组织的发展可能成为中国参与全球技术与产业竞争的基础能力建设之一。",
+        "markets": "市场可能关注人工智能产业链中的科研服务、算力、模型应用及相关企业，但候选来源未提供具体支持措施。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "人工智能产业科协在杭州成立",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5PdW9UaHVaM3lKZUVMMlA5bU02N0EyRE1BMjd1Z3d5c01tUXlBS3NwbGJ1bjZJUHpoVmpHV1F4Y0pTNXAzS0h0LU5idFJGMjhUOHluUzBUX0hMVkQzMEtMMUE5ZXdybzMtejBTY2Q4bTcwWE14MXFDSQ?oc=5",
+          "publishedAt": "Sun, 20 Dec 2026 09:25:39 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-05",
+      "headline": "北京首个人工智能安全产业园开园",
+      "summary": "新浪财经报道，北京首个人工智能安全产业园开园。候选来源标题未提供园区位置、入驻机构、投资规模或产业政策细节。",
+      "concepts": [
+        {
+          "term": "人工智能安全",
+          "explanation": "人工智能安全涉及模型、数据、应用系统及基础设施在开发和运行中的风险识别与治理。"
+        },
+        {
+          "term": "产业园区",
+          "explanation": "产业园区可通过企业集聚、人才共享、公共服务和配套基础设施促进技术成果产业化。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "园区开园可能带动北京人工智能安全相关的研发、服务和应用需求。",
+        "globalEconomy": "人工智能安全能力建设可能成为产业国际合作与规则衔接的重要领域。",
+        "markets": "市场可能关注安全评估、模型治理、数据合规及AI应用安全等方向，但候选来源未提供具体企业或项目。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "AI进化速递丨北京首个人工智能安全产业园开园",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lRzY3VDVhMXRGUGZrUUJxWnpUUmRDeUtjRzVkMXM5TDJfelpoMGliMkNLV0szUzMtVDFnLV9MenBzTzdhZGJ6a1NxNmRGNWx0dmF6YXRKN3ZfYmFNNlEwWjBtcHJFTFB6cGp0Wnk5b2dKMThranF5Tw?oc=5",
+          "publishedAt": "Sun, 20 Dec 2026 12:47:11 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-06",
+      "headline": "百胜中国斥资约849.37万港元回购2.09万股",
+      "summary": "证券之星报道，百胜中国于12月18日斥资约849.37万港元回购2.09万股。候选来源标题未提供回购均价、回购后总股本或公司后续资本安排。",
+      "concepts": [
+        {
+          "term": "股份回购",
+          "explanation": "股份回购是上市公司使用资金购回自身股份的行为，可能影响流通股本及每股指标。"
+        },
+        {
+          "term": "企业资本配置",
+          "explanation": "回购规模及用途可反映企业对现金流、估值和未来经营机会的综合判断。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "该回购属于企业资本运作，对宏观经济运行的直接影响有限。",
+        "globalEconomy": "作为跨国经营企业，其回购决策可能受到全球消费环境、汇率和融资条件影响。",
+        "markets": "市场可能关注回购对股份数量、每股收益及公司后续经营表现的影响，但候选来源未提供更多测算信息。"
+      },
+      "sources": [
+        {
+          "publisher": "证券之星",
+          "title": "百胜中国(09987)12月18日斥资约849.37万港元回购2.09万股_经济时评_财经",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FR1RvQXU3ZjBONGxudjZiYUUwakFuQTcwVFRmV0NReW9qelVlRU9RcEJYNzZDakdfYnY0Y3Flcy1lUF9ZTjVYM1EzQ3B5TkZoMDFkeFFmeXp3aGtsNGJTVw?oc=5",
+          "publishedAt": "Sun, 20 Dec 2026 11:56:50 GMT"
+        }
+      ]
+    }
+  ],
+  "notes": "候选来源中多篇标题仅为媒体机构名称或署名，缺少可核验的具体事实，未纳入。纳入条目的摘要仅依据候选标题整理；相关金额、点位和事件信息未作外推或补充。"
+}

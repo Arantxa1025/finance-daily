@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-21",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-12-22T15:26:52+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-12-21-01",
+      "headline": "央行开展3960亿元隔夜逆回购操作",
+      "summary": "中国人民银行公告称，12月21日开展了3960亿元隔夜逆回购操作。",
+      "concepts": [
+        {
+          "term": "逆回购",
+          "explanation": "央行向金融机构提供短期资金的市场操作，有助于调节银行体系流动性。"
+        },
+        {
+          "term": "流动性管理",
+          "explanation": "央行通过短期资金投放与回笼，平滑资金面波动并维护货币市场稳定。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "大额隔夜逆回购可能对银行体系短期资金供给和资金面预期产生影响。",
+        "globalEconomy": "该操作主要影响国内货币市场，对全球经济的直接影响相对有限。",
+        "markets": "市场将关注后续资金利率、公开市场操作安排及相关流动性变化。"
+      },
+      "sources": [
+        {
+          "publisher": "国际金融报",
+          "title": "央行：12月21日开展了3960亿元隔夜逆回购操作",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YUzRFMndRRmpORlpFSlRPejZxQjN1YXI4YjN5UjFBMExDVER6V2V1TG1PYzNHZUNIc3hsU1VBNXNESkotc1lZNWZiMFpYNTljX2RHdlBXVVFsb3JIeDZEQWZ3TQ?oc=5",
+          "publishedAt": "Mon, 21 Dec 2026 01:21:00 GMT"
+        },
+        {
+          "publisher": "中国新闻网",
+          "title": "12月21日央行开展3960亿元隔夜逆回购操作",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11VkUzaWtic1ZTaDdNQVBkWHJnX3U0bUpaWDhfdFlPOGNiYmxZd0hSREFZTkp4VS1rMnhKNEphQTljejZuMGxmbkdrVi1ZS2dsYVRvTDdOMEQxV053empmOHJFQ1oxVk5t?oc=5",
+          "publishedAt": "Mon, 21 Dec 2026 01:23:38 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-02",
+      "headline": "2026年全年LPR维持不变",
+      "summary": "21财经报道称，2026年全年贷款市场报价利率（LPR）按兵不动。报道同时讨论了2027年可能进一步降息的市场预期。",
+      "concepts": [
+        {
+          "term": "贷款市场报价利率（LPR）",
+          "explanation": "LPR是银行贷款定价的重要参考基准，其变化通常会影响企业和居民融资成本预期。"
+        },
+        {
+          "term": "利率预期",
+          "explanation": "市场对未来政策利率和LPR走向的预期，可能提前反映在债券、汇率及权益资产定价中。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "LPR保持不变意味着当月贷款定价基准未调整，融资成本变化有限；后续政策空间仍需结合经济与通胀形势判断。",
+        "globalEconomy": "国内利率政策主要作用于中国市场，对全球经济的直接影响有限，但可能通过人民币汇率和跨境资本流动产生间接影响。",
+        "markets": "市场关注未来降息预期及其对债券收益率、信贷需求和银行净息差的影响。"
+      },
+      "sources": [
+        {
+          "publisher": "21财经",
+          "title": "2026全年LPR按兵不动，明年有望全面降息！",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZmpKb2pHLU9nRE1jXzNUUW9Xd0xtVXotbUhmcnJaWjhhSU1tVHBxNU1aUk9fNXZ6MnFjd19SRTEtTHNnNkdjbnpqNFlvZGFOdk9iT0dJR1huamU3SlFiVTZpazdWMGZkQmRBcXhNcG9PWkdmdnQ3eEdjc1ltMG5wS25qcEFrcDhJWjU4Rg?oc=5",
+          "publishedAt": "Mon, 21 Dec 2026 06:49:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-03",
+      "headline": "欧日央行加息，黄金继续走弱",
+      "summary": "新浪财经发布的宏观金融汇总标题显示，欧日央行加息，黄金继续走弱。",
+      "concepts": [
+        {
+          "term": "货币政策分化",
+          "explanation": "不同经济体的利率调整节奏存在差异，会影响全球资金流向、汇率和资产估值。"
+        },
+        {
+          "term": "黄金价格",
+          "explanation": "黄金通常受到实际利率、美元汇率、避险需求及全球流动性的共同影响。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "欧日货币政策变化可能通过外需、汇率及跨境资本流动对中国经济产生间接影响。",
+        "globalEconomy": "欧日加息可能收紧相关经济体金融条件，并改变全球资金配置格局。",
+        "markets": "黄金及其他贵金属可能继续受到利率和美元因素影响，汇市与债市也将关注主要央行政策分化。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "宏观金融：欧日央行加息，黄金继续走弱2026.12.21",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRnZ2c0FrOXBPMHVkNW9ZS1JXVG1fNnJvYU5jSDRWWkUyWHdFakNMS2s0TlI0Mm9uZFIyUm1xdDNxbEE0ckZDQnlaOHpqOE5tLS1MdkY2ZTl1Umt4Xzl5VGNyZ2ZqMXV0bVBLOWRZN2JxTmhtS2FhSTFkdFJDcmFpcWc1cFRPb0s0T2dxY2J3?oc=5",
+          "publishedAt": "Mon, 21 Dec 2026 00:10:28 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-04",
+      "headline": "香港与印度尼西亚建立印尼盾与离岸人民币双边货币交易框架",
+      "summary": "香港电台报道称，香港金管局与印度尼西亚央行实施印尼盾与离岸人民币双边货币交易框架。",
+      "concepts": [
+        {
+          "term": "双边货币交易框架",
+          "explanation": "该类安排为指定货币之间的直接交易提供制度基础，可支持结算和流动性管理。"
+        },
+        {
+          "term": "离岸人民币国际化",
+          "explanation": "人民币在境外市场的交易和结算功能扩展，有助于提升其国际使用范围。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "离岸人民币交易与结算功能扩展，可能为跨境贸易和人民币融资提供更多便利。",
+        "globalEconomy": "人民币与更多货币建立交易联系，可能增强其在亚洲跨境金融活动中的使用空间。",
+        "markets": "市场将关注框架启用后的交易规模、流动性、汇率传导及对离岸人民币市场流动性的影响。"
+      },
+      "sources": [
+        {
+          "publisher": "香港電台",
+          "title": "金管局与印尼央行实施印尼盾与离岸人民币双边货币交易框架",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMTBNTzRKbjlIY19taGhOS2xLbkx0bURUa21VY2dXOW5tUHJ2aTBxTC1ubjJISU16Szd4T0FpM1N3WTFHUFNQd3FTSVBRUHpkU3hfRWhaT29TRk1ZakVoQkplOHNYbzZvZXM4MTVUY1FJazUxWmZ4Yl8tRjNnajNlT0N5cWF0WHh6djNkd212b3FpZWRHaWQxdFN6NnVwZzEwNkZ3?oc=5",
+          "publishedAt": "Mon, 21 Dec 2026 12:14:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-05",
+      "headline": "总台《财经调查》曝光套取农机补贴违规链条",
+      "summary": "央视网报道称，总台《财经调查》曝光了通过去补直提、跨省套补等方式套取农机补贴的违规链条。",
+      "concepts": [
+        {
+          "term": "财政补贴",
+          "explanation": "财政补贴可用于支持特定产业和农业生产，但需要通过审核、追溯和监督提高资金使用效率。"
+        },
+        {
+          "term": "套取补贴",
+          "explanation": "通过虚假申报、违规操作或不符合政策条件的手段取得补贴，可能损害财政资金安全和公共利益。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "违规套取农机补贴可能影响财政资金使用效率，并促使有关部门加强农业补贴审核和追溯监管。",
+        "globalEconomy": "该事件主要涉及国内财政资金监管，对全球经济的直接影响有限。",
+        "markets": "农业机械、农机经销及相关企业可能关注后续监管检查和政策执行口径变化。"
+      },
+      "sources": [
+        {
+          "publisher": "央视网",
+          "title": "去补直提、跨省套补，总台《财经调查》曝光“套取”农机补贴违规链条",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KR1QxaGZpVGdhVExSOE54eWlISFlPaWw1UVRBVTNSOVhaYjdwcmxXRVV0NFhueXlDVzM0dENNNnRpZDFsSmpTeUZ4ZFBid2gySVdYb0tfeU9xTEl3aVFZVDhHVjR4STFIMld2MnVlZll5YW1FT0xaeg?oc=5",
+          "publishedAt": "Sun, 20 Dec 2026 16:51:41 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-06",
+      "headline": "长城人寿河南分公司因提供虚假报告等资料被罚40万元",
+      "summary": "半岛网报道称，长城人寿河南分公司因编制或者提供虚假的报告、报表、文件、资料，被罚40万元。",
+      "concepts": [
+        {
+          "term": "保险机构合规",
+          "explanation": "保险公司需要保证经营与监管报送资料的真实性、规范性，并建立有效的内部控制机制。"
+        },
+        {
+          "term": "行政处罚",
+          "explanation": "监管机构可依据相关规则对存在违法违规行为的机构及责任人员采取监管和处罚措施。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "该处罚体现保险机构需强化报告和资料管理，有助于维护金融经营规范与消费者权益。",
+        "globalEconomy": "事件主要涉及中国境内保险机构合规，对全球经济的直接影响有限。",
+        "markets": "市场可能关注相关保险机构的内控整改、后续处罚情况及对经营合规成本的影响。"
+      },
+      "sources": [
+        {
+          "publisher": "半岛网",
+          "title": "长城人寿河南分公司被罚40万元，因编制或者提供虚假的报告、报表、文件、资料",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzSWh0T3lhZUtEbzhmYWNJd2JrUHRMLU03aHVERnY2YzEzOHd1QW1TMnBVN2VDdkhPWHZmVFZQV1hZQS1mSlFHNHdYZ3JRWFF5WTgtcTlneVBDdlU?oc=5",
+          "publishedAt": "Mon, 21 Dec 2026 03:07:00 GMT"
+        }
+      ]
+    }
+  ],
+  "notes": "候选来源中有多条标题重复、仅含聚合页面名称或缺少可核验摘要，未纳入日报；部分条目的报道发布时间晚于Asia/Shanghai时区2026-12-21结束时刻，亦未纳入。"
+}

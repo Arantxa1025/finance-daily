@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-22",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-12-23T14:59:19+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-12-22-01",
+      "headline": "央行12月22日开展2470亿元隔夜逆回购操作",
+      "summary": "中国新闻网报道，央行于12月22日开展2470亿元隔夜逆回购操作。",
+      "concepts": [
+        {
+          "term": "逆回购",
+          "explanation": "央行向市场投放短期流动性资金的货币政策操作，有助于调节银行体系资金面和短期利率。"
+        },
+        {
+          "term": "流动性",
+          "explanation": "金融体系中可支配资金的数量与周转效率，其变化可能影响债券、股票及融资市场的资金面。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "公开操作规模可能影响市场对短期流动性供给的判断。",
+        "globalEconomy": "报道未涉及境外政策操作。",
+        "markets": "资金面与短期利率的市场关注度可能上升，债券和股票市场或对流动性变化作出反应。"
+      },
+      "sources": [
+        {
+          "publisher": "中国新闻网",
+          "title": "12月22日央行开展2470亿元隔夜逆回购操作",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FTFhHZklaV0pHWW1lM21MdTNFcmZxbjVpVTZzaktJWl9YblZyZFZQWWZkNXB0TjdnZnpOUnkySWhzX3lXR3BKTnR5Y09sclFIcjl0M1ZCcGJWTnNxNFhaV0VNdFdHcnVM?oc=5",
+          "publishedAt": "Tue, 22 Dec 2026 01:36:38 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-02",
+      "headline": "美股芯片股下挫，英伟达跌近5%",
+      "summary": "每日经济新闻报道，美股芯片股集体下挫，其中英伟达跌近5%；同一报道还提到商务部回应美国2026年出口管制现代化法案。",
+      "concepts": [
+        {
+          "term": "半导体产业",
+          "explanation": "芯片企业高度依赖全球供应链、技术迭代和出口规则，政策与估值变化可能对行业预期形成影响。"
+        },
+        {
+          "term": "出口管制",
+          "explanation": "针对特定商品、技术或交易参与方的贸易限制措施，可能影响企业的供应链安排和市场预期。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "相关政策回应可能引发市场对科技产业外部环境变化的关注。",
+        "globalEconomy": "芯片板块波动与出口管制话题可能影响全球科技供应链预期。",
+        "markets": "半导体股票波动可能传导至相关科技板块及风险偏好。"
+      },
+      "sources": [
+        {
+          "publisher": "每日经济新闻",
+          "title": "美股芯片股集体下挫，英伟达跌近5%；商务部回应美2026年出口管制现代化法案；央行将发行2027年贺岁金银纪念币；京东集团决定向追觅科技注资丨每经晚参",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBUjBVRDU4MTgtRFMtWkZfQVp4TERmaDl5ak5rWFJHbjc3anJHZlFYZmNmLXdrZWFaalczd0s2bEgyVk96a1FfaW1JLU9YTUxZaUZaVUdDbWFYR0lfS29wMzhKWjZWdw?oc=5",
+          "publishedAt": "Tue, 22 Dec 2026 14:41:00 GMT"
+        },
+        {
+          "publisher": "新浪财经",
+          "title": "英伟达、英特尔、博通、SK海力士、闪迪、西部数据，盘前集体大跌",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oS3RQbnhmcTdsSzBobDJZdmNxbHNxM1A4UGRUWWVSbUZBdW9oSFl6N1dESTdCY3Y5TUV3eFlLbFJ0XzRyeEN4WDk1R2pBdEpFeFMtZ2tIeG9NMUNsQmt1dVRMM1kybjNWUEI2VURsMlg2VWU1eFE?oc=5",
+          "publishedAt": "Tue, 22 Dec 2026 10:12:44 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-03",
+      "headline": "央行将于12月25日发行2027年贺岁金银纪念币一套",
+      "summary": "新浪财经报道，中国人民银行将于12月25日发行2027年贺岁金银纪念币一套。每日经济新闻的晚参报道也提及该发行安排。",
+      "concepts": [
+        {
+          "term": "纪念币",
+          "explanation": "由货币当局发行并带有特定主题或规格的法定货币，通常兼具流通属性与收藏属性。"
+        },
+        {
+          "term": "贵金属货币化",
+          "explanation": "以金银等贵金属作为货币材料或价值基础，其发行安排可能影响相关金属需求预期和公众关注度。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "发行安排可能提升收藏及贵金属相关消费关注。",
+        "globalEconomy": "报道未涉及境外发行安排。",
+        "markets": "贵金属及收藏品相关市场可能关注发行规模、规格和后续需求。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "央行将于12月25日发行2027年贺岁金银纪念币一套",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTUZ3Zy1CdE4yYm5kSHo0MUk2dlJDUVFTRm1TRU1HNFA4QjJkeXNWLWdWYlFLLVducDhVUGdjV215bHQySEhOSzZGUUdOandfZGNfbkp6TjJnenJ3YncxVjZrUllCeDBNNlpMWlpfR0FjZ0JqVVFNeGpaSm1yaWRuODdtaTlVTGlGVktV?oc=5",
+          "publishedAt": "Tue, 22 Dec 2026 13:27:48 GMT"
+        },
+        {
+          "publisher": "每日经济新闻",
+          "title": "美股芯片股集体下挫，英伟达跌近5%；商务部回应美2026年出口管制现代化法案；央行将发行2027年贺岁金银纪念币；京东集团决定向追觅科技注资丨每经晚参",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBUjBVRDU4MTgtRFMtWkZfQVp4TERmaDl5ak5rWFJHbjc3anJHZlFYZmNmLXdrZWFaalczd0s2bEgyVk96a1FfaW1JLU9YTUxZaUZaVUdDbWFYR0lfS29wMzhKWjZWdw?oc=5",
+          "publishedAt": "Tue, 22 Dec 2026 14:41:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-04",
+      "headline": "京东宣布向追觅科技注资",
+      "summary": "中华网报道，京东宣布向追觅科技注资，并援引公司表态称，不愿看到一家本可有所作为的中国品牌走到危难地步。每日经济新闻的晚参报道也提及该事项。",
+      "concepts": [
+        {
+          "term": "战略投资",
+          "explanation": "企业通过资金或资源投入与被投企业建立更长期联系，可能涉及供应链、渠道或技术协同。"
+        },
+        {
+          "term": "产业整合",
+          "explanation": "企业通过投资、并购或业务合作重新配置产业链资源的过程，可能影响行业竞争格局。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "该投资可能提升消费电子与智能硬件产业的资本及资源整合关注度。",
+        "globalEconomy": "报道未披露该注资对境外业务的直接影响。",
+        "markets": "相关企业及智能硬件产业链的估值、竞争格局和业务协同预期可能受到关注。"
+      },
+      "sources": [
+        {
+          "publisher": "中华网",
+          "title": "京东宣布向追觅科技注资：称“不愿看到一家本可有所作为的中国品牌走到危难地步”",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zY0RKOERHR3VvS1JZZ0p1aXhSel9iZEVKclJCekNocnFKdnZwck1xT2ZDalNaWmtQUVVfQlM5aVJuV0JuUDRNbklvOVR1UGR3Wk42Mmg2NS13aHhUNkExaExlektiWU1QcTRmX1N1M0lEZw?oc=5",
+          "publishedAt": "Tue, 22 Dec 2026 09:49:43 GMT"
+        },
+        {
+          "publisher": "每日经济新闻",
+          "title": "美股芯片股集体下挫，英伟达跌近5%；商务部回应美2026年出口管制现代化法案；央行将发行2027年贺岁金银纪念币；京东集团决定向追觅科技注资丨每经晚参",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBUjBVRDU4MTgtRFMtWkZfQVp4TERmaDl5ak5rWFJHbjc3anJHZlFYZmNmLXdrZWFaalczd0s2bEgyVk96a1FfaW1JLU9YTUxZaUZaVUdDbWFYR0lfS29wMzhKWjZWdw?oc=5",
+          "publishedAt": "Tue, 22 Dec 2026 14:41:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-05",
+      "headline": "沪深股市半日跌近0.5%至1.9%",
+      "summary": "香港电台报道，沪深股市半日跌近0.5%至1.9%。",
+      "concepts": [
+        {
+          "term": "半日行情",
+          "explanation": "指交易日午间休市前形成的市场表现，只反映当日阶段性交易状态，不能单独代表全天结果。"
+        },
+        {
+          "term": "市场波动",
+          "explanation": "资产价格围绕水平快速变化，通常受到资金面、政策预期、盈利预期及外部市场情绪等因素影响。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "股市阶段性回落可能反映市场对经济、政策或资金面的即时判断。",
+        "globalEconomy": "报道未提供全球宏观变化信息。",
+        "markets": "沪深市场风险偏好可能受到阶段性下跌影响，但需结合全天及后续交易数据观察。"
+      },
+      "sources": [
+        {
+          "publisher": "香港電台",
+          "title": "沪深股市半日跌近0.5%至1.9%",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdkppdktNanZsSUlZLUZZbmdlTklfSzlrclpIWFhaM1ZHLWcyX0U3MUtlZ195WC1JdHc1VzZWRVFmVWJULUtRNFBycUJMYmpqWkpQajRuRGh1bXktUmJjQjZTdmhnbi03ZUVmOWlfQ3JPRXJlekNsd1VPRHpTV0FaZTc5dFVGRmFqMHhoTENKOTljLUp0WkFRczVqRHdXOVR3ZTBB?oc=5",
+          "publishedAt": "Tue, 22 Dec 2026 04:09:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-06",
+      "headline": "纽约期金失守3630",
+      "summary": "新浪财经快讯报道，纽约期金失守3630。",
+      "concepts": [
+        {
+          "term": "黄金期货",
+          "explanation": "以黄金为标的的标准化期货合约，其价格反映市场对黄金未来供需、利率、美元及风险偏好的综合预期。"
+        },
+        {
+          "term": "避险资产",
+          "explanation": "通常在市场不确定性上升时被用于分散风险，但价格仍可能受到实际利率、美元和流动性等因素影响。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "国际金价变化可能影响国内黄金相关消费与产业链预期。",
+        "globalEconomy": "金价跌破某一水平可能反映避险需求、美元和利率预期等全球定价因素的变化。",
+        "markets": "黄金、贵金属及部分避险资产的市场关注度可能上升。"
+      },
+      "sources": [
+        {
+          "publisher": "手机新浪网",
+          "title": "纽约期金失守3630......_7x24快讯_新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTmw3SFV4NDhLZWllaGZuZV93UnFLempyLUdRWjE1bE5TSzEtbTljdC0yQVVKUkhRTE1YclpjZERDa01MeTItLUQ5Zng0ek5wY3RkRkl5dzRxdFpJRmQybzZJdEo4LXlyR1BEYmJqSW1KNU96SnhKeC10UlNkSkV2cjkyRXZHc29sSjdKTmIwdmwxYW50b1ZHZDhjT3pJcjJTU1Q0aFNsczljaXUwVXlNdkc2bENaNlR3UGl2NjVtWGdnU3pP?oc=5",
+          "publishedAt": "Mon, 21 Dec 2026 20:10:21 GMT"
+        }
+      ]
+    }
+  ],
+  "notes": "候选来源整体为聚合链接，部分标题仅为栏目名、综合页或截断快讯；本稿仅选取标题和摘要足以核验主要事实的条目。台股低收近4%的候选来源发布时间为2026年12月23日，不属于本期日期所对应的已完成交易信息，故未纳入。"
+}

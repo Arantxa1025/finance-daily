@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-23",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-12-24T15:15:04+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-12-23-01",
+      "headline": "中国央行开展1170亿元隔夜逆回购操作",
+      "summary": "中国新闻网报道，中国人民银行于12月23日开展1170亿元隔夜逆回购操作。",
+      "concepts": [
+        {
+          "term": "逆回购",
+          "explanation": "央行向市场提供短期流动性的操作工具，有助于调节资金面，但具体影响仍取决于操作期限、利率和后续资金投放安排。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "市场可能关注此次操作对银行体系短期资金面的影响。",
+        "globalEconomy": "该操作属于中国国内货币政策操作，通常不会直接改变全球经济基本面。",
+        "markets": "资金面和短期债券市场可能据此调整预期，相关市场将对操作期限与利率保持关注。"
+      },
+      "sources": [
+        {
+          "publisher": "中国新闻网",
+          "title": "12月23日央行开展1170亿元隔夜逆回购操作",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WamJQQW5iQ05rWHN0Y1pQQl83YmFuMXZwY3Y1ZzZORW5lek1scHRNbUZhTjVoQkYtd1d1NnhISWx6Z05nbVNTbTI5RUNhdGlNR0FCU2pYRVprb0ZieDVESW5TaUdlZ1NC?oc=5",
+          "publishedAt": "Wed, 23 Dec 2026 01:33:44 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-02",
+      "headline": "中国11月金融市场运行情况发布",
+      "summary": "新浪财经发布“2026年11月金融市场运行情况”相关信息。",
+      "concepts": [
+        {
+          "term": "金融市场运行",
+          "explanation": "金融市场运行情况通常涵盖货币市场、债券市场、股票市场等领域的规模和结构变化，可用于观察金融体系运行状况。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "市场可能通过成交量、融资结构和资产价格等信息评估国内金融体系运行状况。",
+        "globalEconomy": "中国金融市场运行情况可能为观察区域资金配置和金融联系提供参考。",
+        "markets": "债券、股票及货币市场参与者可能据此更新对流动性、融资活动和资产配置的判断。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "2026年11月金融市场运行情况",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM3NnSlRfd2lRanZTb0ZCd2R5OVpISmtGcmtYZnpaaUVTcTZROC1sZXc2emdPVm5IQVdmd2xNbE5GMUZYT0R2dllsajlkT3BHX2gzUkJRSXdBSWRqV1lIcThEdmhoR1FTelpUQUJYTGktWlc3RWNLRHZaZmJWekMweGx0R0UzQkJ2V21YMzBR?oc=5",
+          "publishedAt": "Wed, 23 Dec 2026 10:03:47 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-03",
+      "headline": "韩国拟将央行等174间机构迁离首尔",
+      "summary": "TDM报道，韩国拟将中央银行等174间机构迁离首尔；相关报道同时提到计划不顾反对声音推进。",
+      "concepts": [
+        {
+          "term": "央行迁址",
+          "explanation": "央行所在地调整属于机构治理与公共政策安排，可能涉及人员迁移、运营成本、政策协调和沟通效率等因素。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "韩国国内可能关注机构迁移带来的公共资源配置、行政成本及政策执行安排。",
+        "globalEconomy": "韩国央行迁址可能引发对区域金融政策协调和央行治理连续性的讨论。",
+        "markets": "韩元、韩股及韩国利率资产市场可能关注相关安排对政策预期和机构运营的影响。"
+      },
+      "sources": [
+        {
+          "publisher": "TDM",
+          "title": "韩国拟将央行等174间机构迁离首尔",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUnFudjN0cW9qVHQ3YTNBTUZuUVJEMFlMaF9td2pjaHZXeEh2MWZ6VWtvYWhpR0IzM2hkVWdpMGlNMlozcHFEYk1hY3RPS0h0MVNPUHJQb25hU3g0Z01KQ2RnUTNJWTFVT1VkRTEtR1pZbDVBUGVxeEdZbXZMdlFhTklqLTJBYlJYQ01NZHp1eTR4SkV4?oc=5",
+          "publishedAt": "Wed, 23 Dec 2026 06:27:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-04",
+      "headline": "布伦特原油失守89美元/桶，日内下跌2.57%",
+      "summary": "手机新浪网报道，布伦特原油跌破89美元/桶，日内跌幅为2.57%。",
+      "concepts": [
+        {
+          "term": "原油价格",
+          "explanation": "原油价格变动会影响能源成本、运输成本及通胀预期，也可能改变能源企业收入和消费端价格压力。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "国内可能关注原油进口成本、交通能源支出和输入性价格变化。",
+        "globalEconomy": "油价回落可能影响主要经济体的通胀路径、产油国收入及全球经济预期。",
+        "markets": "原油、天然气、航运、化工及能源股市场可能关注价格波动及相关行业利润预期变化。"
+      },
+      "sources": [
+        {
+          "publisher": "手机新浪网",
+          "title": "布伦特原油失守89美元/桶，日内跌2.57%。",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOemRlY29HT1BaLUFjT1lqQ0tmYWEwZG1JZ2RHanNaaDJpdDJqQm8tbjNiOWpHLXd1MUgxS0dfZkY1RVlVYVFDTHIybldBUnFtTkgzQjdFaDJDbDdrYzRITGFvTnVaYzVOQjNVMGVmMm81X0ZwQjdlU1JOd3A5NnlBQmhaaGMzSDh4eG1kZFRYM3ZGRV9XelV4VTd4bkZIX1EtZlFYV0tCeTdLbVlvMmM1RTJxNzZsdFdWeWhUU3BsSTdOcWZD?oc=5",
+          "publishedAt": "Wed, 23 Dec 2026 09:01:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-05",
+      "headline": "美国通胀指标上升，市场关注美联储加息预期",
+      "summary": "新浪财经报道，美国美联储偏好的通胀指标创三年新高，黄金随即下跌，并称1月加息概率升至85%。",
+      "concepts": [
+        {
+          "term": "通胀预期",
+          "explanation": "通胀指标和加息概率会影响市场对货币政策路径、利率及资产折现率的判断。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "美国通胀和利率预期变化可能通过美元汇率、全球资金成本及外需影响中国经济。",
+        "globalEconomy": "美联储政策预期变化可能牵动全球利率、汇率和资本流动。",
+        "markets": "黄金、美元、美债及全球股票市场可能关注通胀数据和美联储政策预期的变化。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "爆表！美联储最青睐通胀指标创三年新高，黄金急跳水，1月加息概率升至85%",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uMF9qeWlvMGdwX1ZwX3dIN3Q4ZkRTQTdFZTFaVWhkWWQ1S09EZjlkQll4eDdGNHB1RVFVZmI5SW9laGpuQnd2M2VrdzFmS3k5ZEszd3N1Z2xVZUhGeW4yaWV3NlJtOFpmMTFMYjN2ZzdEbkI3RG5URA?oc=5",
+          "publishedAt": "Wed, 23 Dec 2026 15:14:37 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-06",
+      "headline": "美股稀土板块上涨，半导体及芯片股下跌",
+      "summary": "新浪财经报道，美股稀土板块暴涨，半导体和芯片股全线下跌。",
+      "concepts": [
+        {
+          "term": "行业板块分化",
+          "explanation": "同一市场中不同板块可能因政策、供需预期、成本结构或资金偏好变化而出现明显表现分化。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "稀土及半导体产业链可能关注海外市场定价变化对相关企业预期的影响。",
+        "globalEconomy": "关键矿产和半导体供应链的定价变化可能影响产业链利润分配与贸易关注。",
+        "markets": "稀土、半导体和芯片相关资产可能继续呈现板块分化，市场关注成交量和政策驱动因素。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "美股稀土板块暴涨，半导体、芯片股全线下跌",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43MGFkTTMyRHV6dzU1UFZOdC1sUDBJbzg5V2gxQ0lNeXpNRVBRVWlZVFJwUlR0Y2J3d3R0RUU2Tm5HSGpSSGJvUk1OeFNKWHU0M1pDVmZiRnduTVNza0tmUk5kNTIzYVdrNVdnajlqVkpJb0xDdWc?oc=5",
+          "publishedAt": "Wed, 23 Dec 2026 14:49:32 GMT"
+        }
+      ]
+    }
+  ],
+  "notes": "候选来源中部分条目的摘要信息有限；本期选取6条信息相对明确且具有宏观、金融市场或大宗商品关联性的报道。"
+}

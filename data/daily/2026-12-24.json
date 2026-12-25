@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-24",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-12-25T15:31:34+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-12-24-01",
+      "headline": "央行将开展2000亿元MLF操作",
+      "summary": "中国人民银行 announced that on December 25 it will conduct MLF operations totaling 200 billion yuan. The announcement was reported by Sina Finance and Daily Economic News on December 24.",
+      "concepts": [
+        {
+          "term": "中期借贷便利（MLF）",
+          "explanation": "中期借贷便利是央行向符合条件的金融机构提供中期资金支持的货币政策工具，操作规模和期限会影响银行体系流动性及资金面预期。"
+        },
+        {
+          "term": "流动性管理",
+          "explanation": "央行通过公开市场操作调节金融机构资金供给，流动性变化可能进一步影响货币市场利率、债券收益率和信贷投放条件。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "MLF操作可能影响银行体系中期资金供给及国内流动性预期，市场关注后续资金面与信贷传导情况。",
+        "globalEconomy": "该操作主要影响国内货币市场，对全球经济的直接影响有限；其信号可能被国际市场纳入对中国货币政策取向的观察。",
+        "markets": "银行间资金利率、债券收益率及部分利率敏感资产可能对操作规模和续作情况作出反应。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "央行：12月25日将开展2000亿元MLF操作",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PRXlVRzJTeVd1RUJGVXVUbTI2N0NMMlpCRHc0Y19OVW96aE5NZVpuOVI5SmlnZm5OeEh2NmhGd1FDcmMwX0FZZGhhZkNKanRUYTBYRnQ0WTFvdjJUeWllcEM2VGZyeWRpMHE2alk4VGJCOWhTUmlpTVphS0JobUk?oc=5",
+          "publishedAt": "Thu, 24 Dec 2026 09:38:21 GMT"
+        },
+        {
+          "publisher": "每日经济新闻",
+          "title": "美股高开，微软、特斯拉涨超1%；今晚油价下调！一箱能省11元；央行宣布开展2000亿元MLF操作；追觅确认重返2027 CES丨每经晚参",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnb29uR2U5R01ReENrYllyNXZfZEtpNFpFLXEtOW5FdmRVS0c5RXcyeGc4NExzVGRfTTk4QXF5Z2RuN2oxaGF4REUydm1hbDZGYlZRRHUtd05oVVkyR2FvaGtmbzNzQQ?oc=5",
+          "publishedAt": "Thu, 24 Dec 2026 14:37:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-02",
+      "headline": "央行开展585亿元隔夜逆回购操作",
+      "summary": "The People’s Bank of China conducted 58.5 billion yuan in overnight reverse repo operations on December 24, according to China News Service.",
+      "concepts": [
+        {
+          "term": "逆回购",
+          "explanation": "逆回购是央行向市场提供短期资金的公开市场操作，有助于调节银行间流动性；隔夜操作主要影响短期资金面。"
+        },
+        {
+          "term": "公开市场操作",
+          "explanation": "公开市场操作是央行通过买卖特定证券调节基础货币和短期利率，是日常货币政策操作的重要工具。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "隔夜逆回购可能缓解短期资金面波动，并对金融机构年末流动性安排产生影响。",
+        "globalEconomy": "该操作属于中国国内货币政策操作，对全球经济的直接影响有限。",
+        "markets": "银行间回购利率、短端利率及货币市场相关资产可能关注操作后的资金供求变化。"
+      },
+      "sources": [
+        {
+          "publisher": "中国新闻网",
+          "title": "12月24日央行开展585亿元隔夜逆回购操作",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDSVU0ZnRNdWplaU1Sa2hlencxblhsSDZQem1ydnBoVjFUQlFNcFhCbFlUc1NSV2NVS3JOWWRoQzdaZU56RlVIRUQwME53N1hTTl91ZTZTMWluZkNCNGxrbmllTS1lZ0ZH?oc=5",
+          "publishedAt": "Thu, 24 Dec 2026 01:37:50 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-03",
+      "headline": "央行行长潘功胜与证监会主席吴清会谈",
+      "summary": "According to a Sina News report, People’s Bank of China Governor Pan Gongsheng met with China Securities Regulatory Commission Chairman Wu Qing. The report was published under a headline emphasizing market stability.",
+      "concepts": [
+        {
+          "term": "货币政策与资本市场政策协调",
+          "explanation": "央行与证券监管机构就金融稳定、流动性环境和资本市场运行开展沟通，有助于协调货币金融政策与市场监管安排。"
+        },
+        {
+          "term": "宏观审慎与金融稳定",
+          "explanation": "宏观审慎政策通过逆周期调节和风险管理维护金融体系稳定，金融稳定预期变化可能影响市场风险偏好。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "若会谈涉及金融稳定与政策协同，可能改善市场对金融体系运行和监管协调的预期。",
+        "globalEconomy": "相关表态可能被国际市场用于观察中国金融政策协调及人民币资产风险环境。",
+        "markets": "银行、券商及其他金融板块以及整体风险偏好可能关注后续政策信息；市场影响仍取决于会谈内容和后续措施。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪新闻_手机新浪网",
+          "title": "事关稳市！央行行长潘功胜与证监会主席吴清会谈",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUlN5S1laanY1V3piakxpOXJkR0RyMk5heXlHLXIxQXZ5SnF1MzdKbWdPcHg1YW1Sa3RpNjUxWlN0Z1E1TXotVW1xdU5qQ192ZXRFRWpLMkpBZ29vVjZsbDc2ZGFUajJtWHAtbDBqbjBaWXZrYlY4VWljUy02N0t3SFp2TQ?oc=5",
+          "publishedAt": "Thu, 24 Dec 2026 14:26:15 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-04",
+      "headline": "2026年全球降息周期被能源冲击改写",
+      "summary": "A Sina Finance article published on December 24 characterizes energy shocks as a factor altering global monetary policy and contributing to an earlier end to the global rate-cutting cycle in 2026. The candidate source title also discusses the changing direction of central-bank policy.",
+      "concepts": [
+        {
+          "term": "能源冲击与通胀",
+          "explanation": "能源价格上涨可能通过生产、交通和消费环节传导至通胀预期，进而影响央行对通胀风险与政策空间的判断。"
+        },
+        {
+          "term": "货币政策周期",
+          "explanation": "货币政策周期反映利率调整方向及其持续时间；通胀、经济增长和金融稳定条件变化可能促使央行调整降息或加息路径。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "全球利率路径变化可能通过汇率、资本流动和外部融资成本影响国内宏观政策环境与市场流动性预期。",
+        "globalEconomy": "能源价格与通胀压力可能继续影响主要经济体央行政策节奏，全球增长和融资条件的不确定性或上升。",
+        "markets": "全球债券收益率、美元及大宗商品价格可能继续对能源数据和央行表态敏感；不同资产的实际反应仍取决于冲击程度与政策反应。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "2026年全球央行图鉴：能源冲击改写货币政策 全球降息周期提前终止",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPd3JxWHpZR0gwZDhWZmJON2xXZVYxSDZsSUkxRXVtaG5GQnhRaW5rZmxhYm8yMGxPNHF6WXBkRHE5OXZIS2ZEc0RwMHJudjJVc1hGSVRCY2tUU2k4WjJlZm1lMUQyR1l1UkltSGs5YnJnc0pNUTJtRkFGSVBIa1pTeA?oc=5",
+          "publishedAt": "Thu, 24 Dec 2026 00:19:20 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-05",
+      "headline": "美股三大指数收涨，道指重回50000点上方，英伟达反弹4%",
+      "summary": "A Sina Finance report on the December 24 close said the three major U.S. stock indexes rose, the Dow Jones Industrial Average returned above 50,000 points, and Nvidia rebounded 4%. The report was published at 21:16:47 GMT on December 23.",
+      "concepts": [
+        {
+          "term": "股指与市场宽度",
+          "explanation": "主要股指反映大型上市公司的整体价格表现，单一龙头股上涨对指数贡献可能较明显，指数上涨不等同于所有板块同步走强。"
+        },
+        {
+          "term": "市场集中度",
+          "explanation": "当指数表现受到少数权重股影响较大时，市场参与者可能更关注上涨来源的广度以及盈利预期能否支撑估值。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "美股上涨可能通过全球风险偏好、汇率和跨境资金情绪对国内市场形成间接影响。",
+        "globalEconomy": "美股主要指数走强可能提振当日全球风险资产情绪，但单日表现对实体经济的直接影响有限。",
+        "markets": "美股指数及大型科技股可能继续成为全球市场关注重点；A股和港股相关板块可能受到风险偏好传导影响。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "12月24日收盘：美股三大指数收涨 道指重回50000点上方 英伟达反弹4%",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQjBQSnF1MmtjTjRkZV9KTWZyeWtjR1JJYjhxZ3VySnREN2NIU05QaTRKYmxrV21Sb0hZTmJuU2RjQ29LcWJUTE5lWm1uWE1sZ2lrR0p5R3RBMUxtcGxLcUhobENZdndIaGpLRENoNkNhazE3aVl6N0JYb2tWRzRWQ0ZEX1ZRZEk?oc=5",
+          "publishedAt": "Wed, 23 Dec 2026 21:16:47 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-06",
+      "headline": "英国和法国股市连续六个交易日上涨，本周累计涨幅逾2%",
+      "summary": "Hong Kong Radio reported that U.K. and French stock markets rose for six consecutive trading days, with their cumulative gains for the week exceeding 2%.",
+      "concepts": [
+        {
+          "term": "连续上涨与累计收益",
+          "explanation": "连续上涨反映阶段性市场动能，累计收益则衡量一段时间内的价格变化；两者都不能单独说明后续趋势是否延续。"
+        },
+        {
+          "term": "跨国市场联动",
+          "explanation": "不同股票市场可能受到共同宏观因素、板块表现或全球资金流向影响，形成阶段性同步波动。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "欧洲股市走强可能影响全球风险偏好，并通过汇率和跨境资金情绪对国内资产形成间接影响。",
+        "globalEconomy": "欧洲主要市场连续上涨可能反映阶段性市场乐观情绪，但相关报道未提供更广泛宏观经济结论。",
+        "markets": "欧洲股票指数及全球风险资产可能受到联动关注；A股和港股可能通过风险偏好和资金流产生间接反应。"
+      },
+      "sources": [
+        {
+          "publisher": "香港電台",
+          "title": "英法股市连升6日 本周累升逾2%",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzVyZU1jUWY4THZxcXJSQ1Y1Qmlua3FnWER1YjY3aDJrcmdydjZrQ2FNLVVuem5hSXZUcVZ6bFR6ekhaMXhySWtYOERvRGNMeHRCTHo4dTcyUmEyLXhjVlN2Qkh0M21kMWtqVVhNN2M2T21kMFRweVR6MVJnNUc2NUQtREZJelNIejJDb25kOWdrZFA2VkpvOG9RNVFEZl9DM1pz?oc=5",
+          "publishedAt": "Thu, 24 Dec 2026 22:30:00 GMT"
+        }
+      ]
+    }
+  ],
+  "notes": "共选取6条可核验候选来源。候选列表中部分条目标题信息不完整、仅属汇总资讯或与广泛财经影响关联有限，未纳入日报；影响分析均基于报道标题及候选摘要作一般性推断。"
+}

@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-25",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-12-26T15:05:35+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-12-25-01",
+      "headline": "内地明年将加强财政宏观调控以支持扩大内需",
+      "summary": "报道显示，内地拟于明年加强财政宏观调控，并把支持扩大内需作为政策重点。",
+      "concepts": [
+        {
+          "term": "财政宏观调控",
+          "explanation": "政府通过调整财政支出、税收等政策影响总需求、就业和经济增长。"
+        },
+        {
+          "term": "扩大内需",
+          "explanation": "主要通过扩大居民消费和投资需求，增强经济内生增长动力。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "财政支持力度加大可能改善内需偏弱环境下的需求条件，并带动相关投资与消费活动。",
+        "globalEconomy": "若政策形成较明显需求增量，可能影响区域贸易和大宗商品需求预期。",
+        "markets": "市场或将关注财政政策力度、投向及落地节奏，以及相关行业和商品价格的后续反应。"
+      },
+      "sources": [
+        {
+          "publisher": "TDM",
+          "title": "内地明年加强财政宏观调控支持扩内需",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa1B4NGtXWm5HWThxLXpvM1JCcksxVGhld2lCODlTcF90VHNKbEx6aFlzU2I0NEtzU1g4UVQ2Z01ZdmZaVERPNmVuOGQyVmxUaHdOWGk1aElrWWhVbk02WWxjVFJpQlRGY3NXMGtCOXpSbHhmMXhkR1dBbGd6clhsc3J6aw?oc=5",
+          "publishedAt": "Fri, 25 Dec 2026 11:45:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-02",
+      "headline": "央行开展180亿元隔夜逆回购操作",
+      "summary": "中国人民银行于12月25日开展180亿元隔夜逆回购操作。",
+      "concepts": [
+        {
+          "term": "逆回购",
+          "explanation": "央行买入短期债券并约定未来卖回，用公开市场操作调节银行体系流动性。"
+        },
+        {
+          "term": "隔夜操作",
+          "explanation": "操作期限通常为一天，主要影响短期资金面和市场流动性预期。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "操作可能对短期流动性安排和银行体系资金供给产生影响。",
+        "globalEconomy": "单次短期操作对全球经济的直接影响可能有限。",
+        "markets": "资金利率、债券收益率和银行间市场流动性或将对该操作规模及后续续作情况作出反应。"
+      },
+      "sources": [
+        {
+          "publisher": "中国新闻网",
+          "title": "12月25日央行开展180亿元隔夜逆回购操作",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CVXdCQUlBUS1rLWpmbUxUTk56MlBwVF9DTjZucU1fZVozUWlzQnJKcFhvM1pJbnNXc2M1elJzbnUxSldydnVmMEs5YWMyLXN2MW1lbHlvTUVYRGY1QThlUTlqcVJyM2pK?oc=5",
+          "publishedAt": "Fri, 25 Dec 2026 01:39:32 GMT"
+        },
+        {
+          "publisher": "caiwennews.com",
+          "title": "央行：12月25日开展了180亿元隔夜逆回购操作",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Fb0RDN2lDaUI2eWx6eTdfWkN6T0xVWlc1cndwMC1UUk1CYktpRHFDbzgxODhjVWlwT2pVMnF1bTVYaUY3ekszVXk2RUdLcXp2Y19wcTMyM19kcUJJ?oc=5",
+          "publishedAt": "Fri, 25 Dec 2026 01:24:38 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-03",
+      "headline": "央行例会关注主要投资者非理性交易行为",
+      "summary": "据每日经济新闻报道，央行在例行会议中提及需密切关注主要投资者的非理性交易行为，相关讨论聚焦债市。",
+      "concepts": [
+        {
+          "term": "非理性交易行为",
+          "explanation": "通常指交易者在预期或情绪驱动下进行偏离基本面、过度集中或放大的交易。"
+        },
+        {
+          "term": "债券市场",
+          "explanation": "债券价格通常与收益率反向变动，投资者行为和流动性变化可能放大波动。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "监管关注投资者行为可能有助于维护债市秩序与金融稳定。",
+        "globalEconomy": "相关表态对全球经济的直接影响可能有限，但可能影响跨境资金的风险偏好判断。",
+        "markets": "债券市场将关注监管信号、机构交易行为及收益率波动情况。"
+      },
+      "sources": [
+        {
+          "publisher": "每日经济新闻",
+          "title": "关于债市，央行例会提及密切关注主要投资者的非理性交易行为！释放什么信号？",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tampCS1d0NGFmMk5hZmNuelhNcmFtZzhlNXY0SzBEa0dOVlFKZVY5T2gwRW1JSEpxN3FocDZrU21MRmI0MVRNXzhVbS1QUllVekpQT1BiUy0xb1BiYXBuekhCUklvQQ?oc=5",
+          "publishedAt": "Fri, 25 Dec 2026 14:46:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-04",
+      "headline": "证监会就资本市场改革发展稳定工作与多部门交流",
+      "summary": "证监会就资本市场改革发展稳定相关工作，与央行、国务院国资委、金融监管总局等机构进行交流。",
+      "concepts": [
+        {
+          "term": "资本市场稳定",
+          "explanation": "通过完善基础制度、监管协调和风险处置等安排，维护市场正常运行和投资者权益。"
+        },
+        {
+          "term": "跨部门监管协调",
+          "explanation": "不同监管主体共享信息、协调政策，有助于处理跨市场和跨机构风险。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "多部门协调可能推动资本市场制度建设，并支持实体经济融资。",
+        "globalEconomy": "中国资本市场政策协调的变化可能影响国际投资者对中国政策和市场稳定性的判断。",
+        "markets": "市场关注后续制度安排、监管措施及其对券商、融资活动和投资者预期的具体影响。"
+      },
+      "sources": [
+        {
+          "publisher": "证券日报",
+          "title": "证监会就资本市场改革发展稳定相关工作与央行、国务院国资委、金融监管总局等交流",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZNXRUdWdPbXljWmRZeHN3OWZZbm1kaHVPdXp1UmRCdTZaV29Ca1VyeS1TUWhUcmxPMU4xME5QaHJaX1RXS293MDhxX3pQRDVZZm1DRVBLZWw2RTNXczlGQ01UdUtVRXJ0SF9tMnNMMEw4T0otYWVR?oc=5",
+          "publishedAt": "Fri, 25 Dec 2026 12:05:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-05",
+      "headline": "东京12月通胀升至3.1%，创年内最快",
+      "summary": "报道显示，东京12月通胀升至3.1%，为年内最快水平；相关报道指出，日本央行3月再次加息的市场预期升温。",
+      "concepts": [
+        {
+          "term": "通胀",
+          "explanation": "一般价格水平持续上涨会改变实际购买力，并可能影响货币政策取向。"
+        },
+        {
+          "term": "货币政策预期",
+          "explanation": "市场根据通胀、就业和经济前景判断央行未来调整利率与流动性的可能性。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "日本通胀回升可能强化政策收紧预期，并通过利率、汇率和贸易渠道影响区域经济。",
+        "globalEconomy": "日本货币政策预期变化可能影响日元、全球债券收益率及跨境资本流向。",
+        "markets": "市场关注日本央行后续政策信号、日元走势和全球利率资产定价。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "东京12月通胀升至3.1%创年内最快 日本央行3月再加息预期升温",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbHJtVWNuR2UwbWNjSEFtR0EyNHZ2SmljVUZiZ3ZUeDZKazAzTEota3B1X1RMMjE4VjlRdzNKUjNGYUhkU21hSDdIUnRoclQzanRFU1B2eFlsVGIwVXVlbklGNWZnLTFBTVh4eXpBbG9oT0ZURmxTSzBfbkpSRTZtWlRfd0k0ZWt5QXBMX0lfWUlGdXItRWhxRzY0eGZCWnZqTGpv?oc=5",
+          "publishedAt": "Fri, 25 Dec 2026 01:00:37 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-06",
+      "headline": "央行允许符合条件的储值账户运营Ⅱ类机构线上展业",
+      "summary": "报道称，央行提出适当允许储值账户运营Ⅱ类机构线上展业。",
+      "concepts": [
+        {
+          "term": "储值账户运营Ⅱ类机构",
+          "explanation": "属于非银行支付机构分类管理框架，相关机构为用户提供支付账户及相关支付服务。"
+        },
+        {
+          "term": "线上展业",
+          "explanation": "指通过互联网渠道开展客户触达、业务办理和支付服务。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "政策安排可能提高支付服务线上触达能力，并推动支付行业竞争和服务便利化。",
+        "globalEconomy": "相关变化可能吸引境外支付机构关注中国支付市场，但单一政策对全球经济的直接影响可能有限。",
+        "markets": "市场关注支付机构获准线上展业的范围、竞争格局及风险管理要求。"
+      },
+      "sources": [
+        {
+          "publisher": "移动支付网",
+          "title": "央行：适当允许储值账户运营Ⅱ类机构线上展业",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9OS2tOa3JaZTZNQzVFOU9BUTJVV05kOTVpV2VXOUZDTEZ1ak0wbGlROWFuY2JtN0VUY0N3X25ZQ3dyRlJIUm1qZFVZQmU0WW5BVGZfNUdwUkhZYnRqYzQ4UlVhUQ?oc=5",
+          "publishedAt": "Fri, 25 Dec 2026 10:30:39 GMT"
+        }
+      ]
+    }
+  ],
+  "notes": "候选来源中部分条目仅为栏目页、地方资讯或标题信息不完整，已选择可从标题直接核验且具有宏观、监管或市场广泛影响的条目。"
+}

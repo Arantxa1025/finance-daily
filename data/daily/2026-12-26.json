@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-26",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-12-27T14:57:55+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-12-26-01",
+      "headline": "央行开展2000亿元MLF操作",
+      "summary": "中国人民银行开展2000亿元中期借贷便利（MLF）操作。",
+      "concepts": [
+        {
+          "term": "中期借贷便利（MLF）",
+          "explanation": "中期借贷便利是央行向符合条件的金融机构提供中期流动性支持的工具，有助于调节银行体系资金面。"
+        },
+        {
+          "term": "流动性投放",
+          "explanation": "央行向金融体系提供资金，可能影响资金供给、债券收益率及金融机构融资环境。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "本次操作可能影响银行体系中期资金供给，并对国内融资条件形成边际影响。",
+        "globalEconomy": "国内流动性操作通常主要作用于境内金融市场，对全球经济的直接影响相对有限。",
+        "markets": "债券市场将关注此次操作对资金面和收益率的影响，股票及汇率市场也可能关注流动性预期变化。"
+      },
+      "sources": [
+        {
+          "publisher": "中国经营网",
+          "title": "央行开展2000亿元MLF操作 - 中国经营网",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2YmtZd2pZMmVhOUdKUTR0dUllQjc4MExRYzBlbWdJcFRoY0xjMkNRZVdjT1FTQ1h5S0ItVVpUUUFaTldCTXVNUzJpZzZ6dmpkbzlDZ0FFZ210T2R5eWw0VVV3?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 15:36:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-02",
+      "headline": "内地明年加强财政宏观调控支持扩内需",
+      "summary": "报道称，中国内地明年将加强财政宏观调控，以支持扩大内需。",
+      "concepts": [
+        {
+          "term": "财政宏观调控",
+          "explanation": "财政宏观调控主要通过财政支出、税收、政府投资等工具影响总需求和经济增长。"
+        },
+        {
+          "term": "扩大内需",
+          "explanation": "扩大内需是聚焦国内消费和投资需求的经济政策目标，可通过财政政策改善需求条件。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "加强财政宏观调控可能有助于支持国内需求，并影响消费、投资及财政支出节奏。",
+        "globalEconomy": "若政策带动中国需求回升，可能对区域贸易和大宗商品需求产生外溢影响。",
+        "markets": "市场将关注财政政策力度、实施节奏及其对消费、基建和顺周期行业的实际影响。"
+      },
+      "sources": [
+        {
+          "publisher": "TDM",
+          "title": "内地明年加强财政宏观调控支持扩内需 - TDM",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVEowZ2g0SGJHN2JjcWtmWFUxek5rQVpXY3dLQWZzV3BPaWFKUk1GZUc5X2E5WjNZWldsUlJVS3FPVjdDTWFLMDliOTRReWU2SUxmTXVlbmFFa3NtM3VsblJ0Y0oteThiNGtoMGJYVkJleEZIRDZZUFNzYWM3bWdQMTRVeXpYeWZHWUlvZ3F3MV9MYzFn?oc=5",
+          "publishedAt": "Fri, 25 Dec 2026 11:45:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-03",
+      "headline": "央行四季度例会强调注重时机实效并关注债市非理性交易",
+      "summary": "关于2026年第四季度央行例会的点评称，货币政策注重时机和实效，并关注债券市场非理性交易行为。",
+      "concepts": [
+        {
+          "term": "货币政策时机与实效",
+          "explanation": "货币政策需结合经济金融形势选择操作时点，并评估政策对融资、需求和风险的传导效果。"
+        },
+        {
+          "term": "债券市场非理性交易",
+          "explanation": "当交易行为明显偏离基本面或风险承受能力时，可能加大市场波动，并影响政策沟通与预期管理。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "货币政策对时机和传导效果的强调，可能影响信贷、流动性及实体融资条件的边际变化。",
+        "globalEconomy": "国内货币政策取向可能通过中美利差、跨境资本流动和人民币汇率对海外市场产生间接影响。",
+        "markets": "债市尤其关注央行对非理性交易的态度及潜在监管信号，股汇市场则关注政策预期与流动性预期。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "一图看懂 | 2026年第四季度央行例会点评：货币政策注重时机实效，关注债市非理性交易行为 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeHdxQzdQY0lvcDFsRDZ1UzIwWUYtWEV2VHV1MDJlcHN5MGdXTlJXV0FFYkJOSDRkVjVTWXBrTWRUNUZRWkh1Q3V0bzZPNnFCTmJ2bXBSdEZrYlI0aHlueWNFeUhmbzhoX0FvWktfMzBXYjdfV2lJd21XVUdlc0hCaVJDWGp0Rlh0LXc?oc=5",
+          "publishedAt": "Fri, 25 Dec 2026 23:30:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-04",
+      "headline": "两名财经大V被查处，无资质荐股受到警示",
+      "summary": "多名媒体报道称，两名财经大V被查处，事件涉及无资质荐股，相关账号受到警示或处置。",
+      "concepts": [
+        {
+          "term": "证券投资咨询业务",
+          "explanation": "从事荐股等证券投资咨询业务通常涉及资质要求及相应监管责任，无资质开展相关活动可能面临风险。"
+        },
+        {
+          "term": "财经信息传播监管",
+          "explanation": "对财经内容传播加强监管，旨在规范市场信息秩序、降低误导性信息对投资者的影响。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "相关整治可能提升财经信息传播的规范程度，并强化市场主体合规意识。",
+        "globalEconomy": "该事件主要影响中国境内金融市场秩序，对全球经济直接影响有限。",
+        "markets": "市场关注相关监管行动能否减少违规荐股和误导性信息，并关注平台后续治理效果。"
+      },
+      "sources": [
+        {
+          "publisher": "每日经济新闻",
+          "title": "“财经刘掌柜”等两名财经大V被查处 - 每日经济新闻",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04TTBKUFItQmpHREpzOW9UNmRlVXhSaDg0RnhVamsybVQ0Ny1jRVZrbUgwcjBvMHg5OUtGTk5ER2NrLWctZTdXRkpRYW00VWRPN3M1dEdKNnZCU2xJM1JlWWRtU1pOQQ?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 03:10:00 GMT"
+        },
+        {
+          "publisher": "中华网新闻",
+          "title": "两名财经大V被查 无资质荐股遭警示 - 中华网新闻",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IM1Uybk44QUNZcWY2cDdtTEtibG4zQkxIRi1pRnJxbERwQnZYSlo2TVhfQmJwalhXRVZXSDdveTNzaHoxMkNPNzZ6ME5tckI0VEN4bDZSbW8xVGJGRW03QlJ1OUlJdXhoVHFuRExWWGU?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 07:43:42 GMT"
+        },
+        {
+          "publisher": "南方财经",
+          "title": "两名财经大V，被查！ - 南方财经",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84VVRyd3hXQVFjTFN4eV9aOC16YTN0bkc1OGxGN2dFd0FWQWNSSjVCSHRuV2hodV9lWHEyUml6eGk4OHAtNlJ0Mi1XZjBvNzFmZFRmOHh4ZHYyd2d0eF9OZlpTMXNudERvd1E?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 03:56:47 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-05",
+      "headline": "A股公司接连跌停并锁定退市，年末退市风险受到关注",
+      "summary": "多篇报道显示，部分A股公司因连续跌停、亏损及退市安排受到市场关注，其中000826被报道为锁定退市并计划于下周一停牌。",
+      "concepts": [
+        {
+          "term": "退市制度",
+          "explanation": "退市制度通过终止不符合上市条件公司的上市资格，维护市场正常运行并保护投资者权益。"
+        },
+        {
+          "term": "连续跌停",
+          "explanation": "连续跌停反映部分股票短期卖方交易意愿集中、流动性与估值预期承压，也可能放大投资者损失。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "退市约束强化有助于提升上市公司质量，但个案风险集中暴露可能影响部分投资者的风险偏好。",
+        "globalEconomy": "该事项主要属于中国境内股票市场制度与公司治理范畴，对全球经济的直接影响有限。",
+        "markets": "市场关注退市流程、相关个股流动性以及投资者风险认知；年报和监管规则执行力度可能成为后续观察重点。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "10连一字跌停，净亏损9亿元！A股一公司锁定退市 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnclJsMWY2aVNvWWdTejFMZ2xrRENucktoblktRXVBZ05LRjJic1lBN2JqWjNacW1remVodWloQ3UyZ1FWZVR6NXdkLS1GOEgyVEQycHdOOTIyeEpiVHZ6bjdnYndsTm9LY3dhVnlYUXBHcV9PUEE?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 05:19:42 GMT"
+        },
+        {
+          "publisher": "新浪财经",
+          "title": "年底退市潮！000826锁定退市，下周一停牌，股价已11连跌停 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qR3FGQ3RVSXQtVnFqcERLOVp2ZFdfM0ktTl9Gdlh2V3VXVEIwN2UxcnJMQjF5cGRZWkNYR21iMDk1M1o3X3ZrNlFYV29tMHRDYmdJSnBESUxGcHhiUDFmV2xLT1kyWkkxSlR1dkxDMUZuNnVzcHc?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 11:27:02 GMT"
+        }
+      ]
+    }
+  ],
+  "notes": "候选来源中可核验且具有宏观政策、货币政策、监管或资本市场广泛影响的条目不足6条，本期选取5条；部分来源标题或摘要未披露完整操作细节，相关内容仅按候选信息表述。"
+}

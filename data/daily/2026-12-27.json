@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-27",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-12-28T15:54:26+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-12-27-01",
+      "headline": "2026年1—11月份全国规模以上工业企业利润增长14.8%",
+      "summary": "国家统计局数据显示，2026年1—11月份，全国规模以上工业企业利润同比增长14.8%。",
+      "concepts": [
+        {
+          "term": "工业企业利润",
+          "explanation": "工业企业利润反映企业收入扣除成本、费用等之后的经营成果，可用于观察工业运行和企业盈利变化。"
+        },
+        {
+          "term": "规模以上工业企业",
+          "explanation": "通常指年主营业务收入达到规定标准的工业企业，是观察工业经济运行的重要统计对象。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "工业企业利润增长可能反映工业经营改善，但其对经济增速的影响仍需结合产量、价格、收入和成本等数据判断。",
+        "globalEconomy": "若盈利改善具有持续性，可能提升中国制造产品的国际竞争力；全球需求和贸易环境仍构成外部变量。",
+        "markets": "工业板块盈利预期可能受到影响，市场将关注利润增长的结构、持续性及其对上下游行业的传导。"
+      },
+      "sources": [
+        {
+          "publisher": "国家统计局",
+          "title": "2026年1—11月份全国规模以上工业企业利润增长14.8% - 国家统计局",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XTElLVTZ1a3RZVGpuZHJrUzhmQjBQMXJkWUVVLV90eDNVZzlOS1RZbXViTXdwUkUwMUZHM1Zka3JVM3BBeldWaG1sX3pGRTZaamgyV2pXQkp2a1RUSU1UbTNyR2l5cFZBRG9TWm5PWQ?oc=5",
+          "publishedAt": "Sun, 27 Dec 2026 01:30:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-02",
+      "headline": "中国人民银行法修改拟明确宏观审慎管理目标",
+      "summary": "据报道，中国人民银行法修改拟明确宏观审慎管理目标，涉及中央银行宏观审慎管理职责的制度安排。",
+      "concepts": [
+        {
+          "term": "宏观审慎管理",
+          "explanation": "宏观审慎管理主要关注金融体系整体稳健性，通过监测系统性风险并实施逆周期调节等方式维护金融稳定。"
+        },
+        {
+          "term": "中央银行职能",
+          "explanation": "中央银行通常兼具货币政策、金融稳定和支付体系管理等职能，法律法规对其目标和职责边界具有基础性作用。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "相关制度安排可能进一步强化金融风险监测与逆周期调节能力，影响金融机构经营和金融市场运行环境。",
+        "globalEconomy": "金融市场可能关注中国宏观审慎政策框架的变化，以及其对跨境资本流动和人民币汇率预期的潜在影响。",
+        "markets": "银行、债券及其他金融市场的参与者或将关注相关规则的具体内容及后续实施安排。"
+      },
+      "sources": [
+        {
+          "publisher": "36kr",
+          "title": "中国人民银行法修改拟明确宏观审慎管理目标 - 36kr",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iUHUyaFFCUUVleFpxWUM3NHJGajk4SE8zdnU4MUtyV0VNelc0ZElFX1lkeUZ2bEhaTmtyMHR2WVZkMmdmb3JsNTRTanFaUnVXOWxKbm1UQTA?oc=5",
+          "publishedAt": "Mon, 28 Dec 2026 06:50:03 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-03",
+      "headline": "日央行会议纪录：有委员认为日圆汇率波动影响物价",
+      "summary": "香港电台报道，日本央行会议纪录显示，有委员认为日圆汇率波动会影响物价。",
+      "concepts": [
+        {
+          "term": "汇率传导",
+          "explanation": "汇率变化可能通过进口成本、出口价格和跨境资金流动等渠道影响通胀水平。"
+        },
+        {
+          "term": "货币政策预期",
+          "explanation": "央行委员对汇率与物价关系的判断，可能成为市场评估其后续政策立场和利率路径的参考。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "日元波动及日本货币政策预期可能通过贸易、供应链和跨境资本流动对中国经济产生影响。",
+        "globalEconomy": "日本汇率与物价关系的讨论可能影响市场对日本通胀持续性和货币政策正常化的判断。",
+        "markets": "日元、日债及亚洲货币市场或将关注日本央行对汇率与物价关系的政策表述。"
+      },
+      "sources": [
+        {
+          "publisher": "香港電台",
+          "title": "日央行会议纪录：有委员认为日圆汇率波动影响物价 - 香港電台",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYk5HV1E3eW5RbTFya2dfWWU0S0dqaUE0YVJrYnRYa2lGSjNBUVp3alNSZ1dzQkdtU1lYR1VlbWRJQ2ZyUGk4Qm90bGhnMVI4YVhBLUxKN0ZuYTJ4M3BESTNtUm9fNkF6bzZCeU9EZFMxb29GVTlvdnBXNlpPNlBPLUF0bVRaTTVuQzhmRWs3NWc0TnBDQWpNNTVqZkktMHlTQkVR?oc=5",
+          "publishedAt": "Mon, 28 Dec 2026 01:37:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-04",
+      "headline": "更多央行或加入购金行列，购金更加理性分散",
+      "summary": "报道提到，可能有更多央行加入购金行列，央行购金行为或更加注重理性配置与分散风险。",
+      "concepts": [
+        {
+          "term": "央行购金",
+          "explanation": "央行购买黄金可增加官方储备资产配置，同时有助于分散外汇储备风险，但购金节奏可能因价格、流动性和政策目标而异。"
+        },
+        {
+          "term": "储备资产多元化",
+          "explanation": "储备资产多元化是指在货币、债券、黄金等资产之间进行配置，以降低单一资产波动对储备管理的影响。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "黄金在官方储备中的配置变化可能影响国内黄金供需与相关金融市场的风险偏好。",
+        "globalEconomy": "若更多央行购金，全球官方黄金需求和储备结构可能进一步变化，并影响国际收支及外汇储备管理讨论。",
+        "markets": "黄金市场可能关注央行购金规模与持续性，相关变化也可能影响黄金价格波动和矿业资产关注度。"
+      },
+      "sources": [
+        {
+          "publisher": "中华网新闻",
+          "title": "更多央行或加入购金行列 购金更加理性分散 - 中华网新闻",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kLUNEX3NLZFhLSE9oN2dGREtIMzVQS2VCMWpsU3JtNmJhNkFVb1U3S3JnQ1RTbnZiN3lJTHhid1drYVJWU1JVOUFNeVF0OGlpQ0dreWdTWURfSGZMWnFzcXN6NDZ0TWxnN3FHeFNoY0M?oc=5",
+          "publishedAt": "Sun, 27 Dec 2026 15:37:07 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-05",
+      "headline": "百余家公司被立案，2026年上市公司再遇强监管",
+      "summary": "报道称，2026年有百余家公司被立案，部分高涨幅股票受到重罚，上市公司监管力度受到市场关注。",
+      "concepts": [
+        {
+          "term": "上市公司监管",
+          "explanation": "上市公司监管旨在规范信息披露、交易行为和公司治理，保护投资者合法权益并维护市场秩序。"
+        },
+        {
+          "term": "股票异常波动",
+          "explanation": "股票价格显著偏离基本面或出现异常交易时，监管机构可能要求说明情况并采取相应监管措施。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "强化监管可能改善资本市场秩序与信息透明度，但其对融资活动和市场信心的影响仍取决于执法执行和制度配套。",
+        "globalEconomy": "中国资本市场监管趋严可能影响境内外机构对中国股票资产的合规评估和风险定价。",
+        "markets": "市场可能关注被立案公司、相关板块及高波动个股的估值和交易风险，监管预期或成为资金风格变化的重要因素。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "百余家公司被立案、16倍“妖股”遭重罚，2026年上市公司再遇强监管 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RaE1IWkxDMnpuQ0VDWjlDUjhJQm5NYVB5SFdPYlYwdHNPOFpzT3c5dUJLY19mZVRTOV9IWXJBQWlTdTdpSGUzdXZvc2QxRHc1QUdhdW9HelZSbWpaY3VzY0ttWjhRSGZvcVRqT1pXcTBadVp3RU9kTw?oc=5",
+          "publishedAt": "Sun, 27 Dec 2026 14:05:00 GMT"
+        }
+      ]
+    }
+  ],
+  "notes": "候选来源中另有部分条目标题或摘要信息不足，未纳入本期；本期共纳入5条已核验候选来源。"
+}

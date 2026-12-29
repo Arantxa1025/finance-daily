@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-28",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-12-29T15:59:10+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-12-28-01",
+      "headline": "央行开展560亿元隔夜逆回购操作",
+      "summary": "中国新闻网报道，中国人民银行于12月28日开展560亿元隔夜逆回购操作。",
+      "concepts": [
+        {
+          "term": "逆回购",
+          "explanation": "央行向市场提供短期资金的货币政策工具，有助于调节银行体系流动性。"
+        },
+        {
+          "term": "流动性管理",
+          "explanation": "央行通过公开市场操作协调资金供求，维护银行间市场资金面平稳。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "短期资金供给可能得到补充，银行体系流动性环境受到关注。",
+        "globalEconomy": "该操作主要作用于中国银行体系，对全球经济的直接影响有限。",
+        "markets": "市场可能关注资金面及后续央行操作对利率和流动性的影响。"
+      },
+      "sources": [
+        {
+          "publisher": "中国新闻网",
+          "title": "12月28日央行开展560亿元隔夜逆回购操作 - 中国新闻网",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPMGR1cVhHeWJXWEFXd3RrRHNoTU1UaUppNllwM3Q2Rm9nWXpTbnRQX0U0VlF0SzM0NE4yNnR1WWlqdHZBRWFjODVUazVpTmliYmFWNFV3TUJJRjdZV0JLcW43V1RGY3M5?oc=5",
+          "publishedAt": "Mon, 28 Dec 2026 02:09:09 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-02",
+      "headline": "央行宣布12月29日开展2000亿元7天期逆回购操作",
+      "summary": "新浪财经报道，中国人民银行公告将于12月29日开展2000亿元7天期逆回购操作。",
+      "concepts": [
+        {
+          "term": "7天期逆回购",
+          "explanation": "央行以固定期限向市场提供资金，是调节短期流动性及资金利率的重要工具。"
+        },
+        {
+          "term": "公开市场操作",
+          "explanation": "中央银行通过买卖有价证券等操作，对基础货币和银行体系流动性进行调节。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "操作可能改善短期资金面，市场将继续关注后续资金供给安排。",
+        "globalEconomy": "该操作属于中国国内货币政策安排，对海外市场影响较为间接。",
+        "markets": "银行间资金利率及利率敏感型资产可能成为市场关注重点。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "央行：12月29日将开展2000亿元7天期逆回购操作 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1acjNTcl9KZ1U2YjVhTWZvdFl4STBwQU1CYXU5aW1aQVY3VW9ITHdsekE4a1kwRGU1UDBwbU1JSE1EZVRTOUp1R0pLZ2dmOHNtc2V4RFNRbHRfWnJrRjlQc29vaXZJZEYzOTF2dW9iU0IteDNhMVpzdzh3?oc=5",
+          "publishedAt": "Mon, 28 Dec 2026 10:56:14 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-03",
+      "headline": "央行年度例会提出完善资本市场稳市机制，市场关注降准预期",
+      "summary": "新浪财经报道，央行收官例会释放降准预期，并首次提出完善资本市场稳市机制。",
+      "concepts": [
+        {
+          "term": "降准预期",
+          "explanation": "市场根据货币政策信号形成的降准可能性判断，可能影响对流动性和利率的预期。"
+        },
+        {
+          "term": "资本市场稳市机制",
+          "explanation": "通过制度安排增强市场稳定性，并改善资金供求失衡时的市场预期。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "相关政策信号可能影响市场对流动性环境及金融支持实体经济预期的判断。",
+        "globalEconomy": "中国货币政策取向可能通过人民币汇率、跨境资金和风险偏好影响外部市场预期。",
+        "markets": "资本市场可能关注降准预期、稳市机制安排及其对风险偏好的影响。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "央行收官例会催生降准预期 首提完善资本市场稳市机制 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQd3lWS21TZ2t0MWE0MGo1dzl4QW5wczZ1cTBsb0lnRHR5VWhyOURLQ19UUXBkMnRkM0xsNG9EQmRiOHhtMmlZbzN0OTI3a0EwOUZnaFJuMFh4ZnptX1J0dnBTSkFFVGxxZWJqdUdHRGRWbkVONEowcg?oc=5",
+          "publishedAt": "Sun, 27 Dec 2026 16:16:14 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-04",
+      "headline": "美联储政策及黄金价格波动受到市场关注",
+      "summary": "新浪财经报道，美联储加息相关消息传出后，黄金价格出现跳水。",
+      "concepts": [
+        {
+          "term": "利率与黄金",
+          "explanation": "利率变化通常会影响持有黄金的机会成本、美元表现及资金配置需求。"
+        },
+        {
+          "term": "实际利率",
+          "explanation": "实际利率是名义利率扣除通胀预期后的利率水平，是影响黄金估值因素之一。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "国际黄金价格波动可能影响国内黄金饰品、首饰及相关商品的价格预期。",
+        "globalEconomy": "美联储政策预期变化可能影响美元、全球资金成本及风险资产定价。",
+        "markets": "黄金及其他贵金属的波动可能受到关注。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "美联储加息，突传大消息！金价，跳水！ - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oUDI3NmlBcGIzdUZWcXRKNURrZ3JkZVdBQ09EZl9ycExWbjJpZF9oOUN2YVZtSmlhME14bkhPOXlRS2tOYlNCM3FzVGlJZ2U2OVdVc0VPbjktRDJSX1pNSGJxb01UNHg0STczT3oxZ2M5QW5ueFE?oc=5",
+          "publishedAt": "Mon, 28 Dec 2026 12:24:46 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-05",
+      "headline": "英伟达跌超2%，美股科技股及中概股集体下跌",
+      "summary": "新浪财经报道，美股科技股和中概股集体下跌，英伟达跌超2%，哔哩哔哩跌超6%。",
+      "concepts": [
+        {
+          "term": "风险偏好",
+          "explanation": "投资者对高波动资产和成长类资产的态度变化，会影响科技股及中概股表现。"
+        },
+        {
+          "term": "市场联动",
+          "explanation": "美国市场科技板块波动可能通过估值、情绪和资金流向影响其他市场相关股票。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "海外科技股调整可能影响相关产业链的市场预期和风险偏好传导。",
+        "globalEconomy": "科技股普跌反映全球成长资产定价波动，可能影响跨境资金情绪。",
+        "markets": "港股科技板块及相关中概股可能受到海外科技股走势和投资者情绪影响。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "英伟达跌超2%，美股科技股、中概股集体下跌，哔哩哔哩跌超6% - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jcnRXRHZlZE82WVJsUmNpeW9qTnZTRkVQc21lY3NaeVQxZEhjeUxMZ1VmOU43RkdfSlBiZGdOeDh5WTkwaU5DOXlUNEM0eTRvcjNIZU41a0xfemJiaVg2amQ4S0tWN0pVeG5fUVBkcGtMaGNjU3c?oc=5",
+          "publishedAt": "Mon, 28 Dec 2026 15:01:01 GMT"
+        }
+      ]
+    }
+  ],
+  "notes": "候选来源以新闻标题和摘要为主，部分页面发布时间晚于或早于2026年12月28日，且部分报道未提供正文数据；本期仅选取标题与摘要中信息相对明确、可核验的条目。"
+}

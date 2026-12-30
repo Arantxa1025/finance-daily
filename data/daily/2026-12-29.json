@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-29",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-12-30T15:46:13+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-12-29-01",
+      "headline": "四类贷款贴息政策延至2027年底",
+      "summary": "新华财经晚报报道，四类贷款贴息政策延长至2027年底。报道标题未列明具体适用对象、政策工具及实施细则。",
+      "concepts": [
+        {
+          "term": "贷款贴息",
+          "explanation": "贷款贴息通常由财政对符合条件的贷款利息提供补贴，从而降低借款人的融资成本。"
+        },
+        {
+          "term": "政策延期",
+          "explanation": "政策延期可能延长相关融资支持期限，但实际效果取决于适用条件、额度安排和资金投放进度。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "相关行业和主体的融资成本可能受到影响，市场将关注后续适用范围及执行安排。",
+        "globalEconomy": "该政策主要涉及国内贷款支持，对全球经济的直接影响可能有限。",
+        "markets": "银行、贴息覆盖行业及融资相关板块可能受到关注，政策细节仍是判断影响范围的关键。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经_金融信息服务商",
+          "title": "新华财经晚报：四类贷款贴息政策延至2027年底",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU1JsYU1ZbGgtWkhnb21HanBCSlBSR2NxRUhrZlUtR3otX01hdTRjVGJ1a053cGpNUGMyZGhrWTl4cC1JT2Fod2UwdS1ROUlwWElFdXFmZXN5bFhBSGRkQk92b1FEOHVuUVQzYzlRRFFmaEdpUGVBQUhVdjQ1cjdaM1RFZw?oc=5",
+          "publishedAt": "Tue, 29 Dec 2026 11:03:45 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-02",
+      "headline": "央行开展1030亿元隔夜逆回购操作",
+      "summary": "中国新闻网报道，中国人民银行于12月29日开展1030亿元隔夜逆回购操作。",
+      "concepts": [
+        {
+          "term": "逆回购",
+          "explanation": "央行开展逆回购通常表示向市场提供短期流动性，机构可使用资金作为质押品获取资金。"
+        },
+        {
+          "term": "隔夜操作",
+          "explanation": "隔夜逆回购的期限通常为一天，主要影响短期资金供求和市场流动性预期。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "操作可能影响银行体系短期资金供给及年末流动性状况。",
+        "globalEconomy": "作为国内短期流动性操作，其对全球经济的直接影响可能有限。",
+        "markets": "货币市场资金价格、短端利率和债券市场可能据此关注央行对流动性的调节。"
+      },
+      "sources": [
+        {
+          "publisher": "中国新闻网",
+          "title": "12月29日央行开展1030亿元隔夜逆回购操作",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yNUlObmVVcjZuYWRONjVoY0tTd0N4dDNTTUlCZXVUR1VqUEVCeU16NkF3dTJkSUtnRWlybkNGTGJIYnRONXY4cVY2QTQ1X3dXdzhxcjBXejJaS2d6ZTBVZzFZNXB0aGta?oc=5",
+          "publishedAt": "Tue, 29 Dec 2026 01:36:42 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-03",
+      "headline": "2026年全球货币市场回顾：美元领涨、非美货币分化",
+      "summary": "21财经发布的年度回顾称，2026年全球货币市场中美元领涨，非美货币走势分化。",
+      "concepts": [
+        {
+          "term": "非美货币分化",
+          "explanation": "非美货币分化是指不同国家或地区的货币在美元周期、利率差异和政策预期影响下表现不一致。"
+        },
+        {
+          "term": "美元指数",
+          "explanation": "美元指数是衡量美元对一篮子主要货币总体强弱的综合指标，美元走强可能反映避险需求或利差变化。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "美元走强可能影响人民币汇率环境和跨境资金流动预期。",
+        "globalEconomy": "美元与非美货币的相对表现可能影响全球融资条件、资本流向和外汇市场波动。",
+        "markets": "外汇、贵金属及以美元计价资产可能受到关注，汇率波动或有所扩大。"
+      },
+      "sources": [
+        {
+          "publisher": "21财经",
+          "title": "2026年全球货币市场复盘：美元领涨、非美货币分化",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVjRIcXRsYTJXcnMyOFZ0UEZ0UzRqZWVVTUJwYVNLUUthcUpkajFYSnU5YjRReDZ1TlQ2cUktWmFrMHNQLWxQamMtaUdTdTlNMkpyQnNhZndndTdrNGFmZWVUM043WUNMeFVKRldjb2tmdjljSzRWNWJYdUxNSDVOMTVrTFNnNFJaWC1NeA?oc=5",
+          "publishedAt": "Tue, 29 Dec 2026 04:57:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-04",
+      "headline": "沪深股市收市变动不大",
+      "summary": "RTHK报道，沪深股市收市变动不大。候选标题未提供主要指数的具体收盘点位和涨跌幅。",
+      "concepts": [
+        {
+          "term": "沪深股市",
+          "explanation": "沪深股市由上海证券交易所和深圳证券交易所市场组成，指数变化通常反映相关上市公司股票的总体表现。"
+        },
+        {
+          "term": "成交与板块结构",
+          "explanation": "判断股市表现还需结合成交额、上涨与下跌家数、行业表现及资金流向，不能仅依据指数涨跌判断。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "股市表现是市场预期和企业融资环境的一个观察窗口，但单日波动本身不直接代表经济基本面变化。",
+        "globalEconomy": "该报道未显示全球市场出现明确同步变化，全球影响可能有限。",
+        "markets": "市场关注点可能转向后续成交量、行业轮动及政策相关板块的持续性。"
+      },
+      "sources": [
+        {
+          "publisher": "RTHK",
+          "title": "沪深股市收市变动不大",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMk1wTm5ZZGFtUmZ3SF9fNmQ0MzA3SGlMZktTNkZxaUxRekFjbjh5TmxQdGlHYmstMFYyQnJSZ2c1clJubXA2eDR2c0syR19zSUE1VXoyQk9zVllCcWVtOG9MclBlSlRmRG5kUXdDM0VuVDZTLVd2d2xZX0RpUGppcUdEVXdTZmlfQ3dlcE50RFZJRTE2NmI4MDliNmtwS1g5VUZ3?oc=5",
+          "publishedAt": "Wed, 30 Dec 2026 07:09:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-05",
+      "headline": "韩股今年最后交易日低收逾1%，全年累计升近23%",
+      "summary": "RTHK报道，韩国股市在2026年最后一个交易日收低超过1%，全年累计上涨接近23%。",
+      "concepts": [
+        {
+          "term": "年度累计涨幅",
+          "explanation": "年度累计涨幅反映指数相对上一年度末的总体变化，不能等同于持有期内每一交易日的收益。"
+        },
+        {
+          "term": "市场波动",
+          "explanation": "单日明显回落与全年显著上涨可以同时存在，体现价格波动与长期累计表现之间的差异。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "报道未显示该市场波动对韩国国内经济产生直接即时影响。",
+        "globalEconomy": "亚洲权益市场表现可能影响区域风险偏好和全球资金流向预期。",
+        "markets": "市场可能关注韩国股市回调对亚洲科技、汽车及其他行业板块情绪的传导。"
+      },
+      "sources": [
+        {
+          "publisher": "RTHK",
+          "title": "韩股今年最后交易日低收逾1% 全年累升近23%",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSWhDU0ZwM2NaS201Zl9YWHE0R01EMDZwUi0xd1h0Tm5RMnZhWXlocHdPc1VvcVpOSWJQVkdUMUVjNW43UkR3WEhlaUI4RWR6Q05mczNmcjBPUUZOb0Z4NG9KRHp0M1Btb2xWdVJPWERXS3hZUzd6VWk5ZndPdllRcmlmSENoTnE0VmYxNUxXMUtHdllBejNPVUNuZnhiTjlfcHFB?oc=5",
+          "publishedAt": "Wed, 30 Dec 2026 06:57:00 GMT"
+        }
+      ]
+    }
+  ],
+  "notes": "候选来源以聚合标题和简短摘要为主，部分条目缺少正文及关键数据；本期仅选取标题事实相对明确、且在宏观政策、货币市场或区域市场层面具有代表性的5条报道。涉及日期为2026-12-30的收市报道按其对应交易日纳入本期。"
+}

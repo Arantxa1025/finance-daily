@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-30",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2026-12-31T15:48:45+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-12-30-01",
+      "headline": "中国央行开展2115亿元隔夜逆回购操作",
+      "summary": "中国新闻网报道，中国人民银行于12月30日开展2115亿元隔夜逆回购操作。",
+      "concepts": [
+        {
+          "term": "逆回购",
+          "explanation": "央行买入短期金融资产并约定未来回售的操作，可向银行体系注入短期流动性。"
+        },
+        {
+          "term": "银行体系流动性",
+          "explanation": "央行公开市场操作通常用于调节金融机构可使用的资金规模及短期资金面。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "操作可能对年末银行体系流动性和短期资金面形成支持。",
+        "globalEconomy": "该操作主要影响中国国内金融条件，对全球经济的直接影响相对有限。",
+        "markets": "市场可能关注资金利率、债券收益率及银行间市场资金面变化。"
+      },
+      "sources": [
+        {
+          "publisher": "中国新闻网",
+          "title": "12月30日央行开展2115亿元隔夜逆回购操作",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oc3NuTTNzcFRhUmhtUFVNWEZwZnZFaElaa29RZ3RKVmFaUHJrVTc2MUV3RGFTVDd3TTFYZFZKUjl6QTNsR2twc2VDNVJ2QVBZeVNUdjZQRExZRE5oMlZ2WGFfaEQ?oc=5",
+          "publishedAt": "Wed, 30 Dec 2026 01:42:55 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-02",
+      "headline": "国家继续发放贴息支持，新华网解读申领方式",
+      "summary": "新华网发布“财经慧说”内容，介绍国家继续发放贴息支持以及相关申领事项。候选信息未提供具体支持规模、适用对象和完整申领条件。",
+      "concepts": [
+        {
+          "term": "贴息",
+          "explanation": "贴息通常由财政对贷款利息提供一定比例补贴，以降低借款人的实际融资成本。"
+        },
+        {
+          "term": "政策性金融支持",
+          "explanation": "财政贴息属于定向支持工具，可能通过降低融资成本影响相关行业和主体的信贷需求。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "贴息可能降低符合条件主体的融资负担，并影响相关消费或投资活动。",
+        "globalEconomy": "该措施属于国内政策安排，对全球经济的直接影响可能有限。",
+        "markets": "市场可能关注受益行业、相关信贷需求及财政金融协同效果。"
+      },
+      "sources": [
+        {
+          "publisher": "新华网",
+          "title": "财经慧说丨国家继续发“贴息红包”，怎么领？",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZUZDY2d6T25HckZRSGZoOElOaTJzbUVuMnRlYWNwYXZZeDhndVZCX29DMnB4UmpmMW52UC1EdXZUTjZ4WmhVY0lDbWdvRjd0WTB0VFpibzR0RjRTMHpoa1c3cnBKYjk2MUx3R2lNTnR5Y0ZGd2dadGtkSlYzUV9DRU5B?oc=5",
+          "publishedAt": "Tue, 29 Dec 2026 12:30:48 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-03",
+      "headline": "江苏推出制造业转贷资金",
+      "summary": "新浪财经报道媒体关注江苏推出制造业转贷资金。候选标题未披露资金规模、覆盖企业、贷款条件及具体运作机制。",
+      "concepts": [
+        {
+          "term": "转贷资金",
+          "explanation": "转贷资金一般用于支持符合条件的企业将部分银行贷款转换为期限更匹配、成本更适配的融资。"
+        },
+        {
+          "term": "制造业融资",
+          "explanation": "制造业融资支持可能通过优化资金期限和成本，改善企业设备更新及生产经营中的资金配置。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "相关资金可能改善部分制造业企业融资可得性，并影响企业投资活动。",
+        "globalEconomy": "该措施主要作用于中国地方制造业，对全球经济的直接影响可能有限。",
+        "markets": "市场可能关注江苏制造业融资条件、银行信贷投向及相关产业链。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "媒体关注江苏推出制造业转贷资金",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYmJoazU4RGViR3o3ZEJ1MHNtRGpnRmNpdFIzMnNubi1kdFVUS20yZ2VreUNsNExyOUVkUDQ1OUJJVDNMTkc0OVFsTS1nNVBJSmNfcW5CWVEwY2o5RHk5ODdpQ0dQVWlSU1V4UzJoY1NQYzJMVVJGVTh0WmdmNl9URzNqUDZOZHZyU19nenJ3?oc=5",
+          "publishedAt": "Wed, 30 Dec 2026 13:53:33 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-04",
+      "headline": "美股三大指数连续第二日下跌，科技股走低且长期美债收益率攀升",
+      "summary": "新浪财经报道，12月30日美股三大指数连续第二日下跌，科技股走低，长期美国国债收益率攀升。",
+      "concepts": [
+        {
+          "term": "长期美债收益率",
+          "explanation": "长期美债收益率是债券到期收益率，通常反映市场对长期利率、通胀和资本回报的综合预期。"
+        },
+        {
+          "term": "科技股估值",
+          "explanation": "科技股估值通常对利率变化较敏感，长期收益率上行可能提高企业融资成本并压制高估值资产价格。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "全球利率和风险偏好变化可能通过跨境资本流动、汇率及企业融资条件间接影响中国经济。",
+        "globalEconomy": "长期美债收益率上升可能抬高全球长期融资基准，并加剧金融市场波动。",
+        "markets": "市场可能继续关注美国科技股表现、美债收益率、美元及全球风险资产定价。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "12月30日收盘：美股三大指数二连跌 科技股走低 长期美债收益率攀升",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWWF4VVk3VmxmUXhiUTZ0aUhLbGhZVDlrS0djdzk2aVpGck90Rl9ycVVoV09KZUExZXNWWDdNdGFYRUIwUnhKU1dvTFo0ZWFTOUdMWUZMbkozQmtVUUZZLXlQbXgxTGwxOFBCOTRJQTJiU3lwMXhqZFNONlNIVkpyZHNzaERxTFk?oc=5",
+          "publishedAt": "Tue, 29 Dec 2026 21:11:05 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-05",
+      "headline": "WTI原油价格失守每桶77美元",
+      "summary": "新浪网快讯称，WTI原油价格失守每桶77美元。候选信息未提供下跌原因及其他能源品种的同步表现。",
+      "concepts": [
+        {
+          "term": "WTI原油",
+          "explanation": "WTI原油是国际原油市场的重要基准价格之一，常用于观察全球能源成本和通胀预期变化。"
+        },
+        {
+          "term": "大宗商品价格",
+          "explanation": "原油价格变化可能传导至运输、化工和制造成本，并影响部分经济体通胀走势。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "油价回落可能缓解部分交通与能源成本，但对国内产业链的影响仍取决于进口结构和企业定价。",
+        "globalEconomy": "油价走弱可能影响能源生产国收入，并降低部分经济体的输入性通胀压力。",
+        "markets": "市场可能关注油价跌破关键水平后的供需预期、通胀数据及能源股表现。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪网",
+          "title": "WTI原油失守77美......_7x24快讯_新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbUNuZlEwX2ZUY0thaWVOOFQ2bnhaeEpGUE9fUEE3T1FLbzd6MmdrbWQyZG5ybTVXMzQ3Mm5hdkxKdmVNZkVHZFlDWUxtMkhET2ZINzk5Y2JRMV9kd2lib1B2YUZRZl81YXJwRmVwMDVWc0puWjJxME9zMUZzNl82VG9xT080c25Kbmt4U2w3cUxETk50SnM3MHZsbXlBNHFMVWNvZTlIX1Nqa0huUjhCaEZwMXZ1MVlTVE9XQ0pHTHJzbGx2?oc=5",
+          "publishedAt": "Wed, 30 Dec 2026 11:05:30 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-06",
+      "headline": "美联储会议纪要显示官员倾向进一步加息",
+      "summary": "CEO Economy报道称，美联储会议纪要显示几乎所有官员支持进一步加息，部分官员曾考虑更大幅度加息。该条目仅依据候选标题整理，未展示会议纪要原文及表决细节。",
+      "concepts": [
+        {
+          "term": "货币政策会议纪要",
+          "explanation": "会议纪要用于记录政策讨论和分歧，可用于判断决策者对未来利率路径的倾向。"
+        },
+        {
+          "term": "加息预期",
+          "explanation": "加息通常意味着政策利率上行，可能影响融资成本、汇率、债券收益率及风险资产估值。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "美联储政策预期可能通过美元汇率、跨境资本流动和全球融资成本影响中国金融条件。",
+        "globalEconomy": "偏紧货币政策预期可能抑制需求并加大全球经济融资压力。",
+        "markets": "市场可能重新评估美元、美债收益率、黄金及全球股票资产面临的利率影响。"
+      },
+      "sources": [
+        {
+          "publisher": "CEO Economy",
+          "title": "美联储会议纪要显示几乎所有官员支持进一步加息，部分官员曾考虑更大幅度加息",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRVdrUGkydDhJLU9yajh4MVpMU1J5QmE5VHMwWGFwUXF1S2hQalVRRlhXdlZFUGpCenhGbmVmTjhNQnFuOWhwcjk3RXBvV2l4TWpieklkXzVhWFFyWmJPRVNURF9DMDYtclliQ1JyNGczN0dqNFFNc3ZPSHk3ZUtteTNSSU5YcEEwd2F6MnNpNnBqOU5wNk0wcVZOUmRoLUEtZy1mT2JQcw?oc=5",
+          "publishedAt": "Wed, 30 Dec 2026 20:23:45 GMT"
+        }
+      ]
+    }
+  ],
+  "notes": "共选取6条候选来源中信息相对明确且具有宏观或市场影响的条目；候选标题之外的细节未予补充。"
+}

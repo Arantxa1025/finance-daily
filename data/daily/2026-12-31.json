@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-31",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2027-01-01T15:59:26+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2026-12-31-01",
+      "headline": "央行12月31日开展9935亿元隔夜逆回购操作",
+      "summary": "中国新闻网报道，12月31日央行开展9935亿元隔夜逆回购操作。证券日报另报道，央行采取多举措呵护市场流动性，资金面有望平稳跨年。",
+      "concepts": [
+        {
+          "term": "逆回购",
+          "explanation": "央行向金融机构提供短期资金的操作，有助于调节银行体系流动性及短期资金利率。"
+        },
+        {
+          "term": "跨年流动性",
+          "explanation": "年末资金需求可能因财政投放、缴款和节假日安排上升，央行操作通常用于缓解流动性波动。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "大额隔夜逆回购可能改善年末银行体系资金供给，并降低短期流动性波动。",
+        "globalEconomy": "该操作主要影响中国国内货币市场，对全球经济的直接影响有限。",
+        "markets": "市场关注资金利率、债券收益率及跨年资金面变化，流动性预期或对银行间市场形成一定影响。"
+      },
+      "sources": [
+        {
+          "publisher": "中国新闻网",
+          "title": "12月31日央行开展9935亿元隔夜逆回购操作",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56bndhdnBxcV9JM0NqcU0ydzhtUGdkQnZlRksyeVhkalNyOG5aaW9SckI1VEg2andQcGw2LXItTTAzQ0ZxbFhtS2NkWkNRc2R1U2p0MUl6cUV6ZW9lalZ4Z0huWWxyS0Zq?oc=5",
+          "publishedAt": "Thu, 31 Dec 2026 01:43:14 GMT"
+        },
+        {
+          "publisher": "证券日报",
+          "title": "央行多举措呵护市场流动性 资金面有望平稳跨年",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3cm5lNXJ1Tm9aV2JiVDhTUU1KVHU4M0owZjB1QTVTYjNBcHltb1J5RDl0aFZOcldzMWFBSzZHd19wdG1jLWRnUlFsbVNVOHRCWjdvVmtQQjhCVEsySWQ0N3UwYjVNT0cxWkQzeEpUX1luZHFwQWIzVkVmdGw?oc=5",
+          "publishedAt": "Wed, 30 Dec 2026 17:15:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-02",
+      "headline": "美联储纪要释放鹰派信号，美股连续三个交易日下跌",
+      "summary": "新浪财经报道，美股连续三个交易日下跌，美联储会议纪要释放鹰派信号，网络安全板块逆市走强。另一则隔夜要闻显示，欧洲股市连续第九个交易日上涨。",
+      "concepts": [
+        {
+          "term": "鹰派货币政策",
+          "explanation": "央行倾向维持较高利率或收紧金融条件，以抑制通胀；其政策预期通常会影响美元、债券收益率和股票估值。"
+        },
+        {
+          "term": "板块轮动",
+          "explanation": "在宏观政策预期变化时，资金可能在不同行业之间重新配置，导致部分板块逆市表现。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "美联储政策预期可能通过美元汇率、全球融资条件和跨境资本流动影响中国金融市场。",
+        "globalEconomy": "偏鹰派的利率预期或加大全球金融条件收紧压力，并提升避险资产关注度。",
+        "markets": "美股回调、美元与美债收益率变化可能影响全球风险偏好；网络安全板块的市场关注度上升。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "12月31日美股收盘：美股三连跌 美联储纪要“鹰声嘹亮” 网络安全逆市走强",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYWs1ZDhhUjVkU09tOEU2Y2dFalVVdjgzUjZqS3BVNjQ3Q1ZqYTQ0S3IxdHFYbGtTTWtFMFZORW9XYmVtekZSVjlEa0IzRzN1VXZpbUtYNWFZWUFkWlB3ajU5eE5HQW1WYm82QnpuUV9PbDdyNmFnRnZzSFd1U2NjWm9rd2pqSUU?oc=5",
+          "publishedAt": "Wed, 30 Dec 2026 21:34:50 GMT"
+        },
+        {
+          "publisher": "新浪财经",
+          "title": "12月31日隔夜要闻：美股三连跌 油价延续跌势 铝价六连跌 欧洲股市连涨九日",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY2s1dmp1R3VqTmVVSEVQd2FJUXhtT3VYVFQwTHdvNmNqbXJITG1MZ2pPaTk5RXZFNTZMSXh1NWpBYkp2ZElGVm1pbHdGTUFYeXFOcGl4eW9rbDY4R3I5U0lGTEZ5aFhFS2x3LVJkNUJfY0tLaE1DVlF4dVBrRjFIQnFNeko5VFU?oc=5",
+          "publishedAt": "Wed, 30 Dec 2026 22:55:05 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-03",
+      "headline": "国际油价波动加大，布伦特原油突破87美元/桶",
+      "summary": "新浪网报道，布伦特原油突破87美元每桶，日内上涨3.23%；另一则快讯称WTI原油突破78美元。同日隔夜要闻还提到油价延续跌势，显示盘面波动较大。",
+      "concepts": [
+        {
+          "term": "原油价格波动",
+          "explanation": "原油价格受供需预期、库存变化、美元走势及地缘因素共同影响，波动可能传导至通胀和企业成本。"
+        },
+        {
+          "term": "大宗商品传导",
+          "explanation": "能源价格变化可能影响运输、化工等行业的投入成本，也可能通过通胀预期影响货币政策预期。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "油价上涨可能提高能源及运输成本，对部分行业利润和居民消费价格形成潜在影响。",
+        "globalEconomy": "国际油价变化可能影响主要经济体的通胀预期与央行政策判断。",
+        "markets": "市场关注原油、能源股及相关商品期货波动，不同阶段的价格方向可能呈现较大差异。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪网",
+          "title": "布伦特原油突破87美元/桶，日内涨3.23%。",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObzN3dGlMdERKUENiM21vN0JHc3hKa2E5WDl4bENTMzZ1b1BKWHVWWW1KQTFWRWFfaEpadlY5dlJodDFBd2xQTmQybmhBR3RuRVloelFUYnVYVldGRkRpbXFKVFNCVV9ZaVp3eW54TTZFbE9MSXVhelk2Z21jNGZnekxQV01pelhoU3BON2I1R25kR1Q3WE8wSjY0aWpuVHVfUUljSXZpSnFwa3RSNmF6c2ZvcURUNUhXcW9RR1RnTC00eGFP?oc=5",
+          "publishedAt": "Thu, 31 Dec 2026 01:31:26 GMT"
+        },
+        {
+          "publisher": "新浪网",
+          "title": "WTI原油突破78美......_7x24快讯_新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93YVc0dTJQbXlHbTZCUFB5UXpPdHZLaTM1Mm82ZDVMSjA1ZUxLQVU3Mkw1ODlFQ2VsSy1WNlFkQi1QaEJBRjhVaUNVUXB6ajkz?oc=5",
+          "publishedAt": "Thu, 31 Dec 2026 01:09:11 GMT"
+        },
+        {
+          "publisher": "新浪财经",
+          "title": "12月31日隔夜要闻：美股三连跌 油价延续跌势 铝价六连跌 欧洲股市连涨九日",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY2s1dmp1R3VqTmVVSEVQd2FJUXhtT3VYVFQwTHdvNmNqbXJITG1MZ2pPaTk5RXZFNTZMSXh1NWpBYkp2ZElGVm1pbHdGTUFYeXFOcGl4eW9rbDY4R3I5U0lGTEZ5aFhFS2x3LVJkNUJfY0tLaE1DVlF4dVBrRjFIQnFNeko5VFU?oc=5",
+          "publishedAt": "Wed, 30 Dec 2026 22:55:05 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-04",
+      "headline": "A股2026年收官分化明显，沪指全年下跌9%",
+      "summary": "新浪财经报道，2026年沪指全年下跌9%，科创50指数下跌7.8%，建行等多只红利股全年上涨超过30%。南方财经报道显示，12月31日A股四大指数集体上涨，超过4700只股票上涨，但上证50全年跌幅超过7%。",
+      "concepts": [
+        {
+          "term": "指数分化",
+          "explanation": "不同指数和行业因成分结构、估值及盈利预期差异，可能呈现明显不同的年度表现。"
+        },
+        {
+          "term": "红利资产",
+          "explanation": "红利资产通常以较高分红率为特征，其价格表现会受利率水平、现金流稳定性和资金偏好影响。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "股市表现分化反映市场对不同行业增长、盈利和现金流预期的差异。",
+        "globalEconomy": "国内股市走势可能通过跨境资金流动和投资者风险偏好对全球市场产生间接影响。",
+        "markets": "年度指数分化以及年末普涨显示市场风格和行业轮动特征，市场继续关注权重指数与个股表现差异。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "A股2026年收官：沪指全年跌9% 科创50指数跌7.8% 建行等多只红利股全年涨超30%",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGNTVreWJRZHlwaTU1SkQ3QmVHWnliSmI5dEJJRE1uQUdtb3ZpbDZuNjBwSlJtcGl3TENWNW5wX1ViMEV0VFJVbjdjNVk3Ykd4Y3BaT3dRMkNZMGNYZHhmaHlaWVRnU3pYZnBocy1yeERiV0pIRTI4?oc=5",
+          "publishedAt": "Thu, 31 Dec 2026 07:00:05 GMT"
+        },
+        {
+          "publisher": "南方财经",
+          "title": "A股四大指数集体上涨，超4700股飘红！上证50全年跌超7%，九阳股份、东方海洋等40股翻倍",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Bck1MLVJ6SlRFNUctRzV4cDJfZnRyLTd2YmVycVg5Vk1ub0RIU3ZZWlVUdVhTSE1lOFJJMks2amFMYUhjTlQ3ZmQtVTRncXlsWlpJSXNJNjVjYjJMZ1lWRDVDREJaT3ZGUVE?oc=5",
+          "publishedAt": "Thu, 31 Dec 2026 08:02:14 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-05",
+      "headline": "金价触及五周低位，现货白银突破42美元/盎司",
+      "summary": "新浪财经的财经早餐报道，金价触及五周低位并测试3500关口。同日快讯显示，现货白银突破每盎司42美元，日内上涨3.75%；另有报道指出金饰克价一天下降20元，相关产品销量增加。",
+      "concepts": [
+        {
+          "term": "贵金属价格",
+          "explanation": "黄金和白银价格通常受到美元、实际利率、避险需求及供需预期等因素影响。"
+        },
+        {
+          "term": "黄金消费价格传导",
+          "explanation": "金价变化会传导至零售金饰报价，但最终零售价还可能包含加工费、品牌溢价及渠道成本。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "金饰价格变化可能影响黄金零售需求，并影响部分消费支出的结构。",
+        "globalEconomy": "贵金属走势反映市场对美元利率路径和避险需求的重新定价。",
+        "markets": "黄金与白银价格波动可能带动贵金属、矿业板块及避险资产的市场关注度。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "12月31日财经早餐：美联储纪要释放鹰派信号，金价触及五周低位测试3500关口，库存增加令油价承压",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNemVoWDNPUDRqRFBuUEdLUzFjX3dQSDhXNmRJVFpNakFMclluanAwQVY1QzNWcjk0ODRHVFpGWkFyY0kzc2dxRGg4T19hcHhKZ19UazM4NFVCN1o2OTc2aEhCVG5vakVONmRJeElnaU0zc2d5OEdGaE4ydXlEVXAzUnBDc2VRVW9TVnc?oc=5",
+          "publishedAt": "Wed, 30 Dec 2026 23:28:00 GMT"
+        },
+        {
+          "publisher": "新浪网",
+          "title": "现货白银突破42美元/盎司，日内涨3.75%。",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNDVnVlVtVHJDUXp6NTVYbVkwNldlM3lJSzExbmlvN2NhLU5HTlNrV2s1bHRVdEVJMnpvaHJUY0hBY3RMb0o3QXdJaHA2TFlCMk1lY0dtY3M0b2JJeXRHTnFjWFJFcklRaEdjS2FndWpyd0ZLSTBkZ0t2c0FsRmZRTW5pZFg3MmFnLUFvRm9WTEZweG1oLVdHMERiQ2gzUC1YUDFzdjVHRkZ3SWNwOUVtQUIzRFhJUGtlOGRxdVRaRkdoOWg1?oc=5",
+          "publishedAt": "Thu, 31 Dec 2026 04:02:42 GMT"
+        },
+        {
+          "publisher": "北晚在线",
+          "title": "视频丨金饰克价一天降20元，这类产品销量大增",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nb19RdjNOeGpLSndmUXFoTTNrUjlac291TmpOY2JsN2p1dElrZ3NyYW1RX0JnaTRiZUdnNTNCc2pOOHYyOUU4WUJIWkRRZ1NQLTJPUDNHdzNIV0UyZDRSSktZa1o?oc=5",
+          "publishedAt": "Wed, 30 Dec 2026 22:44:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-06",
+      "headline": "多家港股公司披露股份回购",
+      "summary": "证券之星报道，奇瑞汽车12月31日以约9025.80万港元回购461.9万股；中际旭创以约3亿元回购82.29万股A股；基本半导体以约20.44万港元回购1.4万股；微泰医疗-B以约19.93万港元回购3万股；华润饮料以约100.8万港元回购13.32万股。",
+      "concepts": [
+        {
+          "term": "股份回购",
+          "explanation": "上市公司回购本公司股份，可能减少市场流通数量，并向市场传递公司对估值或经营状况的判断。"
+        },
+        {
+          "term": "每股收益",
+          "explanation": "在净利润不变的情况下，股份回购减少流通股份数量，可能提升每股收益等指标。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "上市公司回购属于资本市场行为，对实体经济的直接影响通常集中于相关企业。",
+        "globalEconomy": "相关公司的回购规模较小，对全球经济和资金流向的直接影响有限。",
+        "markets": "回购金额、股份数量及后续实施进度可能影响个股资金供求和市场关注度。"
+      },
+      "sources": [
+        {
+          "publisher": "证券之星",
+          "title": "奇瑞汽车(09973)12月31日斥资约9025.80万港元回购461.9万股_经济时评_财经",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fRFRCbFBMVDBEM1pTdVpnQ0R3LXZ0aW56MXA2UGtLMWZMWC1YaENvUGVPa1FSOUwzWWhHQUh0QzdnZldvbG1iREFiaEdBOUl2aXJ4WVFnWGs3X1pHN3ZKVQ?oc=5",
+          "publishedAt": "Thu, 31 Dec 2026 10:43:20 GMT"
+        },
+        {
+          "publisher": "证券之星",
+          "title": "中际旭创(03308)12月31日耗资约3亿元回购82.29万股A股_经济时评_财经",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nYmRuSWszQkQ2alNzTlJ4VEVFZEs4X0g1SWI1WWR0SWxXTHQ4eEdGdFRoVWx5RVN2YlFySmNmMmk5NExQekVSNmkwLU5mZW1nWWpSclNzVWR6dUxLSi1vZg?oc=5",
+          "publishedAt": "Thu, 31 Dec 2026 08:51:06 GMT"
+        },
+        {
+          "publisher": "证券之星",
+          "title": "基本半导体(09971)12月31日斥资约20.44万港元回购1.4万股_经济时评_财经",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43RUJmbUlVamtySmo0WjN6Z1FfOWhEbTRUQUQzZUthZVdvYVZ1ZlNwenVPdkE0VUtZcWZNamNxM21DRXZLbnpUQXhQb01fZGtpQnFETGpJVGdCdUVZTnVZTw?oc=5",
+          "publishedAt": "Thu, 31 Dec 2026 09:44:11 GMT"
+        },
+        {
+          "publisher": "证券之星",
+          "title": "微泰医疗-B(02235)12月31日斥资约19.93万港元回购3万股_经济时评_财经",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80Uk1wSWphTnJiTnFNbGQyQ1JadEZaZkhhLW1fQ2lyYjY1NFdSVmJOejNRb3NvTThsQktmMWlwZkRoVExQT19nVVRsLWNMYjlhWkJ2elp4NzFEOC1TVEpwSg?oc=5",
+          "publishedAt": "Thu, 31 Dec 2026 05:08:17 GMT"
+        },
+        {
+          "publisher": "证券之星",
+          "title": "华润饮料(02460)12月31日斥资约100.8万港元回购13.32万股_经济时评_财经",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tUXNNRGw4RmJSd0Q5YTFBN21xMGpuZDVMQjg2UzV3RFcxYjd3OGpiZl9rNkJiZWpwWUc5cTQ3dnlQbGliU00wZllrX2hyTkN6NFBuVkpialp6QnRFc2JURQ?oc=5",
+          "publishedAt": "Thu, 31 Dec 2026 10:24:23 GMT"
+        }
+      ]
+    }
+  ],
+  "notes": "候选来源以聚合资讯标题和摘要为主，部分原始报道正文不可得；本日报仅依据候选列表中可核验的标题、摘要、发布时间及明确数据整理，未对标题截断或内容不完整的条目作扩展推断。"
+}

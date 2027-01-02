@@ -1,0 +1,178 @@
+{
+  "date": "2027-01-01",
+  "timezone": "Asia/Shanghai",
+  "title": "财经日报",
+  "generatedAt": "2027-01-02T15:38:14+08:00",
+  "disclaimer": "本页解读基于公开报道整理，不构成投资建议。知识点为一般性经济学说明；影响分析属基于公开信息的合理推断，可能与实际走势不符。",
+  "items": [
+    {
+      "id": "2027-01-01-01",
+      "headline": "多地优化公积金政策，一地装修最高可提25万元",
+      "summary": "据央视网报道，多地正在优化住房公积金政策，其中一地装修提取上限最高达到25万元。",
+      "concepts": [
+        {
+          "term": "住房公积金",
+          "explanation": "由住房公积金缴存人缴存、专用于住房消费的政策性资金，贷款和提取规则调整会影响住房需求及相关消费。"
+        },
+        {
+          "term": "住房消费支持",
+          "explanation": "通过降低购房或装修等住房消费的资金约束，可能影响居民消费意愿和房地产相关需求。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "公积金提取政策优化可能释放部分住房消费资金，并对房地产交易及家装需求形成边际影响。",
+        "globalEconomy": "该政策主要影响中国国内住房消费，对全球经济影响有限。",
+        "markets": "房地产、家装、家居及相关消费板块可能关注政策覆盖范围和实际执行效果。"
+      },
+      "sources": [
+        {
+          "publisher": "央视网",
+          "title": "多地优化公积金政策 一地装修最高可提25万元",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sRjQxMm5zaV9zYmw0RXlHSG9tQnJNWHlib294NnJTem5BbVNsQzV5WlRndjBKaXZRWHlrbVlNekNmRXdHMndIMEFmbU15ai1OWVpSZnBTaHBBb0J0ZDJuWmxnREZiaDBCTjU2ZjJvNHZtaEhTR19BVA?oc=5",
+          "publishedAt": "Sat, 02 Jan 2027 05:36:20 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-02",
+      "headline": "生育保险扩围，无痛分娩可全国报销",
+      "summary": "据新浪财经报道，相关生育支持政策扩大保障范围，无痛分娩费用可实现全国报销。",
+      "concepts": [
+        {
+          "term": "生育保险",
+          "explanation": "用于分担生育医疗费用和生育相关成本的社会保险安排，保障范围及报销水平会影响家庭生育决策和医疗支出。"
+        },
+        {
+          "term": "生育支持政策",
+          "explanation": "通过医疗费用分担、现金激励或服务保障降低生育成本，可能影响居民生育预期与相关公共服务需求。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "生育保险扩围可能降低家庭生育和就医成本，并对母婴医疗、妇幼保健等公共服务需求形成影响。",
+        "globalEconomy": "相关政策以中国国内保障体系为主，对全球经济影响有限。",
+        "markets": "妇幼医疗、母婴消费及生育服务相关领域可能关注政策覆盖和执行进度。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "2027首个生娃红包来了：无痛分娩可全国报销，生育保险扩围",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQlI0cmlrQThXSHIwZXJIeU1rM0o0SlhNWk50R1M4MklwdHluSDVmbU15MVJEVUt1Ul94akh2YXVNbUN3YjhvNlY0X05vWEVxeFB2dlBnSl80NzU4TEVaNVhLcUIyZEU2RkdpdzlqelNhWnJRV1V0QTBaRUpaOEZ2NHNOMzRQLUhBS3BV?oc=5",
+          "publishedAt": "Fri, 01 Jan 2027 15:17:05 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-03",
+      "headline": "特朗普将加拿大汽车关税设定为35%",
+      "summary": "据东方财富报道，美国总统特朗普将加拿大汽车关税设定为35%。",
+      "concepts": [
+        {
+          "term": "关税",
+          "explanation": "进口商品在边境环节征收的税项，可能影响贸易成本、供应链安排、出口竞争力以及商品价格。"
+        },
+        {
+          "term": "汽车产业链",
+          "explanation": "汽车生产涉及跨境零部件和整车贸易，关税变化可能通过成本传导和贸易流向影响产业链。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "加拿大汽车及零部件流向美国市场的成本可能上升，并可能影响相关供应链和贸易安排。",
+        "globalEconomy": "更高关税可能强化北美汽车贸易壁垒，并增加全球汽车产业链的调整压力。",
+        "markets": "汽车整车、零部件、跨境贸易及航运市场可能关注关税实施范围和供应链变化。"
+      },
+      "sources": [
+        {
+          "publisher": "东方财富",
+          "title": "美国总统特朗普将加拿大汽车关税设定为35%",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qZmxMOHJmaG95MDl4VEQ2emdLYXZDS3k2NzljXzZmWVZEUlptNWdTczVjMzltRFFBMVFsZDBodnhCc3dfbDFtUEtNMkNYZEhaT1hHdk9xN1d2UHROVE9aSg?oc=5",
+          "publishedAt": "Thu, 31 Dec 2026 21:21:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-04",
+      "headline": "纽约股市三大股指连续第四个交易日下跌",
+      "summary": "据新浪财经报道，市场人气继续承压，纽约股市三大股指于12月31日连续第四个交易日下跌。",
+      "concepts": [
+        {
+          "term": "股票市场指数",
+          "explanation": "由一组代表性股票价格计算形成，用于反映市场整体表现，不同指数的样本和权重并不相同。"
+        },
+        {
+          "term": "风险偏好",
+          "explanation": "市场参与者承担风险以获取潜在收益的意愿，通常受到利率、盈利预期和经济前景等因素影响。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "外围股市走弱可能影响中国市场的全球风险偏好和跨境资金情绪，但具体传导仍取决于国内基本面。",
+        "globalEconomy": "美国股市持续回落可能反映市场对增长、利率或资产估值的担忧，并影响全球金融资产定价。",
+        "markets": "全球权益、美元及利率资产的后续波动可能受到关注。"
+      },
+      "sources": [
+        {
+          "publisher": "新浪财经",
+          "title": "【环球财经】市场人气继续承压 纽约股市三大股指31日四连跌",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTcVpaZ0hweUdhYXF2ckpGalAzclR6YlFpVE9Lbk92QWlUUmhfSVBSMUlZSHlvajdFQzNKWk5PNzFadDFaM0NxcGxncWkyLVNydXBtVDJNOVNoV182b0JRU0VhT0hGOHNXY3hFM3ZsTUJlcURDQ1FyTQ?oc=5",
+          "publishedAt": "Fri, 01 Jan 2027 00:44:25 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-05",
+      "headline": "REITs合并指引落地，行业进入平台整合阶段",
+      "summary": "据21财经报道，REITs合并指引落地，相关业务发展从首发和扩募进一步延伸至平台整合。",
+      "concepts": [
+        {
+          "term": "REITs",
+          "explanation": "以基础设施、房地产等底层资产为基础、通过公开市场发行基金份额募集资金的不动产投资信托基金。"
+        },
+        {
+          "term": "资产证券化",
+          "explanation": "将具有现金流的资产转化为可交易证券，以盘活存量资产并拓展融资渠道。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "REITs合并机制可能改善存量资产整合和盘活效率，并影响基础设施与不动产融资渠道。",
+        "globalEconomy": "该指引主要作用于中国境内REITs市场，对全球市场的直接影响有限。",
+        "markets": "公募REITs、基础设施运营及不动产相关资产可能关注合并实施规则和项目整合机会。"
+      },
+      "sources": [
+        {
+          "publisher": "21财经",
+          "title": "从“首发扩募”走向“平台整合”，REITs合并指引落地",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMXNGdENGMTZ5bmhuRjRmV185YXB5MmhZMlYxVGExWjgzdEVUWHNRdHhNcldLUlB0ZnYwazlPc0wtaExoNTNpSWxlMHk5R3dtVC1KYUd0OGFMRVhVZjRRVGhkTS1LdTQ0Q1JXejduTUhZUXVJekFGLUVxOUZRRnlYZmtvdzdYQVhIbzFFbg?oc=5",
+          "publishedAt": "Fri, 01 Jan 2027 00:38:25 GMT"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-06",
+      "headline": "美债利率连续上涨，数字资产市场关注美联储决议",
+      "summary": "据证券之星报道，美债利率连续11次上涨并对BTC形成压力，2027年1月美联储决议成为市场关注事项。",
+      "concepts": [
+        {
+          "term": "美债收益率",
+          "explanation": "美国国债价格与利率反向变动，收益率上升通常意味着融资成本增加，并会影响全球资产定价。"
+        },
+        {
+          "term": "加密资产",
+          "explanation": "以区块链技术记录和验证交易的一类数字资产，对流动性、利率和风险偏好变化较为敏感。"
+        }
+      ],
+      "impacts": {
+        "domesticEconomy": "美债收益率变化可能通过美元流动性、全球资金成本和汇率渠道影响中国资产定价。",
+        "globalEconomy": "利率持续上行可能收紧全球金融条件，并加大高波动资产的价格调整压力。",
+        "markets": "比特币、美债、美元及高估值资产可能关注美联储政策信号和利率路径。"
+      },
+      "sources": [
+        {
+          "publisher": "证券之星",
+          "title": "美债利率11 连涨施压BTC，2027 年 1 月美联储决议成关键_滚动新闻_财经",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WeXdTcjI2RU9RNVFEQ1pyQnk0UHFaY2ozc1VCcVRJaXNsRFdoV0JjT3had1U3a0xMeG5Qc2t4X0txeXljREFYOWxrcWZpWU0zRzgxRl9ZZzNGRnZqWnMxSw?oc=5",
+          "publishedAt": "Fri, 01 Jan 2027 04:02:28 GMT"
+        }
+      ]
+    }
+  ],
+  "notes": "候选来源中部分发布时间晚于或接近2027年1月1日24时，未纳入本期；本条内容按候选标题及摘要整理，未对标题和摘要之外的事实作扩展。"
+}
